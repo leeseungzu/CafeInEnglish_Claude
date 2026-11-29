@@ -1,7 +1,9 @@
-"""앱 아이콘·파비콘·로고 마크: 에스프레소 #2A1A12 바탕 + 크림 C + 라임 점 (로고는 어디서나 이 모양 하나).
+"""파비콘·앱 아이콘(2026-11-29~): 파란 배경 카영 캐릭터(assets/mascot-src.png).
+사이트 머리 로고 마크(logo-mark.png)는 그대로 에스프레소 "C.".
 실행: python3 tools/make_icons.py → assets/ 아래 icon-512/192, apple-touch-icon, favicon-32, favicon.svg, logo-mark.png"""
 from pathlib import Path
-from PIL import Image, ImageDraw, ImageFont
+import base64, io
+from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 ROOT = Path(__file__).resolve().parent.parent
 A = ROOT / "assets"
@@ -21,13 +23,36 @@ def mark(size, radius=0.0, scale=4):
     return im.resize((size, size), Image.LANCZOS)
 
 
-mark(512).save(A / "icon-512.png", optimize=True)
-mark(192).save(A / "icon-192.png", optimize=True)
-mark(180).convert("RGB").save(A / "apple-touch-icon.png", optimize=True)
-mark(32, .22).save(A / "favicon-32.png", optimize=True)
+SRC = Image.open(A / "mascot-src.png").convert("RGB")
+BG = SRC.getpixel((6, 6))
+# 캐릭터(모자 포함) 영역: 원본 1254px 기준 x 100~1127, y 30~1205
+SUB_CX, SUB_CY, SUB_H = 613.5, 617.5, 1175
+
+
+def mascot(size, fill, radius=0.0, scale=4):
+    """fill: 캔버스 높이 대비 캐릭터 높이. 안드로이드 마스커블 안전영역(지름 80%) 때문에 앱 아이콘은 작게."""
+    S = size * scale
+    k = S * fill / SUB_H
+    w = round(SRC.width * k)
+    img = SRC.resize((w, w), Image.LANCZOS)
+    m = Image.new("L", (w, w), 0); f = max(2, int(w * .035))
+    ImageDraw.Draw(m).rectangle((f, f, w - f, w - f), fill=255); m = m.filter(ImageFilter.GaussianBlur(f / 2))
+    cv = Image.new("RGB", (S, S), BG)
+    cv.paste(img, (round(S / 2 - SUB_CX * k), round(S / 2 - SUB_CY * k)), m)
+    out = cv.convert("RGBA")
+    if radius:
+        r = Image.new("L", (S, S), 0); ImageDraw.Draw(r).rounded_rectangle((0, 0, S - 1, S - 1), int(S * radius), fill=255)
+        out.putalpha(r)
+    return out.resize((size, size), Image.LANCZOS)
+
+
+mascot(512, .74).save(A / "icon-512.png", optimize=True)
+mascot(192, .74).save(A / "icon-192.png", optimize=True)
+mascot(180, .84).convert("RGB").save(A / "apple-touch-icon.png", optimize=True)
+mascot(32, .95, .22).save(A / "favicon-32.png", optimize=True)
 mark(120, .24).save(A / "logo-mark.png", optimize=True)
+buf = io.BytesIO(); mascot(96, .95, .22).save(buf, "PNG", optimize=True)
 (A / "favicon.svg").write_text(
-    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#2A1A12"/>'
-    '<text x="27" y="33" font-family="Pretendard,Apple SD Gothic Neo,Arial,sans-serif" font-weight="800" font-size="46" '
-    'fill="#F4EEE4" text-anchor="middle" dominant-baseline="central">C</text><circle cx="47.6" cy="44.2" r="3.7" fill="#CDEB5B"/></svg>', "utf-8")
+    '<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 96 96">'
+    f'<image width="96" height="96" href="data:image/png;base64,{base64.b64encode(buf.getvalue()).decode()}"/></svg>', "utf-8")
 print("icons ok")

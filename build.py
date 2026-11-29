@@ -735,10 +735,10 @@ def act_row(icon, title, sub="", href=None, cls="", right=""):
     return f'<button class="act {cls}" type="button">{inner}</button>'
 
 
-APP_ROW = ('<div class="app-cta js-appcta"><a class="act app-row" href="/app/"><span class="act-ic"><img src="/assets/icon-192.png?v=3" alt="" width="40" height="40" loading="lazy"></span>'
+APP_ROW = ('<div class="app-cta js-appcta"><a class="act app-row" href="/app/"><span class="act-ic"><img src="/assets/icon-192.png?v=4" alt="" width="40" height="40" loading="lazy"></span>'
            '<span class="act-t"><b>앱으로 매일 5분</b><small>홈 화면에 추가하면 오늘의 한 잔부터 바로 열려요 · 무료</small></span>'
            '<span class="act-r"><span class="app-btn">설치</span></span></a></div>')
-NB_APP = ('<div class="app-cta js-appcta" data-k="nbAppX"><div class="nb-app"><img src="/assets/icon-192.png?v=3" alt="" width="52" height="52">'
+NB_APP = ('<div class="app-cta js-appcta" data-k="nbAppX"><div class="nb-app"><img src="/assets/icon-192.png?v=4" alt="" width="52" height="52">'
           '<div class="t"><b>앱으로 쓰면 더 편해요</b><small class="js-appsub" data-and="홈 화면에서 바로 열고, 오늘의 5분부터 시작해요.">아이폰은 Safari와 앱 기록이 따로 저장돼요. 앱에서 시작하면 기록이 한곳에 모여요.</small></div>'
           '<a href="/app/">설치</a></div><button class="nb-app-x js-appx" type="button">다음에 할게요 ✕</button></div>')
 # 휴대폰 + 아직 앱이 아닐 때만 보여 줘요. 내 공부방 카드는 '다음에 할게요'를 누르면 1주 동안 숨김.
@@ -754,7 +754,7 @@ END_CTA = ('<div class="end-cta no-print js-keep" hidden><small>다 읽었다면
            '<b class="ec-t">오늘 배운 표현, 내일 다시 꺼내기</b><span class="ec-s">이 글의 핵심 문장을 복습에 담으면 1일 · 3일 · 7일 뒤에 다시 꺼내 줘요</span>'
            '<div class="ec-a"><button class="ec-b" type="button">복습에 담기</button><a class="ec-l" href="/notes/#review" hidden>내 공부방에서 보기 ›</a></div></div>')
 SVG_SH = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">'
-END_APP = ('<div class="app-cta js-appcta no-print"><a class="end-app" href="/app/"><img src="/assets/icon-192.png?v=3" alt="" width="26" height="26" loading="lazy">'
+END_APP = ('<div class="app-cta js-appcta no-print"><a class="end-app" href="/app/"><img src="/assets/icon-192.png?v=4" alt="" width="26" height="26" loading="lazy">'
            '<span><b>앱으로 매일 5분</b> · 홈 화면에서 바로 열기</span><em>설치 ›</em></a></div>')
 
 
@@ -1016,10 +1016,10 @@ def layout(title, desc, path, body, nav="", data=None, og_type="website", aside=
 <meta name="twitter:image" content="{DOMAIN}{og_img}{_og_v(og_img)}">
 {f'<meta name="google-site-verification" content="{e(SITE["google_verify"])}">' if SITE.get("google_verify") else ""}{f'<meta name="naver-site-verification" content="{e(SITE["naver_verify"])}">' if SITE.get("naver_verify") else ""}
 {ld_html(ld)}{NAVER_CHANNEL_LD if path == "/" else ""}
-<link rel="icon" href="/assets/favicon.svg?v=3" type="image/svg+xml">
-<link rel="icon" href="/assets/favicon-32.png?v=3" sizes="32x32" type="image/png">
-<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=3">
-<link rel="icon" href="/assets/icon-192.png" sizes="192x192" type="image/png">
+<link rel="icon" href="/assets/favicon.svg?v=4" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32.png?v=4" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=4">
+<link rel="icon" href="/assets/icon-192.png?v=4" sizes="192x192" type="image/png">
 <meta name="theme-color" content="#FFFFFF">
 <link rel="manifest" href="/manifest.webmanifest"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="카페인영어"><meta name="apple-mobile-web-app-status-bar-style" content="default">
 {font_head}
@@ -2652,7 +2652,7 @@ def page_app():
     copy_btn = '<button class="ap-btn sub js-ap-copy" type="button">주소 복사하기</button>'
     body = f"""<style>{APP_CSS}</style>
 <div class="ap">
-<div class="ap-hero"><img class="ap-icon" src="/assets/icon-192.png?v=3" alt="카페인영어 앱 아이콘" width="96" height="96">
+<div class="ap-hero"><img class="ap-icon" src="/assets/icon-192.png?v=4" alt="카페인영어 앱 아이콘" width="96" height="96">
 <h1>카페인영어를 앱으로</h1><p>홈 화면에서 한 번에, 매일 5분 영어</p></div>
 <div class="ap-ben">{bh}</div>
 <figure class="ap-cmp"><img src="/assets/app-compare.webp?v={ASSET_V}" alt="웹 브라우저 화면과 카영 앱 화면 비교: 앱은 주소창 없이 전체 화면이고 아래 탭으로 이동해요" width="1064" height="1186" loading="lazy"><figcaption>같은 카영이라도, 앱으로 열면 이렇게 달라요</figcaption></figure>
@@ -3917,8 +3917,8 @@ def build():
         "name": "카페인영어 CafeInEnglish", "short_name": "카페인영어", "lang": "ko", "start_url": "/notes/?src=app", "scope": "/",
         "display": "standalone", "background_color": "#FFFFFF", "theme_color": "#FFFFFF",
         "description": "하루 5분, 듣고 말하고 복습하는 영어 루틴",
-        "icons": [{"src": "/assets/icon-192.png?v=3", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
-                  {"src": "/assets/icon-512.png?v=3", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]}, ensure_ascii=False, indent=1), "utf-8")
+        "icons": [{"src": "/assets/icon-192.png?v=4", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+                  {"src": "/assets/icon-512.png?v=4", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]}, ensure_ascii=False, indent=1), "utf-8")
     (OUT / "sw.js").write_text(SW_JS, "utf-8")
     if (ROOT / "images").exists():  # 빌드 중 새로 만든 유튜브 썸네일까지 다시 복사
         shutil.copytree(ROOT / "images", OUT / "images", dirs_exist_ok=True)
