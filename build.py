@@ -99,6 +99,13 @@ def _font(size, weight):
     return f
 
 
+def paste_logo(im, box):
+    """공유 이미지·도식 속 브랜드 로고(카영 캐릭터, assets/logo-mark.png)"""
+    x0, y0, x1, y1 = [int(v) for v in box]
+    lg = Image.open(ROOT / "assets" / "logo-mark.png").convert("RGBA").resize((x1 - x0, y1 - y0), Image.LANCZOS)
+    im.paste(lg, (x0, y0), lg)
+
+
 EN_FONT = ROOT / "fonts" / "PlusJakartaSans-Bold.ttf"
 OG_BG = [("#FFF3EC", "#FFE0CF"), ("#EEF5FF", "#D6E6FF"), ("#F4F0FF", "#E2D8FF"), ("#EFFAF3", "#D2F0DE"), ("#FFF9E9", "#FCEBB6")]
 
@@ -120,9 +127,7 @@ def og_chat(name, chip, en, ko, chat, icon, key_id):
     d = ImageDraw.Draw(im)
     enf = lambda sz: ImageFont.truetype(str(EN_FONT), sz) if EN_FONT.exists() else _font(sz, 800)
     # 브랜드 + 칩
-    d.rounded_rectangle((PAD, 56, PAD + 52, 108), 14, fill="#2A1A12")
-    d.text((PAD + 12, 82), "C", font=_font(36, 800), fill="#F4EEE4", anchor="lm")
-    d.ellipse((PAD + 35, 88, PAD + 43, 96), fill=LIME)
+    paste_logo(im, (PAD, 56, PAD + 52, 108))
     d.text((PAD + 68, 82), "카페인영어 CafeInEnglish", font=_font(26, 700), fill=INK, anchor="lm")
     cf = _font(22, 700); cw = d.textlength(chip, font=cf)
     d.rounded_rectangle((PAD, 150, PAD + cw + 32, 190), 20, fill=(255, 255, 255, 200))
@@ -226,9 +231,7 @@ def og_list(name, chip, en, ko, label, items, icon, key_id, foot="cafeinenglish.
     im = Image.alpha_composite(im, glow.filter(ImageFilter.GaussianBlur(90)))
     d = ImageDraw.Draw(im)
     enf = lambda sz: ImageFont.truetype(str(EN_FONT), sz) if EN_FONT.exists() else _font(sz, 800)
-    d.rounded_rectangle((PAD, 56, PAD + 52, 108), 14, fill="#2A1A12")
-    d.text((PAD + 12, 82), "C", font=_font(36, 800), fill="#F4EEE4", anchor="lm")
-    d.ellipse((PAD + 35, 88, PAD + 43, 96), fill=LIME)
+    paste_logo(im, (PAD, 56, PAD + 52, 108))
     d.text((PAD + 68, 82), "카페인영어 CafeInEnglish", font=_font(26, 700), fill=INK, anchor="lm")
     cf = _font(22, 700)
     maxw = 470
@@ -337,9 +340,7 @@ def og_tool(name, chip, title, sub, label, big, small, icon, key_id, bg=None, cu
     im = Image.alpha_composite(im, glow.filter(ImageFilter.GaussianBlur(90)))
     d = ImageDraw.Draw(im)
     enf = lambda sz: (_cursive_font(sz) if cursive else None) or (ImageFont.truetype(str(EN_FONT), sz) if EN_FONT.exists() else _font(sz, 800))
-    d.rounded_rectangle((PAD, 56, PAD + 52, 108), 14, fill="#2A1A12")
-    d.text((PAD + 12, 82), "C", font=_font(36, 800), fill="#F4EEE4", anchor="lm")
-    d.ellipse((PAD + 35, 88, PAD + 43, 96), fill=LIME)
+    paste_logo(im, (PAD, 56, PAD + 52, 108))
     d.text((PAD + 68, 82), "카페인영어 CafeInEnglish", font=_font(26, 700), fill=INK, anchor="lm")
     cf = _font(22, 700); cw = d.textlength(chip, font=cf)
     d.rounded_rectangle((PAD, 150, PAD + cw + 32, 190), 20, fill=(255, 255, 255, 210))
@@ -406,9 +407,7 @@ def og_image(name, chip, big, small, foot="읽고 · 듣고 · 퀴즈로 확인"
     im = Image.new("RGB", (W, H), BG)
     d = ImageDraw.Draw(im)
     # 상단: C. 배지 + 브랜드
-    d.rounded_rectangle((PAD, 62, PAD + 64, 126), 16, fill=INK)
-    d.text((PAD + 15, 94), "C", font=_font(44, 800), fill=BG, anchor="lm")
-    d.ellipse((PAD + 43, 102, PAD + 53, 112), fill=LIME)
+    paste_logo(im, (PAD, 62, PAD + 64, 126))
     d.text((PAD + 84, 94), "카페인영어 CafeInEnglish", font=_font(30, 700), fill=INK, anchor="lm")
     # 카테고리 칩
     cf = _font(26, 700)
@@ -767,7 +766,7 @@ def share_block(label, print_label="출력"):
             + END_APP)
 
 
-AUTHOR_SIG = (f'<div class="au-s no-print"><img src="/assets/logo-mark.png?v=3" alt="" width="40" height="40" loading="lazy">'
+AUTHOR_SIG = (f'<div class="au-s no-print"><img src="/assets/logo-mark.png?v=4" alt="" width="40" height="40" loading="lazy">'
               f'<div><b>{AUTHOR_NAME}</b><span>직접 공부하며 정리한 영어를 나눠요 · <a href="/contact/">의견 남기기</a> · <a href="/about/">소개</a></span></div></div>')
 
 
@@ -1029,7 +1028,7 @@ def layout(title, desc, path, body, nav="", data=None, og_type="website", aside=
 </head>
 <body{' class="pg-gray"' if "nb-band" in body[:600] else (' class="is-post"' if body.startswith('<div class="pv2">') else "")}>{'<div id="prog" aria-hidden="true"></div>' if (body.startswith('<div class="pv2">') or (path.startswith("/tools/") and path != "/tools/")) else ""}
 <header class="top{" top-gray" if "m-home" in body else ""}"><div class="top-in">
-  <a class="logo" href="/"><img class="logo-mark" src="/assets/logo-mark.png?v=3" alt="" width="30" height="30">카페인영어 <i>CafeInEnglish</i></a>
+  <a class="logo" href="/"><img class="logo-mark" src="/assets/logo-mark.png?v=4" alt="" width="30" height="30">카페인영어 <i>CafeInEnglish</i></a>
   <nav class="nav">{navlinks}<button class="srch-btn nav-srch" type="button" aria-label="표현 검색"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button></nav>
   {room}
 </div></header>
@@ -2492,7 +2491,7 @@ ABOUT = f"""
 <p>영어는 살다 보니 필수가 됐는데, 알면서도 계속 미뤘어요. 육아휴직을 하면서 더는 미룰 수 없다고 생각했고, 어차피 할 거라면 재밌게 하고 싶었어요.</p>
 <p>처음엔 제가 공부하려고 만들었어요. 좋은 연설과 인터뷰를 찾아 번역하고, 표현을 정리하고, 자막을 입혔어요. 그러다 알게 된 게 있어요. 표현 하나를 제대로 알려면 그 사람이 어떤 자리에서, 누구에게, 왜 그 말을 했는지까지 봐야 한다는 거예요. 단어는 사전에서 찾을 수 있지만, 그 말이 왜 사람을 움직이는지는 장면 안에서만 보여요.</p>
 <p>그래서 카페인영어에게 영어는 목표가 아니라 <b>더 넓은 세상을 보는 도구</b>예요. 가르치는 채널이 아니라 같이 공부하는 채널이고, 이 사이트도 제가 매일 보려고 만든 공부방이에요. 매일 조금씩, 하지만 깊게. 영어로 함께 성장했으면 좋겠습니다.</p>
-<div class="abq"><img src="/assets/icon-192.png" alt="" width="52" height="52"><div><b>매일 한 잔의 커피처럼, 대화 속 진짜 영어를 꾸준히.</b><span>오늘의 한 문장에 마침표를 찍는 곳, CafeInEnglish.</span></div></div>
+<div class="abq"><img src="/assets/icon-192.png?v=4" alt="" width="52" height="52"><div><b>매일 한 잔의 커피처럼, 대화 속 진짜 영어를 꾸준히.</b><span>오늘의 한 문장에 마침표를 찍는 곳, CafeInEnglish.</span></div></div>
 <h2>이런 걸 할 수 있어요</h2>
 <div class="about-acts">{_about_acts()}</div>
 <h2>아티클 시리즈</h2>
@@ -2508,7 +2507,7 @@ ABOUT = f"""
 </div>
 <h2>운영자 소개</h2>
 <p class="about-sub">카페인영어는 유튜브 채널 '카페인영어 CafeInEnglish'를 운영하는 사람이 직접 만들고 관리해요.</p>
-<div class="abo"><img src="/assets/icon-192.png" alt="" width="56" height="56"><div><b>카영 스터디언</b><small>유튜브 카페인영어 운영자<br>채널 2025년 6월 · 사이트 2026년 9월 시작<br>오류 제보와 제안은 언제든 환영해요.</small>
+<div class="abo"><img src="/assets/icon-192.png?v=4" alt="" width="56" height="56"><div><b>카영 스터디언</b><small>유튜브 카페인영어 운영자<br>채널 2025년 6월 · 사이트 2026년 9월 시작<br>오류 제보와 제안은 언제든 환영해요.</small>
 <div class="lk"><a href="/contact/">문의하기</a>{f'<a href="{e(_yt)}" target="_blank" rel="noopener">유튜브</a>' if _yt else ""}{f'<a href="{e(_ig)}" target="_blank" rel="noopener">인스타그램</a>' if _ig else ""}</div></div></div>
 <ul class="abo-facts">
 <li><b>유튜브 채널</b><span>카페인영어 CafeInEnglish (@CAFEINENGLISH) · 구독자 2만+ · 영상 160편+</span></li>

@@ -1,5 +1,5 @@
 """파비콘·앱 아이콘(2026-11-29~): 파란 배경 카영 캐릭터(assets/mascot-src.png).
-사이트 머리 로고 마크(logo-mark.png)는 그대로 에스프레소 "C.".
+사이트 머리 로고·공유 이미지 로고(logo-mark.png)도 같은 캐릭터.
 실행: python3 tools/make_icons.py → assets/ 아래 icon-512/192, apple-touch-icon, favicon-32, favicon.svg, logo-mark.png"""
 from pathlib import Path
 import base64, io
@@ -50,7 +50,7 @@ mascot(512, .74).save(A / "icon-512.png", optimize=True)
 mascot(192, .74).save(A / "icon-192.png", optimize=True)
 mascot(180, .84).convert("RGB").save(A / "apple-touch-icon.png", optimize=True)
 mascot(32, .95, .22).save(A / "favicon-32.png", optimize=True)
-mark(120, .24).save(A / "logo-mark.png", optimize=True)
+mascot(240, .95, .24).save(A / "logo-mark.png", optimize=True)
 buf = io.BytesIO(); mascot(96, .95, .22).save(buf, "PNG", optimize=True)
 (A / "favicon.svg").write_text(
     '<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 96 96">'

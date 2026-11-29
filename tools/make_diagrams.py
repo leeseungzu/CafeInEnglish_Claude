@@ -12,6 +12,13 @@ from PIL import Image, ImageDraw, ImageFont
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "images"
 FONT = ROOT / "fonts" / "PretendardVariable.ttf"
+
+def paste_logo(im, box):
+    """공유 이미지·도식 속 브랜드 로고(카영 캐릭터, assets/logo-mark.png)"""
+    x0, y0, x1, y1 = [int(v) for v in box]
+    lg = Image.open(ROOT / "assets" / "logo-mark.png").convert("RGBA").resize((x1 - x0, y1 - y0), Image.LANCZOS)
+    im.paste(lg, (x0, y0), lg)
+
 BG, CARD, INK, LIME, MUTED, LINE, SOFT = "#FAF8F5", "#FFFFFF", "#2A1A12", "#CDEB5B", "#7A6A5E", "#ECE6DD", "#D9CDBE"
 W, M = 1080, 64
 _fc = {}
@@ -117,9 +124,7 @@ class Canvas:
     def save(self, name):
         y = self.y + 20
         d = self.d
-        d.rounded_rectangle((M, y, M + 54, y + 54), 13, fill=INK)
-        d.text((M + 13, y + 27), "C", font=F(38, 800), fill=BG, anchor="lm")
-        d.ellipse((M + 35, y + 33, M + 44, y + 42), fill=LIME)
+        paste_logo(self.im, (M, y, M + 54, y + 54))
         d.text((M + 72, y + 27), "카페인영어 CafeInEnglish", font=F(36, 700), fill=INK, anchor="lm")
         d.text((W - M, y + 27), "cafeinenglish.com", font=F(32, 600), fill=MUTED, anchor="rm")
         im = self.im.crop((0, 0, W, y + 54 + 56))

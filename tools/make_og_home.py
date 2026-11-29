@@ -6,6 +6,13 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 ROOT = Path(__file__).resolve().parent.parent
 FONT = ROOT / "fonts" / "PretendardVariable.ttf"
 ICON = ROOT / "assets" / "icons"
+
+def paste_logo(im, box):
+    """공유 이미지·도식 속 브랜드 로고(카영 캐릭터, assets/logo-mark.png)"""
+    x0, y0, x1, y1 = [int(v) for v in box]
+    lg = Image.open(ROOT / "assets" / "logo-mark.png").convert("RGBA").resize((x1 - x0, y1 - y0), Image.LANCZOS)
+    im.paste(lg, (x0, y0), lg)
+
 W, H, PAD = 1200, 630, 72
 INK, BODY, MUTED, LIME, BLUE = "#191F28", "#333D4B", "#6B7684", "#CDEB5B", "#3182F6"
 
@@ -27,9 +34,7 @@ im = Image.alpha_composite(im, glow.filter(ImageFilter.GaussianBlur(90)))
 d = ImageDraw.Draw(im)
 
 # 로고 + 브랜드
-d.rounded_rectangle((PAD, 60, PAD + 56, 116), 15, fill="#2A1A12")
-d.text((PAD + 13, 88), "C", font=F(39, 800), fill="#F4EEE4", anchor="lm")
-d.ellipse((PAD + 38, 95, PAD + 47, 104), fill=LIME)
+paste_logo(im, (PAD, 60, PAD + 56, 116))
 d.text((PAD + 72, 88), "카페인영어 CafeInEnglish", font=F(28, 700), fill=INK, anchor="lm")
 
 # 큰 제목 (2줄) — '스며드는'에 라임 밑줄

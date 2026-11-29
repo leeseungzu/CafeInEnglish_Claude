@@ -50,6 +50,8 @@ posts = [json.load(open(f"{U}/content/posts/{pid}.json")) for _, _, pid in SIT]
 data = [parse(p) for p in posts]
 nq = sum(len(d["qs"]) for d in data)
 
+import base64
+LOGO_URI = "data:image/png;base64," + base64.b64encode((Path(__file__).resolve().parent.parent / "assets" / "logo-mark.png").read_bytes()).decode()
 css = f"""
 @font-face{{font-family:P;src:url(file://{U}/fonts/PretendardVariable.ttf);font-weight:100 900}}
 @font-face{{font-family:J;src:url(file://{U}/fonts/PlusJakartaSans-Bold.ttf);font-weight:700}}
@@ -60,8 +62,7 @@ body{{margin:0;font-family:P;color:#333D4B;-webkit-print-color-adjust:exact;prin
 .pg:last-child{{break-after:auto}}
 .foot{{position:absolute;left:15mm;right:15mm;bottom:8mm;display:flex;justify-content:space-between;font-size:7.5pt;color:#8B95A1}}
 .logo{{display:inline-flex;align-items:center;gap:6px;font-weight:800;color:#191F28;font-size:9.5pt}}
-.logo i{{width:20px;height:20px;border-radius:6px;background:#2A1A12;color:#F4EEE4;font-style:normal;font-family:J;display:inline-flex;align-items:center;justify-content:center;font-size:11pt;position:relative}}
-.logo i::after{{content:"";position:absolute;width:4px;height:4px;border-radius:50%;background:#CDEB5B;right:3px;bottom:4px}}
+.logo i{{width:20px;height:20px;border-radius:6px;background:url({LOGO_URI}) center/cover;display:inline-block;font-size:0}}
 .lbl{{display:inline-block;background:#CDEB5B;color:#191F28;font-weight:800;font-size:8pt;border-radius:4px;padding:1px 7px}}
 h1,h2,h3{{color:#191F28;letter-spacing:-.02em;margin:0}}
 /* cover */
@@ -135,10 +136,10 @@ h2.t{{font-size:17pt;margin:0 0 4mm}}
 .end .kk .qq{{background:#fff;border-radius:2mm;padding:2mm}}
 .end .kk .qq svg{{width:24mm;height:24mm;display:block}}
 """
-def foot(n): return f'<div class="foot"><span class="logo"><i>C</i>카페인영어 CafeInEnglish</span><span>cafeinenglish.com/travel · {n}</span></div>'
+def foot(n): return f'<div class="foot"><span class="logo"><i></i>카페인영어 CafeInEnglish</span><span>cafeinenglish.com/travel · {n}</span></div>'
 pages = []
 # cover
-pages.append(f'''<section class="pg cover"><span class="logo"><i>C</i>카페인영어 CafeInEnglish</span>
+pages.append(f'''<section class="pg cover"><span class="logo"><i></i>카페인영어 CafeInEnglish</span>
 <h1>여행영어,<br><b>공항부터 호텔까지</b></h1><div class="sub">현지에서 직원이 <b>실제로 하는 말</b>이 어떻게 들리는지,<br>그리고 바로 꺼내 쓰는 대답까지 10가지 상황으로 정리했어요.</div>
 <div class="ics">{"".join(ic(i) for _, i, _ in SIT)}</div>
 <div class="stats"><div><b>10</b><span>상황</span></div><div><b>{nq}</b><span>직원 질문 + 들리는 소리</span></div><div><b>7</b><span>일 플랜</span></div></div>
