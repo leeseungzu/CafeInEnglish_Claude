@@ -2635,6 +2635,24 @@ APP_CSS = """
 .ap-tp{display:none}.ap-tp.on{display:block}
 .ap-tp h3{font-size:16px;margin:14px 0 8px;color:#191F28}
 .ap-tp h3:first-child{margin-top:0}
+html.dark .ap-hero p,html.dark .ap-box>p{color:#A7AEB8}
+html.dark .ap-ben div{background:#26262D}
+html.dark .ap-ben b,html.dark .ap-box h2,html.dark .ap-tp h3,html.dark .ap-steps li{color:#ECECEF}
+html.dark .ap-ben small,html.dark .ap-cmp figcaption{color:#9AA1AB}
+html.dark .ap-note{color:#8B95A1}
+html.dark .ap-cmp{background:#26262D}
+html.dark .ap-cmp img{border-radius:14px}
+html.dark .ap-box{background:#26262D;border-color:#33333B}
+html.dark .ap-qr p{color:#A7AEB8!important}
+html.dark .ap-steps li i{background:#ECECEF;color:#101012}
+html.dark .ap-steps .k{background:#3A3A43;color:#ECECEF}
+html.dark .ap-btn.sub{background:#2F2F37;color:#ECECEF;border-color:#3A3A43}
+html.dark .ap-qr .q{border-color:#2C2C33}
+html.dark .ap-tabs{background:#1C1C21}
+html.dark .ap-tabs button{color:#9AA1AB}
+html.dark .ap-tabs button.on{background:#3A3A43;color:#ECECEF;box-shadow:none}
+html.dark .ap-more a{color:#A7AEB8}
+html.dark .ap-toast{background:#ECECEF;color:#101012}
 """
 
 SHARE_SVG = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M16 6l-4-4-4 4"/><path d="M12 2v13"/></svg>'
@@ -2644,7 +2662,7 @@ PLUS_SVG = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="
 def page_app():
     url = DOMAIN + "/app/"
     ben = [("hot-beverage", "앱을 열면 바로 오늘의 5분", "오늘의 한 잔 · 이번 주 도장이 첫 화면"),
-           ("mobile-phone", "주소창 없이 넓게, 아래 탭으로 이동", "영상 · 표현 · 꿀팁 · 내 공부방이 손가락 하나로"),
+           ("mobile-phone", "주소창 없이 넓은 전체 화면", "영상 · 공부 · 도구 · 공부방을 아래 탭으로 바로"),
            ("check", "오답노트 · 필사가 한곳에", "틀린 문제와 따라 쓴 문장이 차곡차곡"),
            ("rocket", "앱스토어 없이 1초 설치", "가입 없이 무료 · 휴대폰 용량도 거의 안 써요")]
     bh = "".join(f'<div>{icon_img(i, "", False)}<span><b>{e(t)}</b><small>{e(s)}</small></span></div>' for i, t, s in ben)
@@ -2654,7 +2672,7 @@ def page_app():
 <div class="ap-hero"><img class="ap-icon" src="/assets/icon-192.png?v=4" alt="카페인영어 앱 아이콘" width="96" height="96">
 <h1>카페인영어를 앱으로</h1><p>홈 화면에서 한 번에, 매일 5분 영어</p></div>
 <div class="ap-ben">{bh}</div>
-<figure class="ap-cmp"><img src="/assets/app-compare.webp?v={ASSET_V}" alt="웹 브라우저 화면과 카영 앱 화면 비교: 앱은 주소창 없이 전체 화면이고 아래 탭으로 이동해요" width="1064" height="1186" loading="lazy"><figcaption>같은 카영이라도, 앱으로 열면 이렇게 달라요</figcaption></figure>
+<figure class="ap-cmp"><img src="/assets/app-compare.webp?v={ASSET_V}" alt="웹 브라우저 화면과 카영 앱 화면 비교: 앱은 주소창 없이 전체 화면으로 열려요" width="1064" height="1186" loading="lazy"><figcaption>같은 카영이라도, 앱으로 열면 이렇게 달라요</figcaption></figure>
 
 <div class="ap-box ap-pane" id="ap-inapp-ios"><h2>Safari에서 열어 주세요</h2>
 <p>인스타·스레드 같은 앱 안에서는 홈 화면에 추가할 수 없어요. 딱 한 번만 Safari로 열면 돼요.</p>

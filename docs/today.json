@@ -1,13 +1,5 @@
 {
  "days": {
-  "2026-11-26": {
-   "en": "It's no big deal.",
-   "ko": "별거 아니야",
-   "desc": "상대가 작은 실수를 미안해할 때 건네는 말. no 없이 Big deal만 툭 던지면 '그래서 뭐?'처럼 들려요.",
-   "url": "https://www.cafeinenglish.com/p/no-big-deal/",
-   "share": "https://www.cafeinenglish.com/d/its-no-big-deal/",
-   "au": "/audio/b32a27aa6d92.mp3"
-  },
   "2026-11-27": {
    "en": "I really appreciate it.",
    "ko": "정말 고마워요",
@@ -143,6 +135,14 @@
    "url": "https://www.cafeinenglish.com/p/kang-kyung-wha-seri-pak-speech-english/",
    "share": "https://www.cafeinenglish.com/d/she-sends-her-warmest-regards/",
    "au": "/audio/9425de5b9060.mp3"
+  },
+  "2026-12-14": {
+   "en": "You don't look a day older.",
+   "ko": "하나도 안 변했네요.",
+   "desc": "오랜만에 만난 사람에게 건네는 칭찬. 강경화 대사가 박세리에게 한 말이에요.",
+   "url": "https://www.cafeinenglish.com/p/kang-kyung-wha-seri-pak-speech-english/",
+   "share": "https://www.cafeinenglish.com/d/you-dont-look-a-day-older/",
+   "au": "/audio/e044d21abc8f.mp3"
   }
  }
 }
