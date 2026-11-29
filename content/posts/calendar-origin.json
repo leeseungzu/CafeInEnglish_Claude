@@ -1,0 +1,73 @@
+{
+  "id": "calendar-origin",
+  "cat": "story",
+  "sub": "단어의 유래",
+  "level": "기초",
+  "date": "2026-11-29",
+  "title": "calendar의 뿌리는 로마의 빚 장부, 새 다이어리는 영어로 diary일까",
+  "seo_title": "calendar 어원 - 로마의 빚 장부와 다이어리·플래너 영어 차이",
+  "lead": "로마의 이자 장부에서 내년 일정 수첩까지, 달력 한 단어의 길",
+  "description": "calendar는 로마에서 매달 1일 이자를 적던 장부(calendarium)에서 왔어요. 아우구스투스의 '그리스 달력 1일' 농담과, 일정 수첩을 미국은 planner, 영국은 diary로 부르는 차이도 담았어요.",
+  "og": {
+    "en": "calendar ← calendarium",
+    "ko": "달력의 뿌리는 빚을 적는 장부였다"
+  },
+  "icon": "ledger",
+  "chat": {
+    "q": "Are you buying a new diary?",
+    "a": "Not a diary, a planner. I need it for work.",
+    "key": "a planner",
+    "ko": "일기장 말고 일정 수첩. 일할 때 쓰려고."
+  },
+  "thumb": {
+    "text": "calendar",
+    "key": "calendar",
+    "ko": "달력은 원래 빚 장부?"
+  },
+  "related": [],
+  "body_html": "<p>12월이 되면 문구점 가장 좋은 자리에 내년 달력과 다이어리가 깔려요. 그런데 이 <b>calendar</b>라는 단어의 뿌리가 처음 가리킨 건 날짜가 아니라 <b>빚</b>이었어요. 그리고 한국어로 '다이어리'라고 부르는 일정 수첩을 영어로 diary라고 하면, 미국 사람과 영국 사람이 떠올리는 물건이 달라요. 오늘은 달력 한 단어로 로마의 장부에서 내년 일정 수첩까지 가 볼게요.</p>\n<h2>로마의 매달 1일, 이자를 내는 날</h2>\n<p>로마 달력에서 매달 첫날은 <b>kalendae</b>(칼렌다이)라고 불렀어요. 영어로는 calends라고 옮겨요. 이 날은 그냥 '1일'이 아니었어요. 어원 사전 Etymonline은 calendar를 이렇게 설명해요.</p>\n<div class=\"box\"><p><b>\"the first day of the Roman month, when debts fell due and accounts were reckoned\"</b><br><span style=\"color:#8B95A1\">로마 달력의 매달 첫날, 빚을 갚아야 하고 장부를 셈하던 날 (Etymonline 'calendar')</span></p></div>\n<p>그래서 빚과 이자를 적던 장부를 <b>calendarium</b>(칼렌다리움)이라고 불렀어요. 19세기 고전 사전인 스미스의 『그리스·로마 고대 사전』은 calendarium을 채권자가 빚진 사람의 이름과 금액을 적어 두던 장부라고 풀고, 빌린 돈의 이자가 매달 kalendae에 돌아왔기 때문에 장부에 이 이름이 붙었다고 설명해요. 메리엄웹스터 사전의 어원 설명도 같아요. 라틴어 kalendārium을 '매달 1일에 내는 대출 이자를 적은 책, 회계 장부'로 풀어요.</p>\n<p><mark class=\"hl2\">calendar의 뿌리인 calendarium은 날짜를 보여 주는 물건이 아니라, 매달 1일에 누가 얼마를 내야 하는지 적은 돈의 기록이었어요.</mark> 달마다 돌아오는 날짜와 돈이 한 장부에 묶여 있었던 거예요. 지금도 카드값과 월세가 매달 정해진 날 빠져나가는 걸 생각하면, 2천 년 전 장부와 우리 달력이 아주 먼 사이는 아니에요.</p>\n<p>kalendae라는 이름은 '엄숙하게 알리다'라는 라틴어 calare(그리스어 kalein '부르다')와 이어진다고 봐요. Etymonline과 옥스퍼드 러너스 사전이 같은 설명을 해요. Etymonline에 따르면 로마에서는 신관이 초승달을 보고 그달의 노나이(5일이나 7일)까지 며칠 남았는지 알렸고, 그렇게 '알리는 날'이 달의 첫날 이름이 됐다는 거예요.</p>\n<h2>빚 장부가 성인들의 날짜표가 되기까지</h2>\n<p>장부를 뜻하던 말이 어떻게 지금의 달력이 됐을까요? Etymonline은 초기 교회가 이 단어를 가져다 <b>성인(聖人)과 그 축일을 적은 목록</b>에 썼다고 설명해요. 돈을 갚는 날의 기록이, 해마다 돌아오는 축일의 기록으로 옮겨 간 거예요. 영어에는 13세기 무렵 이 말이 들어왔어요.</p>\n<figure class=\"fig\"><img src=\"/images/story-calendar-tres-riches-heures-january.webp\" alt=\"15세기 기도서 『베리 공작의 매우 호화로운 기도서』의 1월 그림. 위쪽 파란 반원에는 별이 뿌려진 하늘과 가운데 해를 싣고 달리는 마차가 그려져 있고, 아래에는 푸른 옷을 입고 털모자를 쓴 베리 공작이 오른쪽에 앉아 흰 식탁보가 깔린 긴 식탁에서 사람들을 맞는 새해 잔치 장면이 화려한 색으로 펼쳐진다\" width=\"646\" height=\"1000\" loading=\"lazy\"><figcaption>림뷔르흐 형제가 그린 『베리 공작의 매우 호화로운 기도서』 달력의 1월 그림(1412~1416년경). 프랑스 샹티이 콩데 미술관 소장 (위키미디어 공용, 퍼블릭 도메인).</figcaption></figure>\n<p>이 그림이 그 '교회의 달력'이 어떻게 생겼는지 보여 줘요. 중세 유럽의 기도서는 보통 맨 앞에 특정 연도와 상관없이 해마다 쓰는 <b>축일·성인의 날 달력</b>을 실었고, 달마다 그달에 하는 일을 그림으로 곁들이곤 했어요. 『베리 공작의 매우 호화로운 기도서』는 그중에서도 가장 유명한 책이에요. 림뷔르흐 형제가 1416년 세상을 떠나 미완성으로 남았고, 1480년대에 화가 장 콜롱브가 마무리했어요. 달력 그림마다 위쪽 반원에 해의 마차와 그달의 황도 별자리가 그려져 있고, 1월 그림은 베리 공작이 새해 첫날 잔치를 여는 장면이에요. 빚 장부에서 출발한 단어가 이렇게 한 해를 한눈에 보여 주는 물건의 이름이 됐어요.</p>\n<h2>'그리스 달력의 1일에 갚겠다', 아우구스투스의 농담</h2>\n<p>kalendae는 로마식 날짜 이름이었어요. 그리스 사람들은 날짜를 kalendae로 세지 않았으니, 그리스 달력에는 'kalendae'라는 날이 아예 없었던 거죠. 여기서 재미있는 말이 하나 나와요. 로마 역사가 수에토니우스는 『황제 열전』의 아우구스투스 편(87장)에서 황제가 편지에 즐겨 쓴 말버릇을 모아 두었는데, 그중 하나가 이거예요.</p>\n<div class=\"box\"><p><b>\"they will pay on the Greek Kalends\"</b><br><span style=\"color:#8B95A1\">그 사람들은 그리스 달력의 1일에 갚을 거다 (수에토니우스 『아우구스투스의 생애』 87장, 롤프 영역)</span></p></div>\n<p>수에토니우스에 따르면 아우구스투스는 어떤 사람들이 <b>절대 갚지 않을 거라는 뜻</b>으로 이 말을 썼어요. 그리스 달력에 없는 날에 갚겠다는 건 영영 안 갚겠다는 말이에요. 이자 내는 날을 아는 로마 사람이라면 바로 알아들었을 농담이에요.</p>\n<p>이 말은 영어에도 <b>Greek calends</b>로 들어왔어요. 메리엄웹스터는 '결코 오지 않을 때'로 풀고, 라틴어 ad kalendas graecas solvere가 '갚지 않고 넘어가다'라는 뜻이었다고 적어요. 다만 지금 일상 대화에서 Greek calends를 들을 일은 거의 없어요. 같은 뜻으로 미국 사람들이 실제로 쓰는 말은 메리엄웹스터가 '미국, 비격식'으로 싣는 <b>when pigs fly</b>(돼지가 날면)예요. 영국에서는 pigs might fly라고도 해요. 둘 다 '오지 않을 날'로 '절대 안 된다'를 말하는 같은 발상이에요.</p>\n<div class=\"box\"><ul class=\"ex\">\n<li><span class=\"en\">He'll pay me back when pigs fly.</span><span class=\"ko\">걔가 그 돈 갚을 일은 없을 거야.</span></li>\n<li><span class=\"en\">Our team's going to finish early? Sure, when pigs fly.</span><span class=\"ko\">우리 팀이 일찍 끝낸다고? 그래, 해가 서쪽에서 뜨면.</span></li>\n</ul></div>\n<h2>새 다이어리, 영어로도 diary일까</h2>\n<p>이제 12월 문구점으로 돌아와 볼게요. 한국어에서 '다이어리'는 보통 날짜 칸에 약속과 할 일을 적는 일정 수첩이에요. 그런데 영어 diary의 뜻은 어느 나라 영어냐에 따라 달라요.</p>\n<p>옥스퍼드 러너스 사전(영국 기준)은 diary의 뜻을 둘로 나눠요. 첫째는 <b>그날 겪은 일과 속마음을 적는 책</b>, 즉 일기장이에요. 둘째는 '영국 영어'라는 표시를 달고 <b>한 해의 날마다 칸이 있어서 앞으로 할 일을 적는 책이나 앱</b>, 즉 일정 수첩이에요. 롱맨 사전도 일정 수첩 뜻에 '특히 영국 영어'라는 표시를 달고, 미국 영어로는 calendar라고 적어요.</p>\n<p>반면 옥스퍼드의 미국 영어 사전은 diary에 일기장 뜻 하나만 실어요. 그리고 낱말 비교 설명에서 이렇게 짚어요. 앞으로 할 일을 적는 날짜별 수첩은 <b>planner</b>나 <b>datebook</b>이라고 하고, 책상에 두거나 벽에 걸고 약속을 적는 건 <b>calendar</b>라고요. 같은 사전의 calendar 항목에도 '하루하루 할 일의 기록, 또는 그걸 적는 책이나 소프트웨어'라는 뜻이 있어요. 휴대폰 일정 앱도 calendar인 이유예요.</p>\n<div class=\"tbl\"><table class=\"cmp\"><thead><tr><th>한국어로 부르는 것</th><th>미국 영어</th><th>영국 영어</th></tr></thead><tbody><tr><td>일기장</td><td>diary, journal</td><td>diary, journal</td></tr><tr><td>일정 수첩 (다이어리)</td><td>planner (datebook)</td><td>diary, planner</td></tr><tr><td>벽걸이·탁상 달력</td><td>calendar</td><td>calendar</td></tr><tr><td>휴대폰 일정 앱</td><td>calendar</td><td>calendar (diary)</td></tr></tbody></table></div>\n<p>그러니까 런던 사무실에서 \"It's in my diary.\"라고 하면 '일정에 넣어 뒀어요'라는 아주 평범한 말이에요. 미국에서는 diary를 일정이라는 뜻으로 거의 쓰지 않아서, 미국 동료에게는 영국식 표현으로 들려요. <mark class=\"hl2\">일정 수첩은 planner, 일정 앱과 달력은 calendar라고 하면 미국에서도 영국에서도 통해요.</mark> 일정을 말할 때 쓰는 put it on my calendar는 <a href=\"/p/this-vs-next/\">this와 next 구별</a> 글의 대화에도 나와요.</p>\n<h2>실제 대화 · 연말 문구점에서</h2>\n<ul class=\"ex talk\">\n<li class=\"them\"><span class=\"en\">Are you buying a new diary?</span><span class=\"ko\">새 일기장 사려고?</span></li>\n<li class=\"me\"><span class=\"en\">Not a diary, a planner. I need it for work next year.</span><span class=\"ko\">일기장 말고 일정 수첩. 내년에 일할 때 쓰려고.</span></li>\n<li class=\"them\"><span class=\"en\">Don't you just use the calendar on your phone?</span><span class=\"ko\">그냥 휴대폰 캘린더 쓰지 않아?</span></li>\n<li class=\"me\"><span class=\"en\">I do, but I like writing things down. It helps me remember.</span><span class=\"ko\">쓰긴 하는데, 손으로 적는 게 좋아. 그래야 기억이 나.</span></li>\n</ul>\n<p>상대는 diary(일기장)냐고 물었고, 나는 planner라고 바로잡았어요. 미국 영어에서는 이렇게 planner 한 단어로 정리돼요. 회사에서는 calendar가 일정 그 자체를 가리키는 말로 자주 쓰여요.</p>\n<div class=\"box\"><ul class=\"ex\">\n<li><span class=\"en\">Let me check my calendar and get back to you.</span><span class=\"ko\">일정 확인해 보고 다시 연락드릴게요.</span></li>\n<li><span class=\"en\">I'll send you a calendar invite for Thursday.</span><span class=\"ko\">목요일로 일정 초대 보내 드릴게요.</span></li>\n<li><span class=\"en\">My calendar is pretty full until the end of the year.</span><span class=\"ko\">연말까지 일정이 꽤 차 있어요.</span></li>\n</ul></div>\n<h2>철자 하나, 모음 하나로 다른 단어가 되는 곳</h2>\n<div class=\"box\"><ul class=\"ex fix\">\n<li><span class=\"ctx\">달력을 영어로 쓸 때</span><span class=\"no\">a new calender</span><span class=\"en\">a new calendar</span><span class=\"ko\">새 달력</span><span class=\"why\"><b>왜?</b>calendar는 -dar로 끝나요. calender는 메리엄웹스터에 따로 실린 다른 단어로, 천이나 종이를 롤러 사이에 눌러 매끄럽게 펴는 기계예요. 17세기 전에는 calendar를 calender로 쓰기도 했지만 지금은 틀린 철자예요.</span></li>\n<li><span class=\"ctx\">일정 수첩을 샀다고 할 때</span><span class=\"no\">I bought a new dairy.</span><span class=\"en\">I bought a new planner.</span><span class=\"ko\">새 다이어리 샀어.</span><span class=\"why\"><b>왜?</b>dairy는 유제품, 또는 낙농장·유제품 가게예요. 철자를 바로잡아 diary라고 해도 미국 영어에선 일기장이라, 일정 수첩이면 planner가 정확해요.</span></li>\n<li><span class=\"ctx\">미국 동료에게 일정을 확인할 때</span><span class=\"no\">Let me check my diary.</span><span class=\"en\">Let me check my calendar.</span><span class=\"ko\">일정 좀 확인해 볼게요.</span><span class=\"why\"><b>왜?</b>영국에서는 my diary도 자연스럽지만, 미국 사전은 일정을 적는 건 calendar로 안내해요. 상대가 어디 영어를 쓰는지 모르면 calendar가 무난해요.</span></li>\n</ul></div>\n<p>1월부터 12월까지 달 이름에 남은 로마 달력 이야기는 <a href=\"/p/months-in-english/\">December는 왜 12월일까</a>에서 이어서 볼 수 있어요.</p>\n<h2>발음과 억양</h2>\n<p>calendar는 /ˈkælɪndər/로 <b>\"캘린더\"</b>, 강세는 첫음절 '캘'에 있어요. 둘째, 셋째 음절은 약하게 '린더'로 흘려서 \"캘-린더\"처럼 앞을 세게 말해요. diary는 /ˈdaɪəri/로 <b>\"다이어리\"</b>, 첫음절 '다이'에 힘을 줘요. 미국에서는 \"다이리\"처럼 두 음절로 줄여 말하는 경우도 많아요. 헷갈리는 dairy는 미국 영어로 /ˈderi/, <b>\"데리\"</b>처럼 두 음절에 가깝고, 영국 영어로는 /ˈdeəri/ \"데어리\"예요. 철자는 i와 a의 순서만 다른데, 소리는 '다이'와 '데'로 확실히 갈려요. planner는 <b>\"플래너\"</b>, 첫음절 '플래'에 강세가 있어요. 문장으로 이어 말하면 Let me check my calendar는 check와 cal-에 힘이 실려 <b>\"렛미 첵 마이 캘린더\"</b>처럼 들려요.</p>\n<p>로마 사람에게 calendarium을 펼친다는 건 이번 달 1일에 누가 얼마를 내야 하는지 확인하는 일이었어요. 내년 달력을 펼칠 때는 갚을 돈 대신 하고 싶은 일부터 적어 보면 어떨까요.</p>\n<p class=\"src\" style=\"font-size:13px;color:#8B95A1\">참고: Etymonline 'calendar'·'calends', Merriam-Webster 'calendar'·'Greek calends'·'when pigs fly'·'calender', William Smith 『A Dictionary of Greek and Roman Antiquities』(1875) 'Calendarium'(LacusCurtius), Suetonius 『The Life of Augustus』 87 (J. C. Rolfe 영역), Oxford Learner's Dictionaries 'calendar'·'diary'·'dairy'(영국판·미국판), Longman Dictionary of Contemporary English 'diary', Wikipedia 'Calends'·'Très Riches Heures du Duc de Berry', Encyclopaedia Britannica 'Très Riches Heures du duc de Berry', Harvard Library 'Picturing Prayer: Structure of a Book of Hours'. 이미지: 위키미디어 공용(퍼블릭 도메인).</p>",
+  "quiz": [
+    {
+      "tag": "영어 이야기",
+      "q": "calendar의 뿌리인 라틴어 calendarium은 원래 어떤 물건이었을까요?",
+      "sub": "",
+      "options": [
+        "별자리를 그린 하늘 지도",
+        "매달 1일에 내는 빚과 이자를 적은 장부",
+        "황제의 생일을 적은 기념책",
+        "농사짓는 날을 적은 달력"
+      ],
+      "answer": 1,
+      "explain": "로마에서는 매달 첫날(kalendae)에 빚과 이자를 갚았어요. 그래서 채권자가 빚진 사람과 금액을 적던 장부를 calendarium이라고 불렀고, 이 말이 나중에 교회의 축일 목록을 거쳐 달력이 됐어요.",
+      "mnemonic": "매달 1일(kalendae)에 펼치는 돈 장부 = calendarium"
+    },
+    {
+      "tag": "표현",
+      "q": "미국 동료에게 '내년에 쓸 일정 수첩(다이어리)을 새로 샀어'라고 할 때 가장 정확한 말은?",
+      "sub": "",
+      "options": [
+        "I got a new dairy for next year.",
+        "I got a new calender for next year.",
+        "I got a new planner for next year.",
+        "I got a new schedule for next year."
+      ],
+      "answer": 2,
+      "explain": "미국 영어에서 날짜별로 할 일을 적는 수첩은 planner예요. dairy와 calender는 철자를 잘못 써서 다른 단어(유제품, 천을 눌러 펴는 기계)가 된 경우고, schedule은 일정표 자체를 말해서 '수첩을 샀다'는 뜻이 되지 않아요.",
+      "mnemonic": "plan을 적는 수첩 = planner"
+    },
+    {
+      "tag": "관용구",
+      "q": "아우구스투스가 쓴 'They will pay on the Greek Kalends.'의 뜻은?",
+      "sub": "",
+      "options": [
+        "그리스식으로 이자를 붙여 갚을 거다",
+        "새해 첫날에 갚을 거다",
+        "그리스에 가서 갚을 거다",
+        "절대 갚지 않을 거다"
+      ],
+      "answer": 3,
+      "explain": "kalendae(매달 1일)는 로마식 날짜 이름이라 그리스 달력에는 없었어요. 오지 않는 날에 갚겠다는 건 영영 안 갚는다는 뜻이에요. 지금 미국 영어로는 when pigs fly가 비슷한 발상이에요.",
+      "mnemonic": "그리스 달력엔 1일(kalendae)이 없다 = 그날은 안 온다"
+    }
+  ]
+}
