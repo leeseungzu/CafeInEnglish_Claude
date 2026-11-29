@@ -1015,8 +1015,11 @@ def layout(title, desc, path, body, nav="", data=None, og_type="website", aside=
 <meta name="twitter:image" content="{DOMAIN}{og_img}{_og_v(og_img)}">
 {f'<meta name="google-site-verification" content="{e(SITE["google_verify"])}">' if SITE.get("google_verify") else ""}{f'<meta name="naver-site-verification" content="{e(SITE["naver_verify"])}">' if SITE.get("naver_verify") else ""}
 {ld_html(ld)}{NAVER_CHANNEL_LD if path == "/" else ""}
-<link rel="icon" href="/assets/favicon.svg?v=4" type="image/svg+xml">
-<link rel="icon" href="/assets/favicon-32.png?v=4" sizes="32x32" type="image/png">
+<link rel="icon" href="/favicon.ico?v=5" sizes="48x48">
+<link rel="icon" href="/assets/favicon.svg?v=5" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-96.png?v=5" sizes="96x96" type="image/png">
+<link rel="icon" href="/assets/favicon-48.png?v=5" sizes="48x48" type="image/png">
+<link rel="icon" href="/assets/favicon-32.png?v=5" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=4">
 <link rel="icon" href="/assets/icon-192.png?v=4" sizes="192x192" type="image/png">
 <meta name="theme-color" content="#FFFFFF">
@@ -3886,6 +3889,8 @@ def build():
     before = {f for f in OUT.rglob("*") if f.is_file()} if OUT.exists() else set()
     OUT.mkdir(exist_ok=True)
     shutil.copytree(ASSETS, OUT / "assets", dirs_exist_ok=True)
+    if (ASSETS / "favicon.ico").exists():
+        shutil.copy(ASSETS / "favicon.ico", OUT / "favicon.ico")  # 구글·유튜브 아이콘은 루트 /favicon.ico부터 찾는다
     (OUT / "assets" / "site.css").write_text(STYLE_CSS, "utf-8")
     (OUT / "assets" / "dark.css").write_text(DARK_CSS, "utf-8")
     (OUT / "search.json").write_text(search_index(), "utf-8")
