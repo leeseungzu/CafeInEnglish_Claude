@@ -1258,21 +1258,29 @@ def post_tidy(html):
 
 
 def en_hyph(html):
-    """휴대폰 본문 양쪽 맞춤용(2026-11-30): 본문 텍스트 속 6글자 이상 영어 단어를 <span lang="en">으로 감싸
-    CSS hyphens:auto가 영어 단어를 하이픈으로 나눌 수 있게 한다(긴 영어 단어 때문에 줄 사이 간격이 벌어지는 것 방지)."""
-    out, skip = [], 0
+    """휴대폰 본문 양쪽 맞춤용(2026-11-30): 일반 본문 문단(<p>, 클래스 없는 목록의 <li>) 속 6글자 이상 영어 단어를
+    <span lang="en">으로 감싸 CSS hyphens:auto가 하이픈으로 나눌 수 있게 한다.
+    클래스가 붙은 요소(예문 .en/.ko, 장면 카드, 박스 등) 안은 절대 건드리지 않는다 — 그 안을 감싸면
+    <span class="en">(.*?)</span> 정규식이 문장을 중간에서 끊어 듣기 버튼 위치·음성 매칭이 깨진다(2026-11-30 수정)."""
+    VOID = {"br", "img", "hr", "input", "source", "wbr", "meta", "link", "col", "area", "track", "embed", "param"}
+    out, stack = [], []
     for part in re.split(r"(<[^>]+>)", html):
         if part.startswith("<"):
-            t = part.lower()
-            if t.startswith(("<script", "<style", "<svg", "<code")):
-                skip += 1
-            elif t.startswith(("</script", "</style", "</svg", "</code")):
-                skip = max(0, skip - 1)
+            m = re.match(r"<\s*(/)?\s*([a-zA-Z0-9]+)([^>]*)>", part)
+            if m:
+                close, name, rest = m.group(1), m.group(2).lower(), m.group(3)
+                if close:
+                    for i in range(len(stack) - 1, -1, -1):
+                        if stack[i][0] == name:
+                            del stack[i:]
+                            break
+                elif name not in VOID and not rest.rstrip().endswith("/"):
+                    stack.append((name, "class=" in rest or "id=" in rest))
             out.append(part)
-        elif skip or not part:
-            out.append(part)
-        else:
-            out.append(re.sub(r"(?<![A-Za-z&#])([A-Za-z][A-Za-z’']{5,})(?![A-Za-z;])", r'<span lang="en">\1</span>', part))
+            continue
+        ok = part and stack and any(n in ("p", "li") for n, _ in stack) and not any(c for _, c in stack) \
+            and not any(n in ("script", "style", "svg", "code", "button", "a") for n, _ in stack)
+        out.append(re.sub(r"(?<![A-Za-z&#])([A-Za-z][A-Za-z\u2019']{5,})(?![A-Za-z;])", r'<span lang="en">\1</span>', part) if ok else part)
     return "".join(out)
 
 
