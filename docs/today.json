@@ -1,13 +1,5 @@
 {
  "days": {
-  "2026-11-27": {
-   "en": "I really appreciate it.",
-   "ko": "정말 고마워요",
-   "desc": "방금 받은 도움을 it으로 받아 고마움을 한 번 더 눌러 말해요. appreciate는 동사라 I'm을 붙이지 않아요.",
-   "url": "https://www.cafeinenglish.com/p/thank-appreciate-grateful/",
-   "share": "https://www.cafeinenglish.com/d/i-really-appreciate-it/",
-   "au": "/audio/ec736a126306.mp3"
-  },
   "2026-11-28": {
    "en": "Sure, take your time.",
    "ko": "물론이죠, 천천히 하세요",
@@ -143,6 +135,14 @@
    "url": "https://www.cafeinenglish.com/p/kang-kyung-wha-seri-pak-speech-english/",
    "share": "https://www.cafeinenglish.com/d/you-dont-look-a-day-older/",
    "au": "/audio/e044d21abc8f.mp3"
+  },
+  "2026-12-15": {
+   "en": "Any plans over Christmas?",
+   "ko": "크리스마스 연휴에 계획 있어?",
+   "desc": "연휴 계획을 물을 때. over는 연휴의 처음부터 끝까지를 덮어요.",
+   "url": "https://www.cafeinenglish.com/p/at-christmas-on-christmas-day/",
+   "share": "https://www.cafeinenglish.com/d/any-plans-over-christmas/",
+   "au": "/audio/022cb84ad550.mp3"
   }
  }
 }

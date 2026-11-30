@@ -85,6 +85,8 @@
       // 모드 바꾼 직후 휴대폰 아래 탭이 이전 색으로 남는 문제: 탭 줄을 한 번 다시 그리기 (2026-11-26)
       const tb = $(".tabbar"), rp = () => { if (!tb) return; tb.style.display = "none"; void tb.offsetHeight; tb.style.display = ""; };
       requestAnimationFrame(() => requestAnimationFrame(rp)); setTimeout(rp, 350);
+      // 아래 탭·위쪽 칸의 움직이는 선택 표시(.glide)는 처음 색을 복사해 두므로, 모드를 바꿀 때마다 다시 칠하게 알려요 (2026-12-01)
+      const th = () => document.dispatchEvent(new Event("cafe-theme")); requestAnimationFrame(() => requestAnimationFrame(th)); setTimeout(th, 350);
     };
     const set = t => { try { t === "auto" ? localStorage.removeItem("theme") : localStorage.setItem("theme", t); } catch (e) {} apply(); };
     if (mq) (mq.addEventListener ? mq.addEventListener("change", apply) : mq.addListener(apply));
@@ -1296,6 +1298,7 @@ if ("serviceWorker" in navigator) addEventListener("load", () => navigator.servi
       }
     };
     skin();
+    document.addEventListener("cafe-theme", skin);  // 라이트↔다크 전환 때 선택 표시 색 다시 맞추기 (2026-12-01)
     const cur = idxOn(c);
     if (pend && pend.k === keyOf(c) && pend.from !== cur && items(c)[pend.from]) {
       place(pend.from, false); busy = now(); requestAnimationFrame(() => place(cur, true));
