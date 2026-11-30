@@ -766,7 +766,7 @@ def share_block(label, print_label="출력"):
             + END_APP)
 
 
-AUTHOR_SIG = (f'<div class="au-s no-print"><img src="/assets/logo-mark.png?v=4" alt="" width="40" height="40" loading="lazy">'
+AUTHOR_SIG = (f'<div class="au-s no-print"><img src="/assets/logo-mark-s.webp?v=1" alt="" width="40" height="40" loading="lazy">'
               f'<div><b>{AUTHOR_NAME}</b><span>직접 공부하며 정리한 영어를 나눠요 · <a href="/contact/">의견 남기기</a> · <a href="/about/">소개</a></span></div></div>')
 
 
@@ -1031,7 +1031,7 @@ def layout(title, desc, path, body, nav="", data=None, og_type="website", aside=
 </head>
 <body{' class="pg-gray"' if "nb-band" in body[:600] else (' class="is-post"' if body.startswith('<div class="pv2">') else "")}>{'<div id="prog" aria-hidden="true"></div>' if (body.startswith('<div class="pv2">') or (path.startswith("/tools/") and path != "/tools/")) else ""}
 <header class="top{" top-gray" if "m-home" in body else ""}"><div class="top-in">
-  <a class="logo" href="/"><img class="logo-mark" src="/assets/logo-mark.png?v=4" alt="" width="30" height="30">카페인영어 <i>CafeInEnglish</i></a>
+  <a class="logo" href="/"><img class="logo-mark" src="/assets/logo-mark-s.webp?v=1" alt="" width="30" height="30">카페인영어 <i>CafeInEnglish</i></a>
   <nav class="nav">{navlinks}<button class="srch-btn nav-srch" type="button" aria-label="표현 검색"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button></nav>
   {room}
 </div></header>
@@ -2060,7 +2060,9 @@ def page_home():
   <div class="hs-track" id="hs-track">{slides}</div>
   <div class="hs-ctl"><button type="button" class="hs-btn" id="hs-prev" aria-label="이전 표현"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg></button><button type="button" class="hs-btn" id="hs-next" aria-label="다음 표현"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg></button><span class="hs-dots" id="hs-dots"></span><a class="hs-all" href="/today/">지난 한 잔 모두 보기 ›</a></div>
 </section>"""
-    slides_js = json.dumps(slides_data, ensure_ascii=False).replace("</", "<\\/")
+    # 속도(2026-11-30): 홈에는 PC 슬라이드(hs-track)가 없어 vis·desc·cat을 쓰지 않음 → 인라인 JS에서 뺀다 (90KB → 약 25KB)
+    _slim = [{k: v for k, v in d.items() if k not in ("vis", "desc", "cat")} for d in slides_data]
+    slides_js = json.dumps(_slim, ensure_ascii=False).replace("</", "<\\/")
     hero_js = """<script>(function(){var L=%s,n=Math.min(7,L.length);if(!n)return;var day=Math.floor((Date.now()/1000+9*3600)/86400),i0=day%%L.length,tr=document.getElementById("hs-track");
 if(i0!==%d){var x=function(t){return String(t).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})};
 var lab=function(k){if(!k)return"오늘의 한 잔";if(k===1)return"어제의 한 잔";var d=new Date((day-k)*86400000);return(d.getUTCMonth()+1)+"월 "+d.getUTCDate()+"일의 한 잔"};
@@ -2093,8 +2095,13 @@ tr.addEventListener("scroll",function(){clearTimeout(tr._t);tr._t=setTimeout(pai
     PER = 8
     allitems = sorted([("p", p) for p in POSTS if p["cat"] != "journal"] + [("t", t) for t in THINKS],  # 카영 일지는 방향 정할 때까지 홈 목록에서 뺌
                       key=lambda x: (x[1].get("date", ""), x[1]["id"]), reverse=True)
-    arts = "".join((post_card(o) if k == "p" else think_card(o)).replace('<a class="card', f'<a data-pg="{n // PER + 1}" class="card' + (" pg-hide" if n >= PER else ""), 1)
-                   for n, (k, o) in enumerate(allitems))
+    _cards = [(post_card(o) if k == "p" else think_card(o)).replace('<a class="card', f'<a data-pg="{n // PER + 1}" class="card' + (" pg-hide" if n >= PER else ""), 1)
+              for n, (k, o) in enumerate(allitems)]
+    # 속도(2026-11-30): 홈 HTML에는 첫 페이지 8개만. 나머지는 /home-more.json에 두고 '더 펼쳐보기'를 누를 때 불러온다 (DOM 2,500 → 약 900)
+    arts = "".join(_cards[:PER])
+    _more = json.dumps({"html": "".join(_cards[PER:])}, ensure_ascii=False)
+    (OUT / "home-more.json").write_text(_more, "utf-8")
+    _more_v = hashlib.md5(_more.encode()).hexdigest()[:8]
     pages_n = (len(allitems) + PER - 1) // PER
     pager = ('<nav class="pager" id="pager" aria-label="페이지">'
              + "".join(f'<button type="button" class="{"on" if i == 1 else ""}" data-pg="{i}">{i}</button>' for i in range(1, pages_n + 1))
@@ -2178,7 +2185,7 @@ tr.addEventListener("scroll",function(){clearTimeout(tr._t);tr._t=setTimeout(pai
 <section class="nh-new"><h2>방금 올라온 글</h2><p class="nh-sub">새로 올라온 표현과 영상 글</p><div class="cards list nh-grid" id="all-arts">{arts}</div>{more_btn}</section>
 </div>{hero_js}
 <script>(function(){{var s=document.getElementById("nh-srb");if(s)s.onclick=function(){{document.getElementById("nh-srg").classList.add("all");s.remove()}}}})();</script>
-<script>(function(){{var b=document.getElementById("nh-exp");if(!b)return;var pg=1;b.onclick=function(){{pg++;var h=document.querySelectorAll('#all-arts [data-pg="'+pg+'"]');[].forEach.call(h,function(c){{c.classList.remove("pg-hide")}});if(!document.querySelector('#all-arts .pg-hide'))b.remove()}}}})();</script>
+<script>(function(){{var b=document.getElementById("nh-exp");if(!b)return;var pg=1,box=document.getElementById("all-arts"),ld=null,show=function(){{pg++;var h=box.querySelectorAll('[data-pg="'+pg+'"]');[].forEach.call(h,function(c){{c.classList.remove("pg-hide")}});if(!box.querySelector('.pg-hide'))b.remove()}};b.onclick=function(){{if(!ld)ld=fetch("/home-more.json?v={_more_v}").then(function(r){{return r.json()}}).then(function(j){{box.insertAdjacentHTML("beforeend",j.html)}});b.disabled=true;ld.then(function(){{b.disabled=false;show()}},function(){{b.disabled=false;ld=null}})}}}})();</script>
 """
     vp = hv
     ld = [{"@type": "WebSite", "name": "카페인영어 CafeInEnglish", "alternateName": "카페인영어", "url": DOMAIN + "/", "inLanguage": "ko"}, ORG]

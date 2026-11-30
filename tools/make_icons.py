@@ -55,6 +55,8 @@ mascot(48, .95, .22).save(A / "favicon-48.png", optimize=True)
 mascot(96, .95, .22).save(A / "favicon-96.png", optimize=True)
 mascot(256, .95, .22).save(A / "favicon.ico", sizes=[(16, 16), (32, 32), (48, 48)])
 mascot(240, .95, .24).save(A / "logo-mark.png", optimize=True)
+# 사이트 머리 로고·글쓴이 서명용 작은 파일(34px × 3배). 큰 PNG(88KB)를 그대로 쓰면 모바일 속도가 떨어짐 (2026-11-30)
+mascot(120, .95, .24).save(A / "logo-mark-s.webp", quality=90, method=6)
 buf = io.BytesIO(); mascot(96, .95, .22).save(buf, "PNG", optimize=True)
 (A / "favicon.svg").write_text(
     '<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 96 96">'

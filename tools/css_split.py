@@ -131,6 +131,9 @@ def split_site_css(out, light_css, dark_css, css_v, dark_v):
         g = group_of(str(f.relative_to(out)).replace("\\", "/"))
         pages.setdefault(g, []).append(f)
         toks.setdefault(g, set()).update(TOK.findall(h))
+    hm = out / "home-more.json"  # 홈 '더 펼쳐보기'로 나중에 붙는 카드도 홈 CSS에 포함
+    if hm.exists() and "home" in toks:
+        toks["home"].update(TOK.findall(hm.read_text("utf-8", errors="ignore")))
     (out / "assets" / "css").mkdir(parents=True, exist_ok=True)
     report = []
     for g, files in pages.items():
