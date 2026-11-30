@@ -1257,6 +1257,25 @@ def post_tidy(html):
     return html
 
 
+def en_hyph(html):
+    """휴대폰 본문 양쪽 맞춤용(2026-11-30): 본문 텍스트 속 6글자 이상 영어 단어를 <span lang="en">으로 감싸
+    CSS hyphens:auto가 영어 단어를 하이픈으로 나눌 수 있게 한다(긴 영어 단어 때문에 줄 사이 간격이 벌어지는 것 방지)."""
+    out, skip = [], 0
+    for part in re.split(r"(<[^>]+>)", html):
+        if part.startswith("<"):
+            t = part.lower()
+            if t.startswith(("<script", "<style", "<svg", "<code")):
+                skip += 1
+            elif t.startswith(("</script", "</style", "</svg", "</code")):
+                skip = max(0, skip - 1)
+            out.append(part)
+        elif skip or not part:
+            out.append(part)
+        else:
+            out.append(re.sub(r"(?<![A-Za-z&#])([A-Za-z][A-Za-z’']{5,})(?![A-Za-z;])", r'<span lang="en">\1</span>', part))
+    return "".join(out)
+
+
 def post_dress(html, tint):
     html = post_tidy(html)
     # 'X = 뜻' 상자는 소제목과 상관없이 뜻 카드로 (B안: 수식 같은 '=' 없이 표현을 크게, 뜻은 아래)
@@ -1440,7 +1459,7 @@ def page_post(p):
         parts.append('<span id="top-video"></span>' + video_block(video, p["title"], "표현의 <b>듣기</b>·<b>3번 반복</b>으로 따라 말해 보세요", p.get("video_from", "")))
         parts.append(study_steps(p))
     toc = []
-    _body = post_dress(add_heading_ids(alt_chips(p.get("body_html", "")), toc), tint)
+    _body = en_hyph(post_dress(add_heading_ids(alt_chips(p.get("body_html", "")), toc), tint))
     if video:
         _body = scene_dress(_body, p)
     _h2 = [m.start() for m in re.finditer(r"<h2[ >]", _body)]

@@ -3907,9 +3907,10 @@ button.np,a.np{all:unset;box-sizing:border-box;display:flex;align-items:center;g
 .nb2 .rt-card .rt-step.open .rt-pl.d{background:#3182F6!important;color:#fff!important}
 .nb2 .rt-card .rt-step.open .ks,.nb2 .rt-card .rt-step.open .rt-qz button{background:#F7F8FA!important}
 
-/* 휴대폰 글 본문 (2026-11-26): 오른쪽 끝이 들쭉날쭉하지 않게 양쪽 맞춤. 한글은 글자 단위로 줄을 넘겨 단어 사이가 벌어지지 않게 */
+/* 휴대폰 글 본문 (2026-11-26, 11-30 보완): 오른쪽 끝이 들쭉날쭉하지 않게 양쪽 맞춤. 긴 영어 단어는 build.py en_hyph가 lang=en으로 감싸 하이픈으로 나눈다. 한글은 글자 단위로 줄을 넘겨 단어 사이가 벌어지지 않게 */
 @media (max-width:899px){
-  .pv2 .pb>p,.pv2 .pb>ul:not([class])>li,.pv2 .pb>ol:not([class])>li{text-align:left;word-break:keep-all;overflow-wrap:break-word}
+  .pv2 .pb>p,.pv2 .pb>ul:not([class])>li,.pv2 .pb>ol:not([class])>li{text-align:justify;word-break:normal;overflow-wrap:break-word}
+  .pv2 .pb [lang=en]{-webkit-hyphens:auto;hyphens:auto}
 }
 /* 휴대폰 목차 (2026-11-26): 토스식 연회색 카드. 본문과 위아래 여백, 접힌 상태에 소제목 수, 펼치면 번호 목록 */
 .pv2 .toc-m{background:#F7F8FA;border:0;border-radius:18px;padding:0;margin:24px 0 36px}
