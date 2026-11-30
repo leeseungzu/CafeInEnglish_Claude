@@ -1365,3 +1365,41 @@ if ("serviceWorker" in navigator) addEventListener("load", () => navigator.servi
   addEventListener("touchstart", e => { const a = e.target.closest && e.target.closest(".tabbar a, main .app-seg a"); if (a) send([a.getAttribute("href")]); }, { passive: true });
 })();
 
+
+/* 휴대폰 글 본문 양쪽 맞춤 보정 (2026-12-01)
+   양쪽 맞춤은 줄 끝에 긴 영어 단어(connected, wanna·gonna·gotta처럼 끊을 수 없는 덩어리)가 걸리면
+   그 줄의 단어 사이를 크게 벌려요. 카카오톡 브라우저처럼 영어 하이픈 나누기가 안 되는 곳도 있어서,
+   그린 뒤 문단마다 줄별 단어 사이를 재고, 눈에 띄게 벌어진 줄이 있는 문단만 왼쪽 정렬로 바꿔요. */
+(() => {
+  const mq = window.matchMedia && matchMedia("(max-width: 899px)");
+  const SEL = ".pv2 .pb>p, .pv2 .pb>ul:not([class])>li, .pv2 .pb>ol:not([class])>li";
+  const gappy = p => {
+    const fs = parseFloat(getComputedStyle(p).fontSize) || 16, lim = fs * 0.7;  // 보통 띄어쓰기는 0.25em 안팎 — 0.7em 넘게 벌어진 줄이 있으면 왼쪽 정렬
+    const lines = new Map(), tw = document.createTreeWalker(p, NodeFilter.SHOW_TEXT), r = document.createRange();
+    for (let n = tw.nextNode(); n; n = tw.nextNode()) {
+      const t = n.textContent, re = /\S+/g; let m;
+      while ((m = re.exec(t))) {
+        r.setStart(n, m.index); r.setEnd(n, m.index + m[0].length);
+        for (const b of r.getClientRects()) {
+          if (!b.width) continue;
+          const k = Math.round(b.top / 4);
+          (lines.get(k) || lines.set(k, []).get(k)).push([b.left, b.right]);
+        }
+      }
+    }
+    const ks = [...lines.keys()].sort((a, b) => a - b); ks.pop();  // 마지막 줄은 원래 왼쪽 정렬
+    return ks.some(k => { const w = lines.get(k).sort((a, b) => a[0] - b[0]);
+      for (let i = 1; i < w.length; i++) if (w[i][0] - w[i - 1][1] > lim) return true; return false; });
+  };
+  const run = () => {
+    const ps = document.querySelectorAll(SEL); if (!ps.length) return;
+    ps.forEach(p => { p.style.textAlign = ""; });
+    if (!mq || !mq.matches) return;
+    ps.forEach(p => { if (getComputedStyle(p).textAlign === "justify" && gappy(p)) p.style.textAlign = "left"; });
+  };
+  let tm = 0; const later = () => { clearTimeout(tm); tm = setTimeout(run, 150); };
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", run); else run();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(run);
+  addEventListener("load", run); addEventListener("resize", later);
+  if (mq) (mq.addEventListener ? mq.addEventListener("change", later) : mq.addListener(later));
+})();
