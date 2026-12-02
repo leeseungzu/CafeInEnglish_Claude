@@ -1,15 +1,16 @@
 {
   "id": "quote-and-bill-of-materials",
-  "cat": "journal",
-  "sub": "일하며 쓰는 영어",
+  "cat": "info",
+  "sub": "업무영어",
+  "level": "실전",
   "date": "2026-11-21",
   "title": "재무팀에서 쓰던 말, 견적은 quote, BOM은 bill of materials",
-  "seo_title": "견적은 영어로 quote, BOM 뜻 - 카영 일지 #2",
+  "seo_title": "견적 영어로 quote, BOM 뜻 - estimate와 차이, 결산은 month-end close",
   "lead": "재무팀에서 쓰던 말을 영어로 찾아보다",
-  "description": "견적은 영어로 quote, 원가 계산에 쓰는 BOM은 bill of materials다. 재무팀에서 쓰던 말을 사전으로 확인하고 실제로 쓰는 방식을 정리한 카영 일지.",
+  "description": "견적은 영어로 quote, 원가 계산에 쓰는 BOM은 bill of materials다. 재무팀에서 쓰던 말을 사전으로 확인하고, quote와 estimate의 차이, 결산 영어까지 정리했다.",
   "og": {
     "en": "Can I get a quote?",
-    "ko": "카영 일지 #2, 견적은 영어로"
+    "ko": "견적은 영어로 quote, BOM 뜻"
   },
   "icon": "clipboard",
   "chat": {
@@ -21,7 +22,7 @@
   "thumb": {
     "text": "Get a quote",
     "key": "quote",
-    "ko": "카영 일지 #2"
+    "ko": "견적과 추정, 영어로도 다를까?"
   },
   "related": [
     {

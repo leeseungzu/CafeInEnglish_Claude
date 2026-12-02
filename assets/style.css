@@ -656,6 +656,7 @@ h1,h2,h3{color:var(--text)}
 .chip,.chip.expr,.chip.tip,.chip.video,.chip.think,.chip.speaker{background:var(--soft);color:var(--sub);border-radius:7px;font-weight:600}
 .chip.tip{background:#EEF3DA;color:#4A6310}
 .chip.story{background:#E8F3FF;color:#1B64DA}
+.chip.info{background:#FFF1E6;color:#A8480A}
 .chip.expr{background:#F3EBE1;color:#6B4A2F}
 .chip.video{background:#FCEBE7;color:#A63A2A}
 .chip.think{background:#E9ECE2;color:#3B4430}

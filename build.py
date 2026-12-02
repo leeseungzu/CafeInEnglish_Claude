@@ -15,18 +15,18 @@ CONTENT, ASSETS, OUT = ROOT / "content", ROOT / "assets", ROOT / "docs"
 
 SITE = json.loads((CONTENT / "site.json").read_text("utf-8"))
 DOMAIN = SITE["domain"].rstrip("/")
-CATS = {"video": "영상으로 배우기", "expr": "영어 표현", "tip": "영어 꿀팁", "story": "영어 이야기", "journal": "카영 일지", "think": "사유의 문장"}
+CATS = {"video": "영상으로 배우기", "expr": "영어 표현", "tip": "영어 꿀팁", "story": "영어 이야기", "info": "영어 정보", "journal": "카영 일지", "think": "사유의 문장"}
 NAV_CATS = ("video", "expr", "tip", "story")  # 카테고리 순서 (메뉴는 아래 NAV_GROUPS로 묶어서 보여 줘요)
 # 위쪽 메뉴 (2026-10-23 정리): 영상(영상으로 배우기·사유의 문장) · 영어 공부(표현·꿀팁·이야기) · 영어 도구
 NAV_GROUPS = [("video", "/category/watch/", "영상으로 배우기", "영상", ("watch", "video", "think")),
-              ("study", "/category/study/", "영어 공부", "공부", ("study", "expr", "tip", "story", "journal")),
+              ("study", "/category/study/", "영어 공부", "공부", ("study", "expr", "tip", "story", "info", "journal")),
               ("tools", "/tools/", "영어 도구", "도구", ("tools",))]
-STUDY_CATS = ("expr", "tip", "story", "journal")  # 카영 일지(2026-11-20): 운영자의 공부·제작 기록
+STUDY_CATS = ("expr", "tip", "story", "info")  # 영어 정보(2026-12-02): 일지 칸 자리를 정보로. 카영 일지는 /category/journal/ 주소만 남기고 탭에서 뺌
 WATCH_VIEW = ("watch", "video", "think")  # 영상 칸 전환: 전체 · 영상으로 배우기 · 사유의 문장 (전체 = /category/watch/, 2026-10-24)
-STUDY_VIEW = ("study",) + STUDY_CATS  # 영어 공부 칸 전환: 전체 · 표현 · 꿀팁 · 이야기 (전체 = /category/study/, 2026-10-24)
+STUDY_VIEW = ("study",) + STUDY_CATS  # 영어 공부 칸 전환: 전체 · 표현 · 꿀팁 · 이야기 · 정보 (전체 = /category/study/, 2026-10-24)
 nav_group = lambda nav: next((g for g, h, l, s, ks in NAV_GROUPS if nav in ks), nav)
 TILE_SUB = {"video": "카영 영상 속 표현을 장면과 함께", "expr": "새 표현 · 비슷한·헷갈리는 표현",
-            "tip": "여행 · 회화 · 단어 · 발음·듣기", "story": "매일 쓰는 단어에 숨은 역사", "journal": "공부하고 만들며 쓰는 기록", "think": "필사하고 빈칸으로 복기"}
+            "tip": "여행 · 회화 · 단어 · 발음·듣기", "story": "매일 쓰는 단어에 숨은 역사", "info": "회의 · 발표 · 시험, 상황별 실전 영어", "journal": "공부하고 만들며 쓰는 기록", "think": "필사하고 빈칸으로 복기"}
 CAT_SEO = {  # 카테고리 페이지 검색용 제목 · 설명
     "video": ("영상으로 배우는 영어 - 카페인영어 영상 속 표현 정리와 퀴즈",
               "카페인영어 유튜브 영상 한 편에서 실제로 쓰는 영어 표현을 뽑아 뜻, 예문, 발음과 함께 정리하고 퀴즈로 확인해요."),
@@ -36,6 +36,8 @@ CAT_SEO = {  # 카테고리 페이지 검색용 제목 · 설명
             "한국인이 자주 틀리는 영어 회화, 발음, 듣기, 콩글리시를 쉽게 풀어 정리했어요. 식당, 카페, 병원, 화상회의에서 바로 쓰는 문장과 퀴즈까지."),
     "story": ("영어 이야기 - 영어 단어 어원과 유래, 실제 기록과 사진으로 보는 영어의 역사",
               "hello, OK, deadline, bug처럼 매일 쓰는 영어 단어가 어디서 왔는지 실제 기록과 사진으로 따라가고, 지금 쓰는 법과 퀴즈까지 정리했어요."),
+    "info": ("영어 정보 - 회의·발표·이메일에서 바로 쓰는 실전 업무영어 정리",
+             "회의에서 반대할 때, 발표를 시작할 때처럼 정해진 상황에서 바로 꺼내 쓰는 영어를 실제 장면과 사전 풀이를 근거로 정리하고 퀴즈로 확인해요."),
     "journal": ("카영 일지 - 카페인영어 운영자의 영어 공부와 채널 제작 기록",
                 "영어를 다시 시작한 이유, 공부하며 틀린 표현, 영상과 사이트를 만들며 겪은 일을 카영 스터디언이 일기처럼 적어요."),
     "study": ("영어 공부 - 원어민 영어표현, 영어꿀팁, 영어 단어 이야기 한곳에",
@@ -51,8 +53,9 @@ CAT_LEAD = {  # 휴대폰(360px)에서도 한 줄에 들어가게 짧게
     "tip": "여행·발음·듣기, 바로 써먹는 영어 팁",
     "story": "매일 쓰는 단어에 숨은 역사",
     "think": "곱씹을 문장을 듣고, 쓰고, 떠올려요",
+    "info": "회의·발표·시험, 상황별 실전 영어",
     "journal": "공부하고 만들며 쓰는 기록",
-    "study": "표현·꿀팁·이야기·일지를 한곳에서",
+    "study": "표현·꿀팁·이야기·정보를 한곳에서",
     "watch": "영상 속 표현과 곱씹을 문장을 한곳에서",
 }
 e = lambda s: html.escape(str(s), quote=True)
@@ -952,7 +955,7 @@ APP_SEG = lambda cat: ('<div class="app-seg watch-seg no-print" role="tablist" a
                        + "".join(f'<a role="tab" href="/category/{k}/"{" class=on aria-selected=true" if k == cat else ""}>{"전체" if k == "watch" else CATS[k]}</a>' for k in WATCH_VIEW) + '</div>')
 APP_HEAD = lambda cat: (f'<h1 data-app="영상·문장"><span class="wt">{CATS[cat]}</span></h1>'
                         f'<p class="lead" data-app="영상 속 표현과 곱씹을 문장을 한곳에"><span class="wt">{CAT_LEAD[cat]}</span></p>')
-NAV_SHORT = {"study": "전체", "video": "영상", "expr": "표현", "tip": "꿀팁", "story": "이야기", "journal": "일지", "think": "문장"}  # 휴대폰 위쪽 메뉴는 짧은 이름 (앱 탭과 같게)
+NAV_SHORT = {"study": "전체", "video": "영상", "expr": "표현", "tip": "꿀팁", "story": "이야기", "info": "정보", "journal": "일지", "think": "문장"}  # 휴대폰 위쪽 메뉴는 짧은 이름 (앱 탭과 같게)
 
 
 def _og_v(img):
@@ -1451,7 +1454,7 @@ def page_post(p):
     url = post_url(p)
     video = p.get("video")
     _lv = level(p)
-    _kind = e(p.get("event") or p.get("sub", "")) if p["cat"] in ("video", "story", "journal") else _lv
+    _kind = e(p.get("event") or p.get("sub", "")) if p["cat"] in ("video", "story", "info", "journal") else _lv
     _mins = max(2, round(len(re.sub(r"<[^>]+>", "", p.get("body_html", ""))) / 600))
     _upd = (" · " + e(p["updated"].replace("-", ".")) + " 수정") if p.get("updated") and p["updated"] != p.get("date") else ""
     parts = [f'<div class="ph"><p class="ph-cat"><a href="/category/{p["cat"]}/">{CATS[p["cat"]]}</a> · {_kind}</p>'
@@ -1672,6 +1675,9 @@ CAT_ABOUT = {
     "story": _about_box("영어 이야기는 이렇게 읽어요",
         "매일 쓰는 단어가 어디서 왔는지 옛 신문, 편지, 사진 같은 실제 기록으로 따라가요. 출처가 확인된 이야기만 쓰고, 잘못 알려진 설은 따로 구분해요.",
         [("light-bulb", "가볍게 읽고", "단어의 숨은 사연"), ("speech-balloon", "바로 써 보기", "지금 쓰는 예문"), ("check", "기억하기", "퀴즈 3문제")]),
+    "info": _about_box("영어 정보는 이렇게 정리해요",
+        "회의, 발표, 이메일처럼 정해진 상황에서 바로 꺼내 쓰는 영어를 다뤄요. 실제 연설·인터뷰 장면과 사전 풀이를 근거로, 그 자리에서 문장이 어떻게 들리는지까지 정리해요. 회의에서 반대할 때, 발표를 시작할 때, 메일로 일정을 미룰 때처럼 상황 하나에 글 하나를 써요.",
+        [("laptop", "회의 전이라면", "업무영어부터"), ("speech-balloon", "말하기 전에", "소리 내어 읽기"), ("check", "기억하기", "퀴즈 3문제")]),
     "journal": _about_box("카영 일지는 이렇게 써요",
         "카영 스터디언이 직접 영어를 공부하고, 영상과 사이트를 만들며 겪은 일을 적는 기록이에요. 잘된 것보다 헤맨 이야기가 더 많을 거예요. 글마다 오늘의 한 문장을 하나씩 남겨요.",
         [("hot-beverage", "가볍게", "한 잔 하듯 읽기"), ("speech-balloon", "오늘의 한 문장", "소리 내어 말해 보기"), ("check", "같이 성장하기", "여러분의 이야기도")]),
@@ -2550,6 +2556,7 @@ ABOUT = f"""
 <li><b>유튜브 채널</b><span>카페인영어 CafeInEnglish (@CAFEINENGLISH) · 구독자 2만+ · 영상 160편+</span></li>
 <li><b>만드는 영상</b><span>리더와 셀럽의 연설·인터뷰를 자막 없이 듣고, 장면별 표현을 해설한 뒤 한영 자막으로 다시 듣는 [한영자막] 롱폼과 1분 쇼츠</span></li>
 <li><b>영상과 사이트</b><span>영상에서 다룬 장면의 표현·예문 음성·퀴즈를 이 사이트의 <a href="/category/watch/">영상</a> 글로 정리해, 영상을 본 뒤 복습할 수 있게 해요. 표현·꿀팁·영어 이야기 글은 영상 밖에서 자주 묻는 내용을 사전으로 확인해 정리한 글이에요.</span></li>
+<li><b>공부 기록</b><span>운영자가 직접 공부하며 틀리고 고친 표현은 <a href="/category/journal/">카영 일지</a>에 남겨요.</span></li>
 <li><b>함께하는 곳</b><span>인스타그램 @cafe_in_english, 카카오톡 1일 1영(매일 아침 7시)</span></li>
 <li><b>연락</b><span><a href="/contact/">문의하기</a>로 오류 제보·제안·협업 문의를 받아요. 확인한 오류는 고치고 글에 수정일을 남겨요.</span></li>
 </ul>

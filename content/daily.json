@@ -652,5 +652,11 @@
   "en": "Can you tell the difference?",
   "ko": "차이 알겠어?",
   "desc": "둘이 다른지 알아보겠냐고 물을 때. 이 tell은 '말하다'가 아니라 '알아보다'예요."
+ },
+ {
+  "post": "disagree-politely-in-meetings",
+  "en": "I agree with you up to a point.",
+  "ko": "어느 정도까지는 동의해요.",
+  "desc": "전부가 아니라 일부만 다르다고 말할 때. 이 뒤에 어디부터 다른지 이유를 붙여요."
  }
 ]
