@@ -58,6 +58,7 @@ docs/                ← GitHub Pages가 서비스하는 결과물 (직접 수�
 ## 자동으로 만들어지는 것
 
 - 글 속 도식: `python3 tools/make_diagrams.py` → `images/` (build.py가 docs/images로 복사). 본문엔 `<figure class="fig"><img alt="내용을 설명하는 alt" …><figcaption>` 로 넣는다.
+- 도식·표 디자인(2026-12-03 토스 리스트형): 도식은 연회색(#F9FAFB) 바탕 + 흰 카드 + 토스 블루(#3182F6) 강조, 형광펜·바닥 로고 줄 없음(make_diagrams.py의 Canvas 공통 스타일만 바꾸면 전체에 적용). 표(.tbl .cmp)는 연회색 머리줄·회색 작은 글씨, 얇은 구분선, 단어 단위 줄바꿈, 첫 칸·마지막 칸 굵게(마지막 칸이 틀린 표현인 표가 있어 파란색은 쓰지 않음). 도식의 마지막 한 줄(note)은 한 줄에 들어가게 짧게 쓴다.
 - 글·사유의 문장마다 공유 미리보기 이미지 `docs/og/p-<id>.png`, `docs/og/t-<id>.png` (Pillow + `fonts/PretendardVariable.ttf`)
 - 영상은 썸네일만 먼저 보여주고, 누르거나 듣기 버튼을 누를 때 유튜브 플레이어를 불러온다 (속도).
 - 예문 스피커 버튼: `audio/index.json` 에 있는 문장은 원어민 음성 mp3 재생 (한 번 더 누르면 0.75배속). 없으면 브라우저 영어 음성.
@@ -69,7 +70,7 @@ docs/                ← GitHub Pages가 서비스하는 결과물 (직접 수�
 
 - 색: 배경 오프화이트 #FAF8F5 (카드 흰색) · 상단 메뉴·포인트 크림 #F4EEE4 · 에스프레소 #2A1A12 · 라임 #CDEB5B, 폰트 Pretendard. 이모지 대신 라임 라벨(`.lbl`).
 - 메뉴 호버/선택 = 라임 형광펜 밑줄. 내 공부방 호버 = 에스프레소 배경 + 크림 글자.
-- 로고는 2026-11-29부터 파란 배경 카영 캐릭터 하나(`assets/mascot-src.png`): 머리 로고·파비콘·앱 아이콘·공유 미리보기·도식·여행 PDF 모두. `python3 tools/make_icons.py` 로 아이콘·logo-mark.png를 다시 만들고(공유 이미지·도식은 logo-mark.png를 붙임), 바꾸면 build.py의 ?v= 숫자를 올린다.
+- 로고는 2026-11-29부터 파란 배경 카영 캐릭터 하나(`assets/mascot-src.png`): 머리 로고·파비콘·앱 아이콘·공유 미리보기·도식·여행 PDF 모두. `python3 tools/make_icons.py` 로 아이콘·logo-mark.png를 다시 만들고(공유 이미지는 logo-mark.png를 붙임. 도식은 2026-12-03부터 로고 없음), 바꾸면 build.py의 ?v= 숫자를 올린다.
 - 글 머리 소제목(lead)·제목은 몇 글자만 다음 줄로 넘어가는 어정쩡한 두 줄이 되면 안 된다(2026-11-27 승주 지시). CSS `.pv2 .ph .lead{text-wrap:balance!important}`로 줄 길이를 고르게 하고, lead는 PC에서 한 줄(약 40자 이내)에 들어가게 쓴다. 새 글을 쓰면 PC·모바일 캡처로 소제목 줄바꿈을 꼭 확인한다.
 - 위쪽 메뉴(2026-10-23 정리): 홈 · 영상으로 배우기(영상·사유의 문장) · 영어 공부(표현·꿀팁·이야기) · 영어 도구. 묶음은 `build.py`의 `NAV_GROUPS`. '영어 공부' 카테고리 페이지 위에는 표현 | 꿀팁 | 이야기 전환(`STUDY_SEG`). 휴대폰은 홈·영상·공부·도구 4칸 + 검색, 앱 아래 탭도 같은 4칸. 글 주소(/category/...)는 그대로.
 
