@@ -646,5 +646,11 @@
   "en": "We can't keep kicking the can down the road.",
   "ko": "언제까지 미루기만 할 수는 없어요.",
   "desc": "미뤄 온 문제를 이제 풀자고 할 때. 깡통을 차서 앞으로 보내는 그림이에요."
+ },
+ {
+  "post": "say-tell-speak-talk",
+  "en": "Can you tell the difference?",
+  "ko": "차이 알겠어?",
+  "desc": "둘이 다른지 알아보겠냐고 물을 때. 이 tell은 '말하다'가 아니라 '알아보다'예요."
  }
 ]
