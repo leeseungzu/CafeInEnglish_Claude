@@ -3,7 +3,7 @@ html.dark{--hbg:#1C1C21}
 html.dark .top{--hbg:#1C1C21}html.dark .top.top-gray{--hbg:#101012}
 html.dark .hi-btn{background:#F4EEE4!important;color:#2A1A12!important;box-shadow:none!important}
 html.dark .hi-btn i{opacity:.5}
-html.dark .cmp th{background:#2C2C34!important;color:#ECECEF!important}
+html.dark .cmp th{background:#202027!important;color:#9E9EA4!important;border-bottom-color:#2B2D33!important}html.dark .tbl{background:#17171C!important;border-color:#2B2D33!important}html.dark .cmp td{border-top-color:#232329!important;color:#C9CDD2!important}html.dark .cmp td:first-child,html.dark .cmp td:last-child{color:#ECECEF!important}
 html.dark .tabbar{background:rgba(36,36,42,.86)!important;border-color:rgba(255,255,255,.06)!important;box-shadow:0 8px 28px rgba(0,0,0,.5)!important}
 html.dark .tabbar a{color:#7E8590}
 html.dark .tabbar a.on{background:#33333B!important;color:#ECECEF!important}
@@ -117,3 +117,5 @@ html.dark .pv2 .toc-m ol.toc>li>a{color:#C9CDD2}
 html.dark .pv2 .toc-m ol.toc>li.on>a{color:#F2F4F6}
 html.dark .pv2 .toc-m ol.toc>li>a::before{color:#6B7684}
 html.dark .pv2 .toc-m ol.toc>li.q>a,html.dark .pv2 .toc-m ol.toc>li.q>a::before{color:#64A8FF}
+
+html.dark .fig img{filter:brightness(.9)}

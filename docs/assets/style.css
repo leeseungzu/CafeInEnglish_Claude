@@ -505,12 +505,14 @@ h1{letter-spacing:-.03em}
 .fix .no::before{content:"✕ ";text-decoration:none;display:inline-block;margin-right:2px}
 .fix .en::before{content:"○ ";color:#4C7A1E;font-weight:800}
 /* 한눈에 정리 표 */
-.tbl{overflow-x:auto;margin:12px 0;border-radius:14px;border:1px solid var(--line);background:var(--card)}
-.cmp{width:100%;border-collapse:collapse;font-size:15px;line-height:1.5}
-.cmp th{background:var(--text);color:var(--bg);font-weight:700;text-align:left;padding:10px 12px;white-space:nowrap}
-.cmp td{padding:10px 12px;border-top:1px solid var(--line);vertical-align:top}
-.cmp td:last-child{font-weight:700}
-@media (max-width:599px){ .cmp{font-size:14px} .cmp th,.cmp td{padding:9px 10px} }
+/* 표 (2026-12-03 토스 리스트형): 연회색 머리줄 + 얇은 구분선, 단어 단위 줄바꿈 */
+.tbl{overflow-x:auto;margin:16px 0;border-radius:16px;border:1px solid #E5E8EB;background:#fff}
+.cmp{width:100%;border-collapse:collapse;font-size:15px;line-height:1.55;word-break:keep-all;overflow-wrap:break-word}
+.cmp th{background:#F9FAFB;color:#6B7684;font-weight:600;font-size:13px;text-align:left;padding:11px 14px;border-bottom:1px solid #E5E8EB;white-space:nowrap}
+.cmp td{padding:13px 14px;border-top:1px solid #F2F4F6;vertical-align:top;color:#333D4B}
+.cmp tbody tr:first-child td{border-top:0}
+.cmp td:first-child,.cmp td:last-child{font-weight:700;color:#191F28}
+@media (max-width:599px){ .cmp{font-size:14px} .cmp th{padding:10px 12px} .cmp td{padding:12px} }
 @media print{ .tbl{overflow:visible} }
 .fix .ctx{display:block;font-size:13px;font-weight:700;color:var(--muted);margin-bottom:2px}
 /* 테두리 버튼: 기본 흰 배경, 마우스 올리면 에스프레소 */

@@ -19,7 +19,9 @@ def paste_logo(im, box):
     lg = Image.open(ROOT / "assets" / "logo-mark.png").convert("RGBA").resize((x1 - x0, y1 - y0), Image.LANCZOS)
     im.paste(lg, (x0, y0), lg)
 
-BG, CARD, INK, LIME, MUTED, LINE, SOFT = "#FAF8F5", "#FFFFFF", "#2A1A12", "#CDEB5B", "#7A6A5E", "#ECE6DD", "#D9CDBE"
+# 2026-12-03 토스 리스트형으로 교체: 연회색 바탕 + 흰 카드 + 토스 블루 강조 (옛 크림·에스프레소·라임 대체). 이름은 그대로 두고 값만 바꿈
+BG, CARD, INK, LIME, MUTED, LINE, SOFT = "#F9FAFB", "#FFFFFF", "#191F28", "#E8F3FF", "#6B7684", "#E5E8EB", "#E5E8EB"
+BLUE = "#3182F6"
 W, M = 1080, 64
 _fc = {}
 
@@ -66,13 +68,17 @@ class Canvas:
         self.y += int(font.size * gap)
 
     def hl(self, x, y, s, font, fill=INK):
+        """강조: 형광펜 대신 토스 블루 글자"""
         w = self.d.textlength(s, font=font)
-        self.d.rectangle((x - 6, y + int(font.size * .58), x + w + 6, y + int(font.size * .98)), fill=LIME)
-        self.d.text((x, y), s, font=font, fill=fill)
+        self.d.text((x, y), s, font=font, fill=BLUE)
         return w
 
     def pill(self, x, y, s, font=None, bg=INK, fg=BG):
         font = font or F(38, 700)
+        if bg == LIME:
+            fg = BLUE
+        elif bg == SOFT:
+            bg, fg = "#F2F4F6", "#4E5968"
         w = self.d.textlength(s, font=font)
         h = int(font.size * 1.55)
         self.d.rounded_rectangle((x, y, x + w + 44, y + h), h // 2, fill=bg)
@@ -87,7 +93,7 @@ class Canvas:
         for ln in lines:
             self.d.text((M + 44, y), ln, font=F(size, 800), fill=BG); y += int(size * 1.35)
         if sub:
-            self.d.text((M + 44, y), sub, font=F(42, 600), fill=SOFT)
+            self.d.text((M + 44, y), sub, font=F(42, 600), fill="#B0B8C1")
         self.y += h + 28
 
     def card(self, draw_fn, pad=44):
@@ -102,7 +108,7 @@ class Canvas:
         # 카드 배경을 깔고 내용을 다시 올림 (배경색 BG 위 그림만 유지)
         mask = Image.eval(content.convert("L"), lambda v: 0)
         diff = Image.new("L", content.size, 0)
-        px, bgc = content.load(), (250, 248, 245)
+        px, bgc = content.load(), (249, 250, 251)
         dpx = diff.load()
         for yy in range(content.size[1]):
             for xx in range(content.size[0]):
@@ -118,16 +124,12 @@ class Canvas:
         self.d.rounded_rectangle((M, self.y, W - M, self.y + h), 30, fill=LIME)
         y = self.y + 30
         for ln in lines:
-            self.d.text((M + 40, y), ln, font=F(size, 700), fill=INK); y += int(size * 1.45)
+            self.d.text((M + 40, y), ln, font=F(size, 700), fill="#1B64DA"); y += int(size * 1.45)
         self.y += h + 28
 
     def save(self, name):
-        y = self.y + 20
-        d = self.d
-        paste_logo(self.im, (M, y, M + 54, y + 54))
-        d.text((M + 72, y + 27), "카페인영어 CafeInEnglish", font=F(36, 700), fill=INK, anchor="lm")
-        d.text((W - M, y + 27), "cafeinenglish.com", font=F(32, 600), fill=MUTED, anchor="rm")
-        im = self.im.crop((0, 0, W, y + 54 + 56))
+        # 2026-12-03: 바닥 로고 줄 없앰 (글 속 그림은 사이트 안에서 보므로 브랜드 표시 불필요)
+        im = self.im.crop((0, 0, W, self.y + 36))
         OUT.mkdir(exist_ok=True)
         im.convert("P", palette=Image.ADAPTIVE, colors=64).save(OUT / name, optimize=True)
         print("🖼 ", name, im.size)
@@ -163,17 +165,17 @@ def timeline(c, x, r, kind):
     mid = x + (r - x) * 0.62
     if kind == "in":
         d.line((x, y, mid, y), fill=INK, width=10)
-        d.ellipse((mid - 22, y - 22, mid + 22, y + 22), fill=LIME, outline=INK, width=6)
+        d.ellipse((mid - 22, y - 22, mid + 22, y + 22), fill=BLUE, outline=CARD, width=6)
         d.text((mid, y + 30), "10분 뒤 딱 이때", font=F(36, 700), fill=INK, anchor="ma")
     elif kind == "within":
-        d.rectangle((x, y - 12, mid, y + 12), fill=LIME)
+        d.rectangle((x, y - 12, mid, y + 12), fill="#90C2FF")
         d.line((mid, y - 30, mid, y + 30), fill=INK, width=6)
         d.text(((x + mid) / 2, y + 30), "이 안이면 언제든 OK", font=F(36, 700), fill=INK, anchor="ma")
     else:  # after
         ev = x + (r - x) * 0.3
         d.rounded_rectangle((ev - 70, y - 30, ev + 70, y + 30), 16, fill=INK)
         d.text((ev, y), "점심", font=F(34, 700), fill=BG, anchor="mm")
-        d.ellipse((mid - 22, y - 22, mid + 22, y + 22), fill=LIME, outline=INK, width=6)
+        d.ellipse((mid - 22, y - 22, mid + 22, y + 22), fill=BLUE, outline=CARD, width=6)
         d.text((mid, y + 30), "그다음", font=F(36, 700), fill=INK, anchor="ma")
     c.y += 140
 
@@ -234,7 +236,7 @@ def would_you_mind():
         c.hl(x, c.y, "Not at all.", F(66, 800)); c.y += int(66 * 1.3)
         c.text(x, "No, go ahead. / Sure, no problem.", F(42, 700)); c.y += 12
         label(c, x, "주의")
-        for ln in c.wrap("Yes만 단독으로 하면 '네, 꺼려요(싫어요)'로 들릴 수 있어요", F(42, 700), r - x):
+        for ln in c.wrap("Yes만 하면 '네, 꺼려요'로 들릴 수 있어요", F(42, 700), r - x):
             c.text(x, ln, F(42, 700))
     c.card(body)
     c.note("mind = 꺼리다 → '꺼리세요?' '아뇨(No), 전혀요!' = 해 줄게요")
@@ -292,7 +294,7 @@ def keep_posted():
         c.d.line((x, y, r, y), fill=LINE, width=8)
         for i in range(n):
             px = x + (r - x) * ((i + 1) / (n + 1)) if n > 1 else r - 60
-            c.d.ellipse((px - 22, y - 22, px + 22, y + 22), fill=LIME, outline=INK, width=6)
+            c.d.ellipse((px - 22, y - 22, px + 22, y + 22), fill=BLUE, outline=CARD, width=6)
         c.y += 90
     for en, ko, n, ex in (("Let me know.", "결과를 한 번 알려줘", 1, "Let me know when you get home."),
                           ("Keep me posted.", "진행될 때마다 계속 알려줘", 4, "Keep me posted on the interview!")):
