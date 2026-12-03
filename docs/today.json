@@ -1,13 +1,5 @@
 {
  "days": {
-  "2026-11-30": {
-   "en": "How did the exam go?",
-   "ko": "시험 어떻게 봤어?",
-   "desc": "시험이 끝난 사람에게 건네는 첫마디. '잘 봤어?'를 see로 옮기지 않고, 시험이 어떻게 흘러갔는지 go로 물어요.",
-   "url": "https://www.cafeinenglish.com/p/take-an-exam/",
-   "share": "https://www.cafeinenglish.com/d/how-did-the-exam-go/",
-   "au": "/audio/0f3d0999fc24.mp3"
-  },
   "2026-12-01": {
    "en": "There are a few left, but not many.",
    "ko": "몇 개 남았는데 많지는 않아.",
@@ -143,6 +135,14 @@
    "url": "https://www.cafeinenglish.com/p/disagree-politely-in-meetings/",
    "share": "https://www.cafeinenglish.com/d/i-agree-with-you-up-to-a-point/",
    "au": "/audio/014d4a1a2600.mp3"
+  },
+  "2026-12-18": {
+   "en": "It was over in the blink of an eye.",
+   "ko": "눈 깜짝할 새에 끝났어.",
+   "desc": "시간이 정말 빨리 지나갔을 때. 눈 한 번 깜빡할 만큼의 시간이에요.",
+   "url": "https://www.cafeinenglish.com/p/hyun-song-shin-ecb-forum-english/",
+   "share": "https://www.cafeinenglish.com/d/it-was-over-in-the-blink-of-an-eye/",
+   "au": "/audio/68dd633b5458.mp3"
   }
  }
 }
