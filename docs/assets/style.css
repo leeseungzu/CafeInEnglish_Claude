@@ -4009,3 +4009,25 @@ button.np,a.np{all:unset;box-sizing:border-box;display:flex;align-items:center;g
   html.is-app .tabbar .tab-badge[hidden]{display:none}
   html.is-app body{padding-bottom:110px}
 }
+
+/* 글 안 체크리스트 카드·링크 목록 (2026-12-03) */
+.pb .fitpair{display:grid;gap:12px;margin:16px 0}
+@media (min-width:700px){.pb .fitpair{grid-template-columns:1fr 1fr}}
+.pb .fitcard{background:#F9FAFB;border-radius:20px;padding:18px 18px 16px}
+.pb .fitcard .tag{display:inline-block;font-size:12px;font-weight:800;color:#3182F6;background:#E8F3FF;border-radius:8px;padding:3px 8px}
+.pb .fitcard h3{font-size:17px;margin:10px 0 6px;color:#191F28}
+.pb .fitcard ul{list-style:none;margin:0;padding:0}
+.pb .fitcard li{position:relative;padding:6px 0 6px 28px;font-size:15.5px;line-height:1.55;color:#333D4B;margin:0}
+.pb .fitcard li::before{content:"";position:absolute;left:0;top:8px;width:20px;height:20px;border-radius:50%;background:#3182F6 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/12px no-repeat}
+.pb .fitcard .but{margin:10px 0 0;padding-top:10px;border-top:1px solid #E5E8EB;font-size:13px;line-height:1.6;color:#6B7684}
+.pb .linklist{border:1px solid #E5E8EB;border-radius:20px;margin:16px 0;overflow:hidden;background:#fff}
+.pb .linklist h3{font-size:13px;font-weight:700;color:#6B7684;margin:0;padding:14px 18px 8px}
+.pb .linklist a{display:flex;align-items:center;gap:14px;padding:12px 18px;border-top:1px solid #F2F4F6;text-decoration:none!important;color:inherit}
+.pb .linklist a:hover{background:#F9FAFB}
+.pb .linklist .tx{display:flex;flex-direction:column;min-width:0}
+.pb .linklist .t{font-size:15px;font-weight:700;color:#191F28;line-height:1.45}
+.pb .linklist .d{font-size:13px;color:#6B7684;margin-top:2px}
+.pb .linklist .go{margin-left:auto;color:#B0B8C1;font-size:16px;flex:none}
+.pb .linklist img{width:104px;height:58px;object-fit:cover;border-radius:10px;flex:none;background:#F2F4F6}
+.pb .linklist .note2{margin:0;padding:10px 18px 14px;font-size:12px;color:#8B95A1;border-top:1px solid #F2F4F6}
+.pb .fitcard .desc{margin:0;font-size:15px;line-height:1.65;color:#4E5968}
