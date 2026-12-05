@@ -676,5 +676,11 @@
   "en": "Thanks for all your help this past year.",
   "ko": "지난 한 해 도와줘서 고마워요.",
   "desc": "연말이나 새해 초에 동료에게 고마움을 전할 때. this past year는 방금 지나온 한 해라 12월에도 1월에도 써요."
+ },
+ {
+  "post": "during-vs-for",
+  "en": "I'll be out of the office for two weeks.",
+  "ko": "2주 동안 자리를 비워요.",
+  "desc": "휴가나 출장으로 자리를 비울 때. two weeks처럼 길이 앞에는 during이 아니라 for를 써요."
  }
 ]

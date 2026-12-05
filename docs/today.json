@@ -1,13 +1,5 @@
 {
  "days": {
-  "2026-12-01": {
-   "en": "There are a few left, but not many.",
-   "ko": "몇 개 남았는데 많지는 않아.",
-   "desc": "아직 남아 있다는 건 a few로 알리고, 넉넉하지 않다는 건 not many로 덧붙여요. a를 빼면 '거의 없다'가 돼요.",
-   "url": "https://www.cafeinenglish.com/p/few-vs-a-few/",
-   "share": "https://www.cafeinenglish.com/d/there-are-a-few-left-but-not-many/",
-   "au": "/audio/a155a3f6c835.mp3"
-  },
   "2026-12-02": {
    "en": "Bear with me a second.",
    "ko": "잠깐만 기다려 주세요",
@@ -143,6 +135,14 @@
    "url": "https://www.cafeinenglish.com/p/hyun-song-shin-ecb-forum-english/",
    "share": "https://www.cafeinenglish.com/d/it-was-over-in-the-blink-of-an-eye/",
    "au": "/audio/68dd633b5458.mp3"
+  },
+  "2026-12-19": {
+   "en": "I'll be out of the office for two weeks.",
+   "ko": "2주 동안 자리를 비워요.",
+   "desc": "휴가나 출장으로 자리를 비울 때. two weeks처럼 길이 앞에는 during이 아니라 for를 써요.",
+   "url": "https://www.cafeinenglish.com/p/during-vs-for/",
+   "share": "https://www.cafeinenglish.com/d/ill-be-out-of-the-office-for-two-weeks/",
+   "au": "/audio/cae3a76c2a5d.mp3"
   }
  }
 }
