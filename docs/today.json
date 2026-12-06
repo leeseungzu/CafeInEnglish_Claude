@@ -1,13 +1,5 @@
 {
  "days": {
-  "2026-12-03": {
-   "en": "I'm still getting used to it.",
-   "ko": "아직 적응하는 중이야.",
-   "desc": "새 일이나 새 환경에 아직 적응하는 중이라고 할 때. get used to 뒤에는 동사원형이 아니라 명사나 -ing가 와요.",
-   "url": "https://www.cafeinenglish.com/p/used-to-vs-be-used-to/",
-   "share": "https://www.cafeinenglish.com/d/im-still-getting-used-to-it/",
-   "au": "/audio/ddfb65275299.mp3"
-  },
   "2026-12-04": {
    "en": "We've only scratched the surface.",
    "ko": "아직 시작에 불과해요.",
@@ -143,6 +135,14 @@
    "url": "https://www.cafeinenglish.com/p/last-year-vs-the-past-year/",
    "share": "https://www.cafeinenglish.com/d/thanks-for-all-your-help-this-past-year/",
    "au": "/audio/5dfb7b13d8da.mp3"
+  },
+  "2026-12-21": {
+   "en": "problem solving, not point scoring",
+   "ko": "점수 따기 말고 문제 해결",
+   "desc": "누가 이기나 따지는 말싸움(point scoring) 대신 문제를 풀자는 말. 영국 총리가 공격을 받아넘길 때 썼어요.",
+   "url": "https://www.cafeinenglish.com/p/uk-us-parliament-english/",
+   "share": "https://www.cafeinenglish.com/d/problem-solving-not-point-scoring/",
+   "au": "/audio/2c417acd15c0.mp3"
   }
  }
 }

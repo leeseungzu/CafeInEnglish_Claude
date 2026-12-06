@@ -682,5 +682,17 @@
   "en": "I'll be out of the office for two weeks.",
   "ko": "2주 동안 자리를 비워요.",
   "desc": "휴가나 출장으로 자리를 비울 때. two weeks처럼 길이 앞에는 during이 아니라 for를 써요."
+ },
+ {
+  "post": "uk-us-parliament-english",
+  "en": "Reclaiming my time.",
+  "ko": "제 (질문) 시간 되찾겠습니다",
+  "desc": "미국 하원에서 증인의 답이 길어질 때 질문자가 시간을 되찾는 말이에요. 2017년 맥신 워터스 의원 덕에 유행어가 됐어요."
+ },
+ {
+  "post": "uk-us-parliament-english",
+  "en": "problem solving, not point scoring",
+  "ko": "점수 따기 말고 문제 해결",
+  "desc": "누가 이기나 따지는 말싸움(point scoring) 대신 문제를 풀자는 말. 영국 총리가 공격을 받아넘길 때 썼어요."
  }
 ]
