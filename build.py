@@ -1077,10 +1077,12 @@ def card(href, chips, title, sub, thumb=None, play=False, alt="", hl=3, data_sub
         elif thumb.startswith("/images/yt/"):
             vid = thumb.rsplit("/", 1)[1].replace(".webp", "")
             img = yt_img(vid, 'loading="lazy"').replace('sizes="(max-width:600px) 92vw, 480px"', 'sizes="(max-width:600px) 92vw, 340px"')
+        elif thumb.startswith("/images/cover/"):
+            img = f'<img src="{thumb}" alt="" loading="lazy" width="640" height="360">'
         else:
             img = f'<img src="{thumb.replace(".png?", ".webp?")}" alt="{e(alt)}" loading="lazy" width="960" height="504">'
         if not thumb.startswith(("icon:", "<")):
-            vt = thumb.startswith(("/images/yt/", "https://i.ytimg.com/"))
+            vt = thumb.startswith(("/images/yt/", "https://i.ytimg.com/", "/images/cover/"))
             bg = img.replace("<img ", '<img aria-hidden="true" class="th-bg" ', 1).replace(f'alt="{e(alt)}"', 'alt=""') if vt else ""
             th = f'<div class="thumb{" vthumb" if vt else ""}">{bg}{img}{badge}</div>'
     ds = f' data-sub="{e(data_sub)}"' if data_sub else ""
@@ -1124,6 +1126,10 @@ def post_thumb(p):
     """영상 글은 유튜브 썸네일, 나머지는 공유 이미지(og)를 썸네일로"""
     if p.get("video"):
         return yt_thumb(p["video"]), True
+    if p.get("cover") and (ROOT / "images" / "cover" / p["cover"]).exists():
+        # 영상 글인데 롱폼이 아직 업로드 전일 때: 확정 썸네일을 미리 씀 (video가 생기면 유튜브 썸네일로 바뀜, 2026-12-07)
+        cf = ROOT / "images" / "cover" / p["cover"]
+        return f"/images/cover/{p['cover']}?v={hashlib.md5(cf.read_bytes()).hexdigest()[:8]}", True
     if p.get("chat"):
         c = p["chat"]
         art = icon_img(p["icon"]) if p.get("icon") else ""
