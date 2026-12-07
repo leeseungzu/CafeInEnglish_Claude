@@ -1,0 +1,78 @@
+{
+  "id": "toeic-vs-toefl",
+  "cat": "info",
+  "sub": "시험",
+  "level": "기초",
+  "date": "2026-12-07",
+  "title": "토익과 토플은 뭐가 다를까, 회사 영어와 대학 영어의 차이",
+  "seo_title": "토익 토플 차이 - 쓰이는 곳, 시험 구성, 2026 바뀐 토플 점수까지",
+  "lead": "어떤 시험을 볼지는 점수를 낼 곳이 정해요",
+  "description": "토익과 토플의 차이를 ETS 공식 안내로 비교했어요. 재는 영어, 영역, 문항, 시간, 2026년에 바뀐 토플 1~6점 척도와 유효기간, 점수를 낼 곳에 물어볼 때 쓰는 영어까지 정리해요.",
+  "og": {
+    "en": "TOEIC or TOEFL?",
+    "ko": "토익과 토플, 무엇이 다를까"
+  },
+  "icon": "globe-americas",
+  "chat": {
+    "q": "Which test should I take, TOEIC or TOEFL?",
+    "a": "It depends on where you're sending your scores.",
+    "key": "where you're sending your scores",
+    "ko": "점수를 어디에 내느냐에 달렸어요"
+  },
+  "thumb": {
+    "text": "TOEIC or TOEFL?",
+    "key": "TOEFL",
+    "ko": "토익과 토플, 뭐가 다를까?"
+  },
+  "related": [
+    {
+      "label": "시험을 '보다'는 see가 아니라 take",
+      "href": "/p/take-an-exam/"
+    }
+  ],
+  "quiz": [
+    {
+      "tag": "고르기",
+      "q": "2026년 1월 21일부터 토플 iBT 성적표에 나오는 새 점수 척도는?",
+      "sub": "ETS 안내 기준",
+      "options": [
+        "0~120점",
+        "1~6점, 0.5점 단위",
+        "10~990점",
+        "0~200점"
+      ],
+      "answer": 1,
+      "explain": "ETS는 2026년 1월 21일부터 토플 iBT 성적표가 1~6점, 0.5점 단위로 나온다고 안내해요. 전환기 2년 동안은 0~120점 환산 총점도 함께 나와요. 10~990점은 토익, 0~200점은 토익스피킹 척도예요.",
+      "mnemonic": "토플 새 점수는 1부터 6까지, 반 칸씩"
+    },
+    {
+      "tag": "빈칸",
+      "q": "I ___ the TOEIC last Sunday.",
+      "sub": "지난 일요일에 토익을 봤어요",
+      "options": [
+        "saw",
+        "took",
+        "watched",
+        "looked"
+      ],
+      "answer": 1,
+      "explain": "시험을 치르는 건 take예요. 과거형 took을 써서 I took the TOEIC이라고 해요. see, watch, look은 눈으로 보는 동작이라 시험을 치렀다는 뜻이 되지 않아요.",
+      "mnemonic": "시험은 받아 들고 치르니까 take"
+    },
+    {
+      "tag": "빈칸",
+      "q": "Is my score from last year still ___?",
+      "sub": "작년에 받은 점수도 아직 유효한가요?",
+      "options": [
+        "alive",
+        "valid",
+        "open",
+        "living"
+      ],
+      "answer": 1,
+      "explain": "valid는 서류나 점수가 공식적으로 효력이 있는 상태, 즉 '유효한'이에요. 성적의 유효기간을 물을 때 still valid라고 해요.",
+      "mnemonic": "valid는 '도장 찍힌' 상태"
+    }
+  ],
+  "body_html": "<p>토익과 토플은 이름도 비슷하고 둘 다 미국 교육평가기관 ETS가 만드는 시험이라 자주 헷갈려요. 그런데 두 시험이 재려는 영어는 꽤 달라요. ETS는 토익을 <b>일터에서 쓰는 영어</b>를 재는 시험으로, 토플을 <b>대학 수업에서 쓰는 영어</b>를 재는 시험으로 소개해요. <mark class=\"hl2\">어느 쪽이 더 어려운지보다, 점수를 낼 곳이 어떤 시험을 요구하는지부터 확인하세요.</mark></p>\n<h2>ETS는 두 시험을 어떻게 소개할까</h2>\n<p>ETS의 토익 소개 페이지는 토익 Listening and Reading을 듣기·읽기 능력을 재는 시험이라고 하면서 <b>\"for the workplace\"</b>, 즉 일터를 위한 평가라고 적어요. 토플 홈페이지에는 <b>\"We measure the real academic skills universities expect\"</b>라는 문장이 있어요. 대학이 기대하는 학업 영어를 잰다는 뜻이고, 강의실과 강의, 과제에서 실제로 쓰는 방식으로 듣기·말하기·읽기·쓰기를 본다고 덧붙여요.</p>\n<p>시험 구성도 그 목적을 따라가요. 토익 Listening and Reading은 듣기 4파트(사진 묘사, 질문-응답, 대화, 짧은 담화)와 읽기 3파트(문장 빈칸 채우기, 장문 빈칸 채우기, 독해)로 되어 있고, 모두 보기에서 고르는 문제예요. 토플 iBT는 읽기·듣기에 쓰기와 말하기가 더해져, 쓰기·말하기는 답을 직접 만들어 내야 해요.</p>\n<h2>한눈에 비교하기</h2>\n<div class=\"tbl\"><table class=\"cmp\"><thead><tr><th>비교할 것</th><th>토익 Listening and Reading</th><th>토플 iBT</th></tr></thead><tbody>\n<tr><td>재는 영어</td><td>일터에서 쓰는 영어</td><td>대학 수업에서 쓰는 영어</td></tr>\n<tr><td>영역</td><td>듣기, 읽기 2개</td><td>읽기, 듣기, 쓰기, 말하기 4개</td></tr>\n<tr><td>문항</td><td>듣기 100 + 읽기 100, 모두 객관식</td><td>읽기 50, 듣기 47, 쓰기 12, 말하기 11 (응시마다 달라질 수 있음)</td></tr>\n<tr><td>시간</td><td>시험 2시간 (듣기 45분, 읽기 75분)</td><td>약 2시간을 잡으라고 안내</td></tr>\n<tr><td>점수</td><td>듣기·읽기 각 5~495점, 둘을 더한 총점</td><td>1~6점 (0.5점 단위)</td></tr>\n<tr><td>점수 인정 기간</td><td>시험일부터 2년까지 인정 권고</td><td>시험일부터 2년</td></tr>\n</tbody></table></div>\n<p>토익 시간은 ETS 자주 묻는 질문 기준이에요. 같은 안내에서 입실과 준비까지 합치면 2시간 반에서 3시간을 잡으라고 해요. 토플은 응답에 따라 다음 문제가 달라지는 방식이라, ETS가 시험 시간과 문항 수가 조금 달라질 수 있다고 밝혀 두었어요. 토플은 시험장 대신 집에서, 실시간 감독관과 함께 보는 Home Edition도 있어요.</p>\n<h2>나에게 맞는 시험 고르기</h2>\n<div class=\"fitpair\">\n<div class=\"fitcard\"><span class=\"tag\">토익</span><h3>이런 경우에 맞아요</h3><ul>\n<li>회사 채용이나 승진 안내에 토익 점수가 적혀 있다</li>\n<li>듣기·읽기 실력을 먼저 점수로 확인하고 싶다</li>\n<li>업무 대화와 공지, 이메일 같은 글에 익숙해지고 싶다</li>\n</ul><p class=\"but\">말하기 점수를 따로 요구하는 곳도 있어요. 그때는 토익스피킹(11문항, 약 20분, 0~200점) 같은 말하기 시험이 따로 필요해요.</p></div>\n<div class=\"fitcard\"><span class=\"tag\">토플</span><h3>이런 경우에 맞아요</h3><ul>\n<li>영어권 대학이나 대학원에 지원한다</li>\n<li>강의를 듣고 내 말로 정리해 말하고 쓰는 연습이 필요하다</li>\n<li>시험장에 가기 어려워 집에서 보는 방법도 알아보고 있다</li>\n</ul><p class=\"but\">요구 점수는 학교가 정해요. ETS도 \"Each institution sets its own score requirements\"라고 안내하니, 지원할 학교와 학과 안내를 먼저 보세요.</p></div>\n</div>\n<h2>점수를 볼 때 자주 헷갈리는 세 가지</h2>\n<p>첫째, <b>토플 점수 체계가 바뀌었어요.</b> ETS 안내에 따르면 2026년 1월 21일부터 토플 iBT 성적표는 1~6점, 0.5점 단위로 나와요. 총점은 네 영역 점수의 평균을 0.5점 단위로 반올림한 값이에요. 예전처럼 100점, 110점으로 이야기하던 기준과 숫자가 달라서 처음 보면 당황하기 쉬워요. ETS는 2026년 1월 이후 2년 동안의 전환기에는 0~120점 척도의 환산 총점도 함께 준다고 해요. 학교 안내가 아직 0~120점으로 적혀 있다면 이 점수로 맞춰 보되, 학교가 1~6점 기준을 따로 정했을 수 있으니 함께 확인하세요.</p>\n<p>둘째, <b>토익 점수를 토플 점수로 바꿔 쓰는 공식 환산표는 찾지 못했어요.</b> ETS는 두 시험을 각각 유럽 공통 기준(CEFR) 수준에 연결한 자료를 내고 있지만, 대략 어느 수준인지 비교하는 자료일 뿐 점수를 바꿔 내는 표는 아니에요. ETS도 토플 CEFR 자료에서 이 표로 합격 점수를 계산하는 데 쓰는 것을 권하지 않는다고 적어요. 인터넷에 도는 '토익-토플 환산표'는 비공식이라고 보면 돼요. 토익 점수가 높아도 토플을 요구하는 학교라면 토플 점수를 따로 준비해야 해요.</p>\n<p>셋째, <b>둘 다 2년이 기준이에요.</b> 토플은 \"valid for 2 years from the test date\", 시험일부터 2년간 유효하다고 적어요. 토익은 시험일부터 최대 2년까지 점수를 확인해 줄 수 있고, 기관에도 2년까지 인정하도록 권한다고 적어요. 원서 마감일이 아니라 시험일부터 세는 거라, 오래전에 본 점수라면 날짜부터 확인하세요.</p>\n<div class=\"box\"><ul class=\"ex fix\">\n<li><span class=\"ctx\">지난달에 토플을 봤다고 말할 때</span><span class=\"no\">I saw the TOEFL last month.</span><span class=\"en\">I took the TOEFL last month.</span><span class=\"ko\">지난달에 토플을 봤어요.</span><span class=\"why\"><b>왜?</b>우리말로는 시험을 '본다'고 하지만 영어로 see를 쓰면 시험지를 눈으로 봤다는 말처럼 들려요. 시험을 치를 때는 take를 써요.</span></li>\n</ul></div>\n<p>시험을 '보다'를 take로 말하는 이유는 <a href=\"/p/take-an-exam/\">시험을 '보다'는 see가 아니라 take</a>에 더 자세히 정리해 두었어요.</p>\n<h2>점수를 낼 곳에 물어볼 때 쓰는 영어</h2>\n<p>해외 대학이나 외국계 회사에 점수를 내야 할 때, 어떤 시험을 받는지 직접 묻는 게 가장 확실해요. 이메일이나 상담에서 그대로 쓸 수 있는 문장이에요.</p>\n<ul class=\"ex\">\n<li><span class=\"en\">Do you accept TOEIC scores?</span><span class=\"ko\">토익 점수를 인정해 주시나요?</span></li>\n<li><span class=\"en\">What's the minimum TOEFL score for this program?</span><span class=\"ko\">이 과정의 토플 최소 점수는 몇 점인가요?</span></li>\n<li><span class=\"en\">Is my score from last year still valid?</span><span class=\"ko\">작년에 받은 점수도 아직 유효한가요?</span></li>\n<li><span class=\"en\">I took the TOEFL at home last week.</span><span class=\"ko\">지난주에 집에서 토플을 봤어요.</span></li>\n<li><span class=\"en\">My scores will be available in three days.</span><span class=\"ko\">제 점수는 3일 뒤에 나와요.</span></li>\n</ul>\n<p>accept는 학교나 회사가 그 시험 점수를 '받아 준다, 인정한다'는 뜻으로 써요. valid는 <a href=\"https://www.merriam-webster.com/dictionary/valid\" target=\"_blank\" rel=\"noopener\">메리엄웹스터 사전</a>이 첫 뜻으로 '법적 효력이 있는'을 싣는 단어라, 여권·비자·성적처럼 공식적으로 인정되는 기간이 있는 것에 써요. 점수의 '유효기간'을 물을 때 딱 맞아요. 마지막 문장의 '3일'은 ETS 안내가 근거예요. 토플 점수는 시험일 3일 뒤부터 ETS 계정에서 볼 수 있어요.</p>\n<p>토익 점수 구간이 어느 정도 실력인지 궁금하면 <a href=\"/tools/toeic-score/\">토익 점수 계산기</a>를, 오픽·토익스피킹과 나란히 놓고 보고 싶다면 <a href=\"/tools/english-score-compare/\">영어 시험 점수 비교</a>를 써 보세요. 공식 환산표가 아니라 참고용 추정이라는 점은 꼭 같이 봐 주세요.</p>\n<div class=\"linklist\"><h3>직접 확인해 보기</h3>\n<a href=\"https://www.ets.org/toeic/about/listening-reading.html\" target=\"_blank\" rel=\"noopener\"><span class=\"tx\"><span class=\"t\">ETS 토익 Listening and Reading 소개</span><span class=\"d\">목적, 파트 구성, 문항 수</span></span><span class=\"go\" aria-hidden=\"true\">↗</span></a>\n<a href=\"https://www.ets.org/toeic/about/faq/test-taker-related-faq.html\" target=\"_blank\" rel=\"noopener\"><span class=\"tx\"><span class=\"t\">ETS 토익 자주 묻는 질문</span><span class=\"d\">시험 시간, 점수 인정 기간, 신분증</span></span><span class=\"go\" aria-hidden=\"true\">↗</span></a>\n<a href=\"https://www.ets.org/toefl/test-takers/ibt/about/content.html\" target=\"_blank\" rel=\"noopener\"><span class=\"tx\"><span class=\"t\">ETS 토플 iBT 시험 구성</span><span class=\"d\">네 영역, 문항 수, 시험장·집 응시</span></span><span class=\"go\" aria-hidden=\"true\">↗</span></a>\n<a href=\"https://www.ets.org/toefl/test-takers/ibt/scores/understand-scores.html\" target=\"_blank\" rel=\"noopener\"><span class=\"tx\"><span class=\"t\">ETS 토플 iBT 점수 이해하기</span><span class=\"d\">1~6점 척도, 0~120점 환산, 유효기간</span></span><span class=\"go\" aria-hidden=\"true\">↗</span></a>\n<p class=\"note2\">2026년 12월 7일 ETS 공식 페이지 기준이에요. 한국에서 보는 토익의 응시료와 접수 일정은 한국TOEIC위원회 공식 사이트에서 한 번 더 확인하세요.</p>\n</div>\n<p class=\"src\" style=\"font-size:13px;color:#8B95A1\">참고: ETS 'TOEIC Listening and Reading Test'(목적·파트·문항) · ETS 'TOEIC Test Taker FAQ'(시험 시간·점수 인정 2년) · ETS 'TOEIC Listening and Reading Score User Guide'(영역별 5~495점, 합산 총점) · ETS 'TOEIC Speaking and Writing Tests'(토익스피킹 11문항·약 20분·0~200점) · ETS TOEFL 홈페이지(학업 영어) · ETS 'TOEFL iBT Test Content'(영역·문항·약 2시간·Home Edition) · ETS 'Understanding Your TOEFL iBT Scores'(1~6점 척도·전환기 0~120점·2년 유효·3일 뒤 확인) · ETS 'Mapping the TOEFL iBT Test on the CEFR'·'TOEIC Mapping to CEFR' · Merriam-Webster 'valid' · 2026년 12월 7일 확인</p>"
+}
