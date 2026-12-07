@@ -17,10 +17,10 @@
  "expressions_heading": "영상 속 표현 4개",
  "expressions": [
   {
-   "t": 201.23,
-   "end": 204.3,
-   "play_t": 202.1,
-   "play_end": 204.2,
+   "t": 201.96,
+   "end": 205.03,
+   "play_t": 202.83,
+   "play_end": 204.93,
    "play_en": "taking any lectures from him",
    "en": "I won't take any lectures from ~",
    "ko": "~한테 훈계 들을 생각 없다",
@@ -36,10 +36,10 @@
    "memo": "lecture(강의)를 듣는 학생이 되지 않겠다 → 가르치려 들지 마."
   },
   {
-   "t": 271.55,
-   "end": 276.9,
-   "play_t": 274.3,
-   "play_end": 276.8,
+   "t": 272.28,
+   "end": 277.63,
+   "play_t": 275.03,
+   "play_end": 277.53,
    "play_en": "more problem solving than point scoring",
    "en": "problem solving, not point scoring",
    "ko": "점수 따기 말고 문제 해결",
@@ -55,10 +55,10 @@
    "memo": "점수판(score)만 보는 사람 vs 문제(problem)를 보는 사람."
   },
   {
-   "t": 252.53,
-   "end": 253.8,
-   "play_t": 252.53,
-   "play_end": 253.7,
+   "t": 253.26,
+   "end": 254.53,
+   "play_t": 253.26,
+   "play_end": 254.43,
    "play_en": "Reclaiming my time",
    "en": "Reclaiming my time.",
    "ko": "제 (질문) 시간 되찾겠습니다",
@@ -74,10 +74,10 @@
    "memo": "claim(내 것이라고 주장하다) + re(다시) → 내 시간 다시 내 거."
   },
   {
-   "t": 312.95,
-   "end": 314.9,
-   "play_t": 313.2,
-   "play_end": 314.8,
+   "t": 313.68,
+   "end": 315.63,
+   "play_t": 313.93,
+   "play_end": 315.53,
    "play_en": "be responsive to my question",
    "en": "be responsive (to ~)",
    "ko": "(질문에) 맞게 답하다, 바로 반응하다",
@@ -140,138 +140,138 @@
  "line_times": [
   [
    "Mr Speaker, well, it does my heart good to hear my honourable friend",
-   77.06,
-   81.8
+   77.54,
+   82.28
   ],
   [
    "Mr Speaker, the Prime Minister wants to talk about the past on defence spending.",
-   84.66,
-   89.0
+   85.14,
+   89.48
   ],
   [
    "I now recognize the ranking member of our committee, Mrs. Waters of California, for five minutes for questions.",
-   102.63,
-   107.5
+   103.11,
+   107.98
   ],
   [
    "Good. Well, Congressman, thank you.",
-   118.95,
-   120.8
+   119.43,
+   121.28
   ],
   [
    "I am not responsible for the answers.",
-   134.32,
-   136.4
+   134.8,
+   136.88
   ],
   [
    "The Prime Minister answers the questions.",
-   136.48,
-   138.7
+   136.96,
+   139.18
   ],
   [
    "Don't look to me, please.",
-   138.72,
-   140.7
+   139.2,
+   141.18
   ],
   [
    "And I'd like to remind everybody to respect the five-minute rule.",
-   156.29,
-   159.7
+   157.02,
+   160.43
   ],
   [
    "It's their five minutes.",
-   171.71,
-   173.0
+   172.44,
+   173.73
   ],
   [
    "So I will not be taking any lectures from him.",
-   201.23,
-   204.3
+   201.96,
+   205.03
   ],
   [
    "What we have at the moment is just vibes.",
-   216.87,
-   219.4
+   217.6,
+   220.13
   ],
   [
    "Did you say that at that time, yes or no?",
-   245.76,
-   248.0
+   246.49,
+   248.73
   ],
   [
    "Yes or no? You don't have to explain.",
-   249.0,
-   250.5
+   249.73,
+   251.23
   ],
   [
    "Reclaiming my time.",
-   252.53,
-   253.8
+   253.26,
+   254.53
   ],
   [
    "On this issue, I think we should do more problem solving than point scoring.",
-   271.55,
-   276.9
+   272.28,
+   277.63
   ],
   [
    "the worst kind of points to be scoring when the country is watching.",
-   287.04,
-   291.2
+   287.77,
+   291.93
   ],
   [
    "According to the San Francisco Federal Reserve, with 150 years of data, tariffs do not cause inflation.",
-   306.74,
-   313.0
+   307.47,
+   313.73
   ],
   [
    "Please be responsive to my questions.",
-   312.95,
-   314.9
+   313.68,
+   315.63
   ],
   [
    "This back and forth is just eating your time.",
-   316.58,
-   318.8
+   317.31,
+   319.53
   ],
   [
    "Questions have to be serious.",
-   324.9,
-   326.4
+   325.63,
+   327.13
   ],
   [
    "Britain has to stand for something,",
-   336.32,
-   338.3
+   337.05,
+   339.03
   ],
   [
    "Britain has to show leadership,",
-   338.32,
-   340.4
+   339.05,
+   341.13
   ],
   [
    "Britain has to stand for fairness against injustice.",
-   340.96,
-   344.2
+   341.69,
+   344.93
   ],
   [
    "I yield my time back.",
-   371.33,
-   372.6
+   372.06,
+   373.33
   ],
   [
    "The gentleman yields back.",
-   372.79,
-   374.0
+   373.52,
+   374.73
   ],
   [
    "Representative Green, who is known for some fiery moments, and I had a very respectful back and forth,",
-   465.94,
-   473.0
+   466.67,
+   473.73
   ],
   [
    "Yes or no answers, to me, mean that the Representative has talking points from his or her staff",
-   479.07,
-   486.7
+   479.8,
+   487.43
   ]
  ],
  "updated": "2026-12-07"
