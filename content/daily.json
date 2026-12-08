@@ -712,5 +712,11 @@
   "en": "I live in unit 1104 of building 705.",
   "ko": "705동 1104호에 살아요",
   "desc": "한국 주소의 '동'과 '호'를 영어로 풀어 말할 때 쓰는 말. unit은 건물 안의 집 한 채, building 705는 705동이에요."
+ },
+ {
+  "post": "how-to-read-english-phonetic-symbols",
+  "en": "Where's the stress in this word?",
+  "ko": "이 단어는 어디에 강세가 있어요?",
+  "desc": "발음이 헷갈리는 단어를 원어민에게 물을 때 쓰는 말. 사전 발음기호에서는 ˈ 표시 바로 뒤 음절이 세게 읽는 곳이에요."
  }
 ]
