@@ -1,13 +1,5 @@
 {
  "days": {
-  "2026-12-05": {
-   "en": "Here's the thing.",
-   "ko": "그런데 중요한 건요",
-   "desc": "핵심을 꺼내기 직전에 붙이는 말. 이 한마디로 듣는 사람의 귀를 먼저 붙잡아요.",
-   "url": "https://www.cafeinenglish.com/p/subtitles-off-cant-hear/",
-   "share": "https://www.cafeinenglish.com/d/heres-the-thing/",
-   "au": "/audio/e804950cf3f6.mp3"
-  },
   "2026-12-06": {
    "en": "Can you let me know by Friday?",
    "ko": "금요일까지 알려 줄 수 있어요?",
@@ -143,6 +135,14 @@
    "url": "https://www.cafeinenglish.com/p/english-address-format/",
    "share": "https://www.cafeinenglish.com/d/i-live-in-unit-1104-of-building-705/",
    "au": "/audio/0a689aae040d.mp3"
+  },
+  "2026-12-23": {
+   "en": "My first name is Gildong. It's one word.",
+   "ko": "이름은 길동이고, 붙여서 한 단어예요",
+   "desc": "이름 철자를 확인해 줄 때 쓰는 말. 붙여 쓴 이름은 one word라고 말해 주면 중간에 띄어 쓰는 실수를 막을 수 있어요.",
+   "url": "https://www.cafeinenglish.com/p/passport-english-name/",
+   "share": "https://www.cafeinenglish.com/d/my-first-name-is-gildong-its-one-word/",
+   "au": "/audio/4bca4d7a8b10.mp3"
   }
  }
 }

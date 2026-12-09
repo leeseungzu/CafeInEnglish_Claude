@@ -730,5 +730,11 @@
   "en": "Where's the stress in this word?",
   "ko": "이 단어는 어디에 강세가 있어요?",
   "desc": "발음이 헷갈리는 단어를 원어민에게 물을 때 쓰는 말. 사전 발음기호에서는 ˈ 표시 바로 뒤 음절이 세게 읽는 곳이에요."
+ },
+ {
+  "post": "passport-english-name",
+  "en": "My first name is Gildong. It's one word.",
+  "ko": "이름은 길동이고, 붙여서 한 단어예요",
+  "desc": "이름 철자를 확인해 줄 때 쓰는 말. 붙여 쓴 이름은 one word라고 말해 주면 중간에 띄어 쓰는 실수를 막을 수 있어요."
  }
 ]
