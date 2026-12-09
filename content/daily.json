@@ -736,5 +736,11 @@
   "en": "My first name is Gildong. It's one word.",
   "ko": "이름은 길동이고, 붙여서 한 단어예요",
   "desc": "이름 철자를 확인해 줄 때 쓰는 말. 붙여 쓴 이름은 one word라고 말해 주면 중간에 띄어 쓰는 실수를 막을 수 있어요."
+ },
+ {
+  "post": "toeic-score-meaning",
+  "en": "I got 450 in listening and 410 in reading.",
+  "ko": "듣기 450점, 읽기 410점을 받았어요",
+  "desc": "토익 점수를 말할 때 총점보다 영역 점수를 나눠 말하면 더 구체적이에요. ETS도 듣기와 읽기를 따로 설명해요."
  }
 ]
