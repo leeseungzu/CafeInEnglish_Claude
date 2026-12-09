@@ -1,13 +1,5 @@
 {
  "days": {
-  "2026-12-06": {
-   "en": "Can you let me know by Friday?",
-   "ko": "금요일까지 알려 줄 수 있어요?",
-   "desc": "마감이 있는 '까지'는 by. until을 쓰면 금요일까지 계속 알려 달라는 말처럼 들려요.",
-   "url": "https://www.cafeinenglish.com/p/by-vs-until/",
-   "share": "https://www.cafeinenglish.com/d/can-you-let-me-know-by-friday/",
-   "au": "/audio/f7d26534cf63.mp3"
-  },
   "2026-12-07": {
    "en": "I want to start by asking you a question.",
    "ko": "질문 하나로 시작해 볼게요.",
@@ -143,6 +135,14 @@
    "url": "https://www.cafeinenglish.com/p/passport-english-name/",
    "share": "https://www.cafeinenglish.com/d/my-first-name-is-gildong-its-one-word/",
    "au": "/audio/4bca4d7a8b10.mp3"
+  },
+  "2026-12-24": {
+   "en": "I got 450 in listening and 410 in reading.",
+   "ko": "듣기 450점, 읽기 410점을 받았어요",
+   "desc": "토익 점수를 말할 때 총점보다 영역 점수를 나눠 말하면 더 구체적이에요. ETS도 듣기와 읽기를 따로 설명해요.",
+   "url": "https://www.cafeinenglish.com/p/toeic-score-meaning/",
+   "share": "https://www.cafeinenglish.com/d/i-got-450-in-listening-and-410-in-reading/",
+   "au": "/audio/848607a5d929.mp3"
   }
  }
 }
