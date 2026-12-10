@@ -742,5 +742,17 @@
   "en": "I got 450 in listening and 410 in reading.",
   "ko": "듣기 450점, 읽기 410점을 받았어요",
   "desc": "토익 점수를 말할 때 총점보다 영역 점수를 나눠 말하면 더 구체적이에요. ETS도 듣기와 읽기를 따로 설명해요."
+ },
+ {
+  "post": "ban-ki-moon-rm-un-speech-english",
+  "en": "It was only possible because of my team.",
+  "ko": "팀이 있었기에 가능했어요",
+  "desc": "공을 함께한 사람들에게 돌리는 말. RM이 유엔 연설에서 멤버들 덕분이라고 할 때 쓴 It was only possible because 구조예요."
+ },
+ {
+  "post": "ban-ki-moon-rm-un-speech-english",
+  "en": "It's time to pass the baton.",
+  "ko": "이제 바통을 넘길 때예요",
+  "desc": "자리나 역할을 다음 사람에게 넘길 때 쓰는 말. 반기문 사무총장이 고별 답사에서 후임 구테흐스 총장에게 바통을 넘긴다고 했어요."
  }
 ]
