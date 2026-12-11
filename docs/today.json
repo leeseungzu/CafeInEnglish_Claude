@@ -1,13 +1,5 @@
 {
  "days": {
-  "2026-12-07": {
-   "en": "I want to start by asking you a question.",
-   "ko": "질문 하나로 시작해 볼게요.",
-   "desc": "발표 첫 문장에 그대로 쓸 수 있는 틀. start by 뒤에는 ~ing가 와요.",
-   "url": "https://www.cafeinenglish.com/p/great-speeches-first-sentence/",
-   "share": "https://www.cafeinenglish.com/d/i-want-to-start-by-asking-you-a-question/",
-   "au": "/audio/02af114b0018.mp3"
-  },
   "2026-12-08": {
    "en": "It's like speaking a common language.",
    "ko": "공통의 언어를 쓰는 것과 같아요.",
@@ -143,6 +135,14 @@
    "url": "https://www.cafeinenglish.com/p/toeic-score-meaning/",
    "share": "https://www.cafeinenglish.com/d/i-got-450-in-listening-and-410-in-reading/",
    "au": "/audio/848607a5d929.mp3"
+  },
+  "2026-12-25": {
+   "en": "It's time to pass the baton.",
+   "ko": "이제 바통을 넘길 때예요",
+   "desc": "자리나 역할을 다음 사람에게 넘길 때 쓰는 말. 반기문 사무총장이 고별 답사에서 후임 구테흐스 총장에게 바통을 넘긴다고 했어요.",
+   "url": "https://www.cafeinenglish.com/p/ban-ki-moon-rm-un-speech-english/",
+   "share": "https://www.cafeinenglish.com/d/its-time-to-pass-the-baton/",
+   "au": "/audio/f6260defbc96.mp3"
   }
  }
 }
