@@ -69,5 +69,10 @@
       "mnemonic": "not until = 그때 가서야"
     }
   ],
-  "related": []
+  "related": [
+    {
+      "label": "영어 날짜 표기, 03/04는 3월 4일일까 4월 3일일까",
+      "href": "/p/english-date-format/"
+    }
+  ]
 }

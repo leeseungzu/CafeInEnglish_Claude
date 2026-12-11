@@ -1,0 +1,82 @@
+{
+  "id": "english-date-format",
+  "cat": "info",
+  "sub": "영문 서류",
+  "level": "기초",
+  "date": "2026-12-11",
+  "title": "영어 날짜 표기, 03/04는 3월 4일일까 4월 3일일까",
+  "seo_title": "영어 날짜 표기·쓰는 법 - 미국 날짜 순서와 영어로 읽기",
+  "lead": "글로는 월 이름, 숫자로는 2027-03-04",
+  "description": "영어 날짜 03/04는 미국에선 3월 4일, 영국에선 4월 3일이에요. 영어 날짜 쓰는 법과 미국식·영국식 순서, 쉼표, 서수로 읽는 법, 연도 읽기, 헷갈릴 때 되묻는 문장까지 정리했어요.",
+  "og": {
+    "en": "March 4 or April 3?",
+    "ko": "미국은 월부터, 영국은 일부터"
+  },
+  "icon": "calendar",
+  "chat": {
+    "q": "Can we meet on 03/04?",
+    "a": "March 4 or April 3?",
+    "key": "April 3",
+    "ko": "3월 4일인지 4월 3일인지 물어요"
+  },
+  "thumb": {
+    "text": "March 4 or April 3?",
+    "key": "April 3",
+    "ko": "03/04는 며칠일까?"
+  },
+  "related": [
+    {
+      "label": "숫자·날짜 영어 변환기",
+      "href": "/tools/number-to-english/"
+    },
+    {
+      "label": "'금요일까지'는 by일까 until일까",
+      "href": "/p/by-vs-until/"
+    }
+  ],
+  "body_html": "<p>영국 쪽 담당자가 보낸 메일에 마감일이 <b>03/04/2027</b>이라고 적혀 있어요. 한국에서 하던 대로 읽으면 3월 4일이에요. 그런데 보낸 사람은 4월 3일을 뜻했을 수 있어요. 달력에 한 달을 잘못 적느냐 마느냐가 슬래시 두 개 사이에 숨어 있는 거예요.</p>\n<p>영어를 잘하고 못하고의 문제가 아니에요. 날짜를 숫자로만 쓰는 순서가 나라마다 달라서 생기는 일이에요. 그래서 영어 날짜는 <b>누가 읽을지</b>부터 생각하고 써요.</p>\n<h2>같은 숫자, 나라마다 다른 날</h2>\n<p>구글 개발자 문서 스타일 가이드는 04/05/09라는 날짜를 예로 들어요. 영국에서는 2009년 5월 4일, 미국에서는 2009년 4월 5일이고, 다른 일부 지역에서는 2004년 5월 9일로 읽힌다고요. 숫자 여섯 개가 세 가지 날짜가 되는 셈이에요.</p>\n<div class=\"tbl\"><table class=\"cmp\"><thead><tr><th>숫자 날짜</th><th>미국에서 읽으면</th><th>영국에서 읽으면</th></tr></thead><tbody>\n<tr><td>03/04/2027</td><td>2027년 3월 4일</td><td>2027년 4월 3일</td></tr>\n<tr><td>12/11/2026</td><td>2026년 12월 11일</td><td>2026년 11월 12일</td></tr>\n<tr><td>25/12/2026</td><td>있을 수 없는 날</td><td>2026년 12월 25일</td></tr>\n</tbody></table></div>\n<p>마지막 줄처럼 앞자리가 13 이상이면 그 숫자는 일이 될 수밖에 없어서 순서가 드러나요. 헷갈리는 건 일이 1일부터 12일 사이일 때예요. 3월 3일처럼 일과 월이 같은 날을 빼면, 1년 365일 중 132일이 두 가지로 읽힐 수 있어요.</p>\n<p>한국식 2027.03.04는 연도가 맨 앞에 있어서 오히려 덜 헷갈려요. 문제는 메일이나 메신저에서 연도를 빼고 3/4처럼 짧게 쓸 때예요. 한국 사람과 미국 사람은 3월 4일로 읽지만, 영국 사람은 4월 3일로 읽을 수 있어요.</p>\n<h2>날짜가 헷갈릴 때 되묻는 영어</h2>\n<p>숫자 날짜를 받았는데 순서가 확실하지 않으면 혼자 짐작하지 말고 바로 물어보는 게 제일 빨라요. 월 이름을 넣어 되물으면 상대도 한 번에 알아들어요.</p>\n<ul class=\"ex talk\">\n<li class=\"them\"><span class=\"en\">Can we move the call to 03/04?</span><span class=\"ko\">통화를 03/04로 옮길 수 있을까요?</span></li>\n<li class=\"me\"><span class=\"en\">Sure. Just to confirm, do you mean March 4 or April 3?</span><span class=\"ko\">그럼요. 확인차 여쭤요, 3월 4일인가요, 4월 3일인가요?</span></li>\n<li class=\"them\"><span class=\"en\">April 3. Sorry, I wrote it the British way.</span><span class=\"ko\">4월 3일이요. 미안해요, 영국식으로 썼네요.</span></li>\n<li class=\"me\"><span class=\"en\">No problem. I'll put April 3 in my calendar.</span><span class=\"ko\">괜찮아요. 달력에 4월 3일로 적어 둘게요.</span></li>\n</ul>\n<p>상대가 영국식으로 썼다고 알려 주면, 그다음부터는 그 메일의 숫자를 일, 월 순서로 읽으면 돼요.</p>\n<h2>미국식과 영국식, 이렇게 달라요</h2>\n<div class=\"tbl\"><table class=\"cmp\"><thead><tr><th>구분</th><th>미국식</th><th>영국식</th></tr></thead><tbody>\n<tr><td>순서</td><td>월, 일, 연도</td><td>일, 월, 연도</td></tr>\n<tr><td>글로 쓸 때</td><td>December 11, 2026</td><td>11 December 2026</td></tr>\n<tr><td>쉼표</td><td>일과 연도 사이에 넣어요</td><td>넣지 않아요</td></tr>\n<tr><td>숫자로만 쓸 때</td><td>12/11/2026</td><td>11/12/2026</td></tr>\n<tr><td>주로 이렇게 말해요</td><td>December eleventh</td><td>the eleventh of December, December the eleventh</td></tr>\n</tbody></table></div>\n<p>영국 정부 웹사이트 GOV.UK의 표기 지침은 날짜를 4 June 2017처럼 쓰고, 연도 앞에 쉼표를 넣지 않으며, 2nd June이 아니라 2 June으로 쓰라고 안내해요. 기간을 쓸 때는 줄표 대신 10 November to 21 December처럼 to를 쓰고요. 브리티시 카운슬 아이엘츠 안내에는 2nd September 2025 같은 표기도 예로 나와요. 그러니 th를 붙이는 게 틀린 건 아니에요. 영국 정부 문서 지침은 붙이지 않는 쪽을 고른 거예요. 한 문서 안에서는 어느 쪽이든 한 가지로 맞춰 써요.</p>\n<p>미국식으로 문장 한가운데에 날짜를 넣을 때는 쉼표 하나를 더 챙겨요. 구글 스타일 가이드는 The January 19, 2017, release처럼 연도 뒤에도 쉼표를 붙이라고 해요. 월과 연도만 있는 January 2017에는 쉼표를 넣지 않아요.</p>\n<h2>받는 사람에 따라 고르는 표기</h2>\n<div class=\"box\"><p><b>미국 회사나 학교에 보낼 때</b><br> March 4, 2027처럼 월 이름을 먼저 써요. 요일까지 넣으면 Thursday, March 4, 2027이에요.</p><p><b>영국 회사나 기관에 보낼 때</b><br>4 March 2027처럼 일을 먼저, 쉼표 없이 써요. 상대가 보낸 메일의 표기를 따라가면 가장 자연스러워요.</p><p><b>여러 나라 사람이 함께 볼 때</b><br>월을 글자로 쓰면 어느 순서로 읽어도 뜻이 하나예요. 표나 파일 이름처럼 숫자만 써야 하면 2027-03-04로 써요.</p></div>\n<p>2027-03-04는 국제 표준 ISO 8601의 형식이에요. 국제표준화기구(ISO)는 이 표준이 나라와 문화마다 다른 날짜 관습에서 오는 혼란을 없애 주는, 명확하게 정해진 형식이라고 설명하면서, 01/05/22가 2022년 1월 5일도 5월 1일도 될 수 있다는 예를 들어요. <mark class=\"hl2\">숫자만 써야 할 때는 연도를 맨 앞에 두고, 그게 아니면 월을 글자로 쓰는 것</mark>이 가장 안전한 방법이에요.</p>\n<p>해외 사이트에서 생년월일을 넣을 때는 입력 칸 안내를 먼저 봐요. DD/MM/YYYY라고 적혀 있으면 일부터, MM/DD/YYYY라면 월부터예요. D는 day, M은 month, Y는 year의 첫 글자예요.</p>\n<h2>날짜 영어로 읽기, 숫자가 서수로 바뀌어요</h2>\n<p>글로는 March 4라고 써도 소리 내어 읽을 때는 four가 아니라 <b>fourth</b>예요. 옥스퍼드 학습자 사전은 같은 날짜를 영국 영어로 the fifth of March 또는 March the fifth, 북미 영어로 March fifth라고 말하는 예문을 실어 두었어요. 영국식으로 일을 먼저 말할 때는 the와 of가 붙고, 미국식으로 월을 먼저 말할 때는 보통 붙이지 않아요.</p>\n<div class=\"box\"><ul class=\"ex fix\">\n<li><span class=\"ctx\">회의 날짜를 말로 알려 줄 때</span><span class=\"no\">The meeting is on March four.</span><span class=\"en\">The meeting is on March fourth.</span><span class=\"ko\">회의는 3월 4일이에요.</span><span class=\"why\"><b>왜?</b>날짜의 일은 '몇 번째 날'이라 말할 때는 서수(first, second, third, fourth)로 읽어요. 글에 4라고 적혀 있어도 읽는 소리는 fourth예요.</span></li>\n<li><span class=\"ctx\">'3월 4일에'라고 말할 때</span><span class=\"no\">I'll send it in March 4.</span><span class=\"en\">I'll send it on March 4.</span><span class=\"ko\">3월 4일에 보낼게요.</span><span class=\"why\"><b>왜?</b>달만 말할 때는 in March지만, 날짜가 붙으면 on을 써요. 옥스퍼드 사전의 날짜 예문도 on이에요. 마감이라면 '그때까지'라는 뜻의 by March 4가 더 잘 어울려요.</span></li>\n</ul></div>\n<p>연도는 보통 두 자리씩 끊어 읽어요. 케임브리지 사전 블로그는 1961을 nineteen sixty-one으로 읽고, 2000은 two thousand라고 설명해요. 2012는 twenty twelve로도 읽고, 영국에서는 two thousand and twelve, 미국에서는 two thousand twelve로도 읽는다고요. VOA 러닝 잉글리시는 2001년부터 2009년까지는 thousand를 넣어 읽는 게 가장 흔하고, 2011년 이후로는 두 방식이 모두 흔하다고 적어요. 내년 2027은 twenty twenty-seven이라고 읽으면 돼요.</p>\n<h2>처음부터 헷갈리지 않게 쓰는 문장</h2>\n<p>메일이나 일정 문서에 날짜를 적을 때는 처음부터 헷갈리지 않게 쓰는 문장도 함께 챙겨 두세요.</p>\n<ul class=\"ex\">\n<li><span class=\"en\">The deadline is Thursday, March 4, 2027.</span><span class=\"ko\">마감은 2027년 3월 4일 목요일이에요.</span></li>\n<li><span class=\"en\">Is the date on this form day first or month first?</span><span class=\"ko\">이 양식의 날짜는 일이 먼저인가요, 월이 먼저인가요?</span></li>\n<li><span class=\"en\">I'll write all the dates in year-month-day format.</span><span class=\"ko\">날짜는 모두 연도-월-일 형식으로 적을게요.</span></li>\n</ul>\n<p>요일을 같이 적는 것도 좋은 습관이에요. 날짜 순서를 잘못 읽어도 요일이 맞지 않으면 상대가 먼저 알아챌 수 있어요. 날짜를 넣으면 미국식·영국식 쓰기와 읽기를 한 번에 보여 주는 <a href=\"/tools/number-to-english/\">숫자·날짜 영어 변환기</a>로 확인해 봐도 좋아요. 마감 날짜를 말할 때 by와 until 중 무엇을 쓸지는 <a href=\"/p/by-vs-until/\">'금요일까지'는 by일까 until일까</a>에서 정리했어요.</p>\n<div class=\"linklist\"><h3>직접 확인해 보기</h3>\n<a href=\"https://developers.google.com/style/dates-times\" target=\"_blank\" rel=\"noopener\"><span class=\"tx\"><span class=\"t\">Google developer documentation style guide, Dates and times</span><span class=\"d\">04/05/09가 나라마다 다르게 읽히는 예, 쉼표 규칙</span></span><span class=\"go\" aria-hidden=\"true\">↗</span></a>\n<a href=\"https://www.iso.org/iso/iso8601\" target=\"_blank\" rel=\"noopener\"><span class=\"tx\"><span class=\"t\">ISO 8601, Date and time format</span><span class=\"d\">연도-월-일 국제 표준 형식</span></span><span class=\"go\" aria-hidden=\"true\">↗</span></a>\n<a href=\"https://www.gov.uk/guidance/style-guide/a-to-z\" target=\"_blank\" rel=\"noopener\"><span class=\"tx\"><span class=\"t\">GOV.UK style guide, A to Z</span><span class=\"d\">Dates 항목: 영국 공식 문서의 날짜 표기</span></span><span class=\"go\" aria-hidden=\"true\">↗</span></a>\n<a href=\"https://takeielts.britishcouncil.org/blog/how-to-write-the-date-in-english-for-ielts-a-guide\" target=\"_blank\" rel=\"noopener\"><span class=\"tx\"><span class=\"t\">British Council, How to write the date in English</span><span class=\"d\">영국식·미국식 차이와 아이엘츠 쓰기에서의 기준</span></span><span class=\"go\" aria-hidden=\"true\">↗</span></a>\n<a href=\"https://www.oxfordlearnersdictionaries.com/definition/english/march_3\" target=\"_blank\" rel=\"noopener\"><span class=\"tx\"><span class=\"t\">Oxford Learner's Dictionaries, March</span><span class=\"d\">영국·북미 영어로 날짜를 말하는 예문</span></span><span class=\"go\" aria-hidden=\"true\">↗</span></a>\n<p class=\"note2\">2026년 12월 11일 각 페이지 기준이에요. 회사나 기관이 정한 양식이 있으면 그 안내를 먼저 따르세요.</p>\n</div>\n<p class=\"src\" style=\"font-size:13px;color:#8B95A1\">참고: Google developer documentation style guide 'Dates and times' · ISO 'ISO 8601 Date and time format' · GOV.UK style guide 'A to Z: Dates' · British Council Take IELTS 'How to write the date in English for IELTS' · Oxford Learner's Dictionaries 'March' · Cambridge Dictionary blog 'How to say years' · VOA Learning English 'Pronouncing Years in American English' · 2026년 12월 11일 확인</p>",
+  "quiz": [
+    {
+      "tag": "고르기",
+      "q": "영국 호텔 예약 확인서에 Check-in: 03/04/2027이라고 적혀 있어요. 체크인 날짜는?",
+      "sub": "영국식 숫자 날짜",
+      "options": [
+        "2027년 3월 4일",
+        "2027년 4월 3일",
+        "2027년 3월 3일",
+        "2027년 4월 4일"
+      ],
+      "answer": 1,
+      "explain": "영국은 일, 월, 연도 순서로 써요. 03은 일, 04는 월이라 4월 3일이에요. 미국식으로 읽었다면 3월 4일이 되니, 확인서가 어느 나라 형식인지 먼저 봐요.",
+      "mnemonic": "영국은 작은 것부터: 일 → 월 → 연도"
+    },
+    {
+      "tag": "고르기",
+      "q": "회의 날짜를 말로 알려 줄 때 가장 자연스러운 문장은?",
+      "sub": "날짜 말하기",
+      "options": [
+        "The meeting is in March four.",
+        "The meeting is on March four.",
+        "The meeting is on March fourth.",
+        "The meeting is at March fourth."
+      ],
+      "answer": 2,
+      "explain": "날짜를 말할 때 일은 서수(fourth)로 읽고, 날짜 앞에는 on을 써요. in은 달만 말할 때(in March), at은 시각(at 3 p.m.)에 써요. 영국식으로 말한다면 on the fourth of March도 자연스러워요.",
+      "mnemonic": "날짜엔 on, 숫자는 몇 번째(th)"
+    },
+    {
+      "tag": "고르기",
+      "q": "여러 나라 사람이 보는 표에 날짜를 숫자로만 적어야 해요. 순서를 잘못 읽힐 걱정이 가장 적은 것은?",
+      "sub": "ISO 8601",
+      "options": [
+        "03/04/2027",
+        "04/03/2027",
+        "2027-03-04",
+        "3.4.27"
+      ],
+      "answer": 2,
+      "explain": "2027-03-04는 국제 표준 ISO 8601 형식으로, 연도-월-일 순서가 정해져 있어요. 나머지는 미국식과 영국식 중 어느 쪽으로 읽느냐에 따라 3월 4일도 4월 3일도 될 수 있어요.",
+      "mnemonic": "큰 단위부터: 연도 → 월 → 일"
+    }
+  ]
+}
