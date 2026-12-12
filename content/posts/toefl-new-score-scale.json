@@ -1,0 +1,86 @@
+{
+  "id": "toefl-new-score-scale",
+  "cat": "info",
+  "sub": "시험",
+  "level": "기초",
+  "date": "2026-12-12",
+  "title": "토플 새 점수 1~6점, 학교가 100점을 요구하면 몇 점이 필요할까",
+  "seo_title": "토플 점수 환산 1~6점 - 2026 개정 후 100점·80점 기준은 몇 점, 바뀐 문제 유형까지",
+  "lead": "100점 기준은 5, 그런데 한 칸에 여러 점수가 묶여요",
+  "description": "2026년 토플 개정으로 바뀐 1~6점을 ETS 비교표로 0~120점과 맞춰 봤어요. 학교의 100점·80점 기준을 새 점수로 읽는 법, 영역별 기준과 반올림, 새 문제 유형, 입학처에 물을 영어까지 담았어요.",
+  "og": {
+    "en": "TOEFL 100 = 5?",
+    "ko": "토플 새 점수 1~6점 읽는 법"
+  },
+  "icon": "bar-chart",
+  "chat": {
+    "q": "Is a 5 on the new TOEFL enough?",
+    "a": "Check the comparable 0–120 score on your report.",
+    "key": "comparable 0–120 score",
+    "ko": "성적표의 0~120점 환산과 비교해요"
+  },
+  "thumb": {
+    "text": "TOEFL 100 = 5?",
+    "key": "5",
+    "ko": "토플 새 점수, 몇 점이면 될까?"
+  },
+  "related": [
+    {
+      "label": "토익과 토플은 뭐가 다를까",
+      "href": "/p/toeic-vs-toefl/"
+    },
+    {
+      "label": "토플, 아이엘츠, PTE, 듀오링고, 유학 영어시험 4가지 고르는 순서",
+      "href": "/p/toefl-ielts-pte-duolingo/"
+    },
+    {
+      "label": "아이엘츠 아카데믹과 제너럴 트레이닝, 같은 30개를 맞혀도 밴드가 달라요",
+      "href": "/p/ielts-academic-vs-general-training/"
+    }
+  ],
+  "quiz": [
+    {
+      "tag": "고르기",
+      "q": "학교의 옛 토플 기준이 90점일 때, ETS가 학교에 권하는 새 1~6점 기준은?",
+      "sub": "ETS 기관용 비교표 기준",
+      "options": [
+        "4",
+        "4.5",
+        "5",
+        "5.5"
+      ],
+      "answer": 1,
+      "explain": "ETS 기관용 비교표에서 옛 기준 100점은 5, 90점은 4.5, 80점은 4, 70점은 3.5로 권해요. 4.5 칸에는 옛 총점 86~94점이 들어가요. 이 네 줄 밖에서는 칸 폭이 달라 같은 규칙이 맞지 않아요.",
+      "mnemonic": "권장표 네 줄만 기억: 100→5, 90→4.5, 80→4, 70→3.5"
+    },
+    {
+      "tag": "고르기",
+      "q": "네 영역 점수가 5, 5, 5.5, 5.5일 때 새 토플 총점은?",
+      "sub": "평균을 0.5점 단위로",
+      "options": [
+        "5",
+        "5.25",
+        "5.5",
+        "6"
+      ],
+      "answer": 2,
+      "explain": "네 점수의 평균은 5.25예요. 새 총점은 평균을 가장 가까운 0.5점 단위로 맞추는데, ETS 예시처럼 5.25는 5.5가 돼요. 5.25 자체는 성적표에 나오는 점수가 아니에요.",
+      "mnemonic": "점오 단위만 성적표에 올라가요"
+    },
+    {
+      "tag": "고르기",
+      "q": "'100점 이상'을 영어로 쓸 때, 100점을 포함하지 않는 표현은?",
+      "sub": "딱 100점인 사람은?",
+      "options": [
+        "at least 100",
+        "100 or higher",
+        "more than 100",
+        "a minimum of 100"
+      ],
+      "answer": 2,
+      "explain": "more than 100은 100보다 큰 수만 가리켜서 100점은 빠져요. 나머지 셋은 모두 100을 포함해요.",
+      "mnemonic": "more than은 문턱을 넘어야, at least는 문턱에 서도 OK"
+    }
+  ],
+  "body_html": "<p>지원 요강에는 <b>TOEFL iBT 100 or higher</b>라고 적혀 있는데, 올해 받은 내 성적표 맨 위 숫자는 <b>5</b>예요. 6점 만점에 5면 넉넉한 건지, 100점에 못 미치는 건지 바로 감이 안 와요. 2026년 1월 21일부터 토플 점수 체계가 바뀌면서 이 장면에서 멈추기 쉬워요.</p>\n<p><mark class=\"hl2\">새 점수 한 칸에는 옛 점수 여러 개가 묶여 있어서, 숫자를 하나로 바꿔 끼우는 게 아니라 '어느 칸에 들어가는지'로 읽어야 해요.</mark> ETS 표 하나와 학교 요건을 나란히 놓으면 내가 기준을 넘었는지 정리돼요.</p>\n<h2>새 점수 한 칸에 옛 점수가 몇 개나 들어갈까</h2>\n<p>ETS는 2026년 1월 21일부터 토플 iBT 성적표를 1~6점, 0.5점 단위로 낸다고 안내해요. 그리고 예전 0~120점과 새 점수를 맞대 놓은 비교표를 공개했어요. 표에는 각 칸이 '95점 이상'처럼 시작점만 적혀 있어서, 다음 칸 시작점 바로 앞까지를 이어 붙이면 칸마다 범위가 보여요.</p>\n<div class=\"tbl\"><table class=\"cmp\"><thead><tr><th>새 점수 (1~6)</th><th>옛 총점 (0~120)</th><th>이 칸의 폭</th></tr></thead><tbody>\n<tr><td>6</td><td>114~120</td><td>7점</td></tr>\n<tr><td>5.5</td><td>107~113</td><td>7점</td></tr>\n<tr><td>5</td><td>95~106</td><td>12점</td></tr>\n<tr><td>4.5</td><td>86~94</td><td>9점</td></tr>\n<tr><td>4</td><td>72~85</td><td>14점</td></tr>\n<tr><td>3.5</td><td>58~71</td><td>14점</td></tr>\n<tr><td>3</td><td>44~57</td><td>14점</td></tr>\n<tr><td>2.5</td><td>34~43</td><td>10점</td></tr>\n<tr><td>2</td><td>24~33</td><td>10점</td></tr>\n<tr><td>1.5</td><td>12~23</td><td>12점</td></tr>\n<tr><td>1</td><td>0~11</td><td>12점</td></tr>\n</tbody></table></div>\n<p>칸의 폭이 모두 다르다는 게 눈에 띄어요. 5.5는 7점짜리 좁은 칸인데, 4는 72점부터 85점까지 14점이 한 칸이에요. ETS 자주 묻는 질문은 두 척도를 맞출 때 점수 간격이 고르다고 가정하지 않았다고 설명해요. 그래서 \"1점 오르면 옛 점수로 20점\"처럼 곱셈으로 바꾸는 계산은 맞지 않아요.</p>\n<p>ETS는 이 표가 2026년 1월 21일 전에 본 시험 점수와 비교하기 위한 것이라고 적어요. 새 점수를 정확히 옛 점수 하나로 되돌리는 표가 아니라, 대략 어느 칸에 있었는지 보는 표로 쓰면 돼요.</p>\n<h2>학교가 100점을 요구하면 새 점수로는 몇 점일까</h2>\n<p>ETS는 학교들이 새 기준을 정할 때 참고하라고, 많이 쓰이는 옛 기준과 그에 맞춰 권하는 새 기준을 함께 보여 줘요.</p>\n<div class=\"tbl\"><table class=\"cmp\"><thead><tr><th>옛 기준</th><th>권하는 새 기준</th><th>새 점수 칸 범위</th></tr></thead><tbody>\n<tr><td>100</td><td>5</td><td>95~106</td></tr>\n<tr><td>90</td><td>4.5</td><td>86~94</td></tr>\n<tr><td>80</td><td>4</td><td>72~85</td></tr>\n<tr><td>70</td><td>3.5</td><td>58~71</td></tr>\n</tbody></table></div>\n<p>ETS는 2026년 1월부터 2년 동안 성적표에 1~6점과 함께 0~120점 환산 점수를 같이 싣는다고 안내해요. 이 환산 점수는 해당 범위의 중간값이에요. 학교가 아직 0~120점 기준을 쓰고 있다면 따로 계산할 필요 없이 이 환산 점수를 학교 기준과 비교하면 된다는 게 ETS 설명이에요.</p>\n<p>여기서 칸마다 사정이 달라져요. 5의 범위는 95~106이라 중간값이 100 언저리예요. 100점 기준과 거의 맞아요. 그런데 4는 72~85의 중간이라 약 78~79점, 3.5는 58~71의 중간이라 약 64~65점이에요. <mark class=\"hl2\">ETS가 80점 기준에 권하는 새 점수 4를 받아도, 학교가 아직 '80점'만 적어 두었다면 환산 점수로는 모자라 보일 수 있어요.</mark> 정확히 몇 점으로 표시되는지는 ETS가 따로 밝히지 않았으니, 내 성적표에 찍힌 숫자를 보세요.</p>\n<p>결국 내가 확인할 건 두 가지예요. 학교가 새 기준을 정했는지, 정하지 않았다면 내 성적표의 환산 점수가 학교 기준 이상인지예요. 기준선 바로 아래 칸이라면 입학처에 새 점수로 판단해 주는지 미리 물어보는 게 안전해요.</p>\n<h2>영역별 최소 점수가 있다면 따로 봐야 해요</h2>\n<p>요건에 \"말하기 26점 이상\"처럼 영역별 기준이 있다면 총점 표가 아니라 영역 표를 봐야 해요. 같은 새 점수라도 영역마다 옛 점수 범위가 조금씩 달라요.</p>\n<div class=\"tbl\"><table class=\"cmp\"><thead><tr><th>새 점수</th><th>읽기</th><th>듣기</th><th>말하기</th><th>쓰기</th></tr></thead><tbody>\n<tr><td>6</td><td>29~30</td><td>28~30</td><td>28~30</td><td>29~30</td></tr>\n<tr><td>5.5</td><td>27~28</td><td>26~27</td><td>27</td><td>27~28</td></tr>\n<tr><td>5</td><td>24~26</td><td>22~25</td><td>25~26</td><td>24~26</td></tr>\n<tr><td>4.5</td><td>22~23</td><td>20~21</td><td>23~24</td><td>21~23</td></tr>\n<tr><td>4</td><td>18~21</td><td>17~19</td><td>20~22</td><td>17~20</td></tr>\n</tbody></table></div>\n<p>예를 들어 옛 말하기 26점은 새 점수 5 칸에, 옛 듣기 26점은 5.5 칸에 들어가요. 같은 26점인데 영역에 따라 새 점수가 다르게 나오는 거예요. 학교가 영역별 기준을 새 점수로 다시 적었는지, 영역 이름과 숫자를 하나씩 맞춰 보세요.</p>\n<h2>총점은 더하기가 아니라 평균이에요</h2>\n<p>예전 총점은 네 영역 점수를 더한 값이었어요. 새 총점은 네 영역 점수의 평균을 가장 가까운 0.5점 단위로 맞춘 값이에요. ETS 한국어 안내에 나온 예를 그대로 옮기면, 평균이 5.125면 총점은 5, 평균이 5.25면 5.5예요.</p>\n<div class=\"tbl\"><table class=\"cmp\"><thead><tr><th>네 영역 점수</th><th>평균</th><th>총점</th></tr></thead><tbody>\n<tr><td>5, 5, 5, 5.5</td><td>5.125</td><td>5</td></tr>\n<tr><td>5, 5, 5.5, 5.5</td><td>5.25</td><td>5.5</td></tr>\n</tbody></table></div>\n<p>한 영역이 반 칸 오르는 것만으로 총점이 올라가지 않을 수도 있고, 두 영역이 반 칸씩 오르면 총점이 한 칸 올라갈 수도 있어요. 다만 학교가 영역별 최소 점수를 정했다면 총점이 넘어도 그 영역이 모자라면 조건을 못 채워요. 그래서 재시험을 준비할 때는 총점보다 학교 기준에 가장 못 미치는 영역부터 보는 게 효율적이에요.</p>\n<p>예전 점수와 새 점수가 섞여 있는 사람도 있어요. ETS 안내에 따르면 새 척도로 본 시험의 성적표에서는 MyBest 점수(영역별 최고점을 모은 점수) 칸이 예전 0~120점 점수를 1~6점으로 바꿔서 보여 줘요. MyBest 점수를 받을지는 학교가 정하니 이것도 따로 물어봐야 해요.</p>\n<h2>문제도 바뀌었어요, 영역별 새 유형</h2>\n<p>점수만 바뀐 게 아니에요. 2026년 1월 개편으로 문제 유형도 새로 짜였어요. ETS의 시험 소개 자료를 기준으로 정리했어요.</p>\n<div class=\"tbl\"><table class=\"cmp\"><thead><tr><th>영역</th><th>새 유형과 하는 일</th><th>문항·시간</th></tr></thead><tbody>\n<tr><td>읽기</td><td>Complete the Words: 문단 속 단어의 빠진 철자 채우기 · Read in Daily Life: 공지, 메뉴, 이메일 같은 짧은 생활 글 · Read an Academic Passage: 약 200단어 학술 글에 5문제</td><td>50문항, 약 30분</td></tr>\n<tr><td>듣기</td><td>Listen and Choose a Response: 화면에 안 나오는 짧은 말을 듣고 알맞은 대답 고르기 · 대화, 캠퍼스 공지, 짧은 강의 듣기</td><td>47문항, 약 29분</td></tr>\n<tr><td>쓰기</td><td>Build a Sentence: 섞인 단어로 문장 만들기 · Write an Email: 7분 · Write for an Academic Discussion: 10분, 100단어 이상 권장</td><td>12문항, 약 23분</td></tr>\n<tr><td>말하기</td><td>Listen and Repeat: 들은 문장 7개를 그대로 따라 말하기 · Take an Interview: 녹화된 면접관 질문 4개에 각 45초 답변</td><td>11문항, 약 8분</td></tr>\n</tbody></table></div>\n<p>기본 시간을 더하면 90분 정도인데, 여기에는 안내 시간이 빠져 있어서 ETS는 전체로 약 2시간을 잡으라고 해요. 읽기와 듣기는 응답에 따라 다음 문제가 달라지는 방식이라 문항 수와 시간이 조금 달라질 수 있어요.</p>\n<p>준비 방향도 달라져요. 말하기의 Listen and Repeat는 들은 문장을 한 번만, 그대로 따라 말해야 해서, 섀도잉처럼 소리를 정확히 따라 하는 연습이 그대로 이어져요. 쓰기의 Write an Email은 7분 안에 목적이 분명한 이메일을 써야 해서, 요청하고 묻는 문장을 몇 개 손에 익혀 두면 시작이 빨라져요.</p>\n<ul class=\"ex\">\n<li><span class=\"en\">I'm writing to ask about the change to the schedule.</span><span class=\"ko\">일정 변경에 대해 여쭤보려고 메일 드려요.</span></li>\n<li><span class=\"en\">Would it be possible to move the meeting to Friday?</span><span class=\"ko\">회의를 금요일로 옮길 수 있을까요?</span></li>\n<li><span class=\"en\">I would really appreciate your help with this.</span><span class=\"ko\">이 일에 도움을 주시면 정말 감사하겠어요.</span></li>\n</ul>\n<h2>입학처에 새 점수로 물어볼 때 쓰는 영어</h2>\n<p>학교 요건 페이지가 아직 0~120점으로만 적혀 있거나, 새 점수 기준이 애매하면 입학처(admissions office)에 직접 묻는 게 가장 확실해요. ETS도 학교들이 새 기준으로 바꾸는 시기가 제각각이라고 안내해요.</p>\n<ul class=\"ex\">\n<li><span class=\"en\">Have you updated your TOEFL requirement to the new score scale?</span><span class=\"ko\">토플 기준을 새 점수 척도(1~6점)로 바꾸셨나요?</span></li>\n<li><span class=\"en\">Is an overall score of 4.5 acceptable for this program?</span><span class=\"ko\">이 과정에 총점 4.5도 인정되나요?</span></li>\n<li><span class=\"en\">My score report also shows a comparable score on the old scale.</span><span class=\"ko\">제 성적표에는 예전 척도(0~120점)의 환산 점수도 함께 나와 있어요.</span></li>\n<li><span class=\"en\">Do you accept MyBest scores?</span><span class=\"ko\">MyBest 점수도 인정하시나요?</span></li>\n</ul>\n<div class=\"box\"><ul class=\"ex fix\">\n<li><span class=\"ctx\">기준이 '100점 이상'이라고 메일에 쓸 때</span><span class=\"no\">The requirement is more than 100.</span><span class=\"en\">The requirement is 100 or higher.</span><span class=\"ko\">기준은 100점 이상이에요.</span><span class=\"why\"><b>왜?</b>우리말 '이상'은 기준 숫자를 포함하지만, more than 100은 100을 넣지 않고 100보다 큰 수만 가리켜요. 딱 100점을 받은 사람은 조건에서 빠지는 셈이에요. 100을 포함하려면 100 or higher, at least 100, a minimum of 100처럼 써요.</span></li>\n</ul></div>\n<p>토플이 토익과 무엇이 다른지는 <a href=\"/p/toeic-vs-toefl/\">토익과 토플은 뭐가 다를까</a>에, 아이엘츠·PTE·듀오링고와 함께 고르는 순서는 <a href=\"/p/toefl-ielts-pte-duolingo/\">유학 영어시험 4가지 고르는 순서</a>에 정리해 두었어요.</p>\n<p>응시료는 나라마다 달라서 ETS 응시료 페이지에서 시험 볼 나라를 골라야 보여요. 응시료와 별도로 붙는 추가 비용은 같은 페이지에 달러로 나와요. 시험일 7일 안에 접수하는 급행 접수(Express registration)는 49달러, 일정 변경은 69달러, 성적을 기관 한 곳에 더 보낼 때마다 29달러예요(부가세 등 세금 별도). 원서 마감이 가까울수록 이 비용이 붙기 쉬우니 시험 날짜를 넉넉히 잡아 두세요.</p>\n<div class=\"linklist\"><h3>직접 확인해 보기</h3>\n<a href=\"https://www.ets.org/toefl/test-takers/ibt/scores/understand-scores\" target=\"_blank\" rel=\"noopener\"><span class=\"tx\"><span class=\"t\">ETS 토플 점수 이해하기</span><span class=\"d\">1~6점 척도, 0~120점 비교표, MyBest 점수</span></span><span class=\"go\" aria-hidden=\"true\">↗</span></a>\n<a href=\"https://www.ets.org/content/ets-org/language-master/ko/home/toefl/institutions/ibt/compare-scores.html\" target=\"_blank\" rel=\"noopener\"><span class=\"tx\"><span class=\"t\">ETS 기관용 점수 비교 (한국어)</span><span class=\"d\">학교 기준 100·90·80·70점의 새 권장 기준, 반올림 예시</span></span><span class=\"go\" aria-hidden=\"true\">↗</span></a>\n<a href=\"https://toeflaccess.ets.org/help/en/articles/12839204-frequently-asked-questions-toefl-score-scale-change\" target=\"_blank\" rel=\"noopener\"><span class=\"tx\"><span class=\"t\">점수 척도 변경 자주 묻는 질문</span><span class=\"d\">두 척도를 맞춘 방법, 고르지 않은 점수 간격</span></span><span class=\"go\" aria-hidden=\"true\">↗</span></a>\n<a href=\"https://www.ets.org/pdfs/toefl/toefl-ibt-test-overview.pdf\" target=\"_blank\" rel=\"noopener\"><span class=\"tx\"><span class=\"t\">토플 iBT 시험 소개 (PDF)</span><span class=\"d\">영역별 새 문제 유형과 시간</span></span><span class=\"go\" aria-hidden=\"true\">↗</span></a>\n<a href=\"https://www.ets.org/toefl/test-takers/ibt/register/fees\" target=\"_blank\" rel=\"noopener\"><span class=\"tx\"><span class=\"t\">토플 응시료와 추가 비용</span><span class=\"d\">나라별 응시료, 늦은 접수·일정 변경 비용</span></span><span class=\"go\" aria-hidden=\"true\">↗</span></a>\n<p class=\"note2\">2026년 12월 12일 ETS 공식 페이지 기준이에요. 학교 기준은 학교마다 바뀌는 시기가 달라요. 지원 전에 학교 요건 페이지와 ETS 공식 사이트에서 다시 확인하세요.</p>\n</div>\n<p class=\"src\" style=\"font-size:13px;color:#8B95A1\">참고: ETS 'Understanding Your TOEFL iBT Scores'·'TOEFL 점수 비교(기관용)'·'Frequently Asked Questions: TOEFL Score Scale Change'·'TOEFL iBT Test Overview'·'TOEFL iBT Test Content'·'TOEFL iBT Test Registration Fee' · Cambridge Dictionary 'more than' · 2026년 12월 12일 확인</p>\n"
+}
