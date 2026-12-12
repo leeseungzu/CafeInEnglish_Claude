@@ -1,0 +1,82 @@
+{
+  "id": "english-essay-word-count-rules",
+  "cat": "info",
+  "sub": "학습도구",
+  "level": "기초",
+  "date": "2026-12-12",
+  "title": "영어 에세이 단어 수, 각주와 참고문헌도 세야 할까",
+  "seo_title": "에세이 단어 수 기준 - word count에 각주·참고문헌 포함될까, 아이엘츠 단어 수까지",
+  "lead": "숫자보다 먼저 볼 것은 무엇을 세느냐예요",
+  "description": "영어 에세이 단어 수, 각주와 참고문헌도 셀까요? 아이엘츠 단어 수 기준, 미국 대학 지원서 글자 수, 영국·호주·뉴질랜드 대학 과제 규정을 비교하고 교수님께 물을 영어 문장을 정리했어요.",
+  "og": {
+    "en": "Does it count?",
+    "ko": "단어 수, 무엇을 셀까"
+  },
+  "icon": "input-numbers",
+  "chat": {
+    "q": "Does the word count include footnotes?",
+    "a": "It depends on your school's policy.",
+    "key": "school's policy",
+    "ko": "학교 규정마다 달라요"
+  },
+  "thumb": {
+    "text": "Word count",
+    "key": "count",
+    "ko": "각주도 단어 수에 들어갈까?"
+  },
+  "related": [
+    {
+      "label": "아이엘츠 아카데믹과 제너럴 트레이닝, 같은 30개를 맞혀도 밴드가 달라요",
+      "href": "/p/ielts-academic-vs-general-training/"
+    },
+    {
+      "label": "토플, 아이엘츠, PTE, 듀오링고, 유학 영어시험 4가지 고르는 순서",
+      "href": "/p/toefl-ielts-pte-duolingo/"
+    }
+  ],
+  "body_html": "<p>과제 안내문에 'Word limit: 2,000 words'라고 적혀 있어요. 다 쓰고 워드 아래쪽을 보니 2,180이에요. 그런데 그중 300단어쯤은 참고문헌이에요. 이걸 빼면 통과, 넣으면 초과예요. 해외 대학 지원서 칸 앞에서도 같은 고민을 해요. 650을 한 단어라도 넘기면 어떻게 되는지, 글자 수 제한은 단어로 치면 몇 개인지요. <mark class=\"hl2\">단어 수는 '몇 단어'보다 '무엇을 세느냐'를 먼저 확인해야 해요.</mark> 같은 글도 어디에 내느냐에 따라 통과하기도 하고 초과하기도 하거든요.</p>\n<h2>at least와 no more than, 안내 문구부터 읽어요</h2>\n<p>제일 먼저 볼 건 숫자 앞에 붙은 말이에요. 최소인지, 최대인지, 범위인지, 아예 단어가 아니라 글자로 세는지에 따라 맞추는 방법이 달라져요.</p>\n<div class=\"tbl\"><table class=\"cmp\"><thead><tr><th>안내 문구</th><th>뜻</th><th>실제로 쓰는 곳</th></tr></thead><tbody>\n<tr><td>at least 250 words</td><td>최소 250단어, 넘어도 됨</td><td>아이엘츠 쓰기 Task 2</td></tr>\n<tr><td>250-650 words</td><td>250단어 이상 650단어 이하</td><td>미국 대학 공통 지원서 에세이</td></tr>\n<tr><td>maximum 300 words</td><td>최대 300단어</td><td>미시간대 추가 에세이</td></tr>\n<tr><td>1,500 character limit</td><td>단어가 아니라 글자 수 제한</td><td>미시간대 편입 에세이</td></tr>\n<tr><td>2,000 characters, approx. 250 words</td><td>글자 수가 기준, 단어는 어림값</td><td>미시간대 편입 에세이</td></tr>\n</tbody></table></div>\n<p>미시간대 입학처는 공통 지원서(Common App) 에세이를 250~650단어로 안내하면서, 지원서가 250단어보다 짧은 답은 받지 않는다고 적어 둬요. 1학년 지원 안내에는 한도를 넘는 단어는 잘려 나가고, 에세이를 다 채우지 않은 지원서는 경쟁력 있게 보지 않는다고 적혀 있어요. 마지막 문장이 잘리면 결론이 사라지니, 한도는 꼭 지켜야 하는 선이에요.</p>\n<p>글자 수 제한은 더 조심해야 해요. 미시간대 편입 안내 한 페이지 안에서도 공통 지원서 에세이는 '3,250자, 약 650단어'로 한 단어를 5자꼴로, 교육대학 에세이는 '2,000자, 약 250단어'로 8자꼴로 적어요. 같은 학교에서도 환산이 이렇게 달라요. 글자 수 칸에서는 단어 환산을 믿지 말고 글자 수를 직접 세는 게 안전해요.</p>\n<h2>아이엘츠는 짧을 때가 문제예요</h2>\n<p>아이엘츠 공식 형식 안내에는 Task 1은 최소 150단어(약 20분), Task 2는 최소 250단어(약 40분)라고 나와 있고, 최대 분량은 적혀 있지 않아요. 아이엘츠를 함께 운영하는 브리티시 카운슬의 형식 안내는 두 과제 모두 '분량이 모자라면 감점이 있다'고 밝혀요. 공개된 채점 기준표에는 더 구체적인 문장이 있어요. 20단어 이하의 답은 밴드 1로 매기고, 밴드 3 어휘 설명에는 어휘가 부족한 원인이 분량이 크게 모자라서일 수 있다고 적혀 있어요.</p>\n<div class=\"box\"><ul class=\"ex fix\">\n<li><span class=\"ctx\">분량을 채우려고 문제 문장을 옮겨 쓴 경우</span><span class=\"no\">Some people believe that university education should be free for everyone. (문제 그대로)</span><span class=\"en\">Whether university should be free is a question of who pays and who benefits.</span><span class=\"ko\">대학이 무상이어야 하는지는 누가 내고 누가 혜택을 보느냐의 문제다.</span><span class=\"why\"><b>왜?</b>채점 기준표의 과제 수행 항목은 문제에서 그대로 베낀 부분(copied rubric)은 빼고 본다고 적어요. 베낀 문장으로 250을 채우면 실제로 인정되는 분량은 그보다 적어요. 주제를 자기 말로 바꿔 쓰면 분량도 내용도 인정받아요.</span></li>\n</ul></div>\n<p>한 가지 더 알아 둘 점이 있어요. 아이엘츠 공식 형식 안내에는 well-known 같은 하이픈 단어나 don't 같은 축약형을 몇 단어로 세는지 나와 있지 않아요. 브리티시 카운슬 블로그 글에는 하이픈 단어를 한 단어로 센다고 나오지만, 쓰기 채점 규정 문서는 아니에요. 그러니 250에 딱 맞추기보다 여유 있게 쓰는 편이 안전해요. 토플 Academic Discussion 과제(10분)도 상한은 없어요. ETS 안내 영상 대본은 최대 길이는 없지만 좋은 답은 보통 100단어 이상이라고 설명해요.</p>\n<h2>대학 과제, 각주를 세는 학교와 빼는 학교</h2>\n<p>과제는 학교마다 규정이 가장 크게 갈리는 곳이에요. 영어권 대학 네 곳의 공개 규정을 나란히 놓으면 차이가 바로 보여요.</p>\n<div class=\"tbl\"><table class=\"cmp\"><thead><tr><th>학교 안내</th><th>세는 것</th><th>빼는 것</th><th>넘쳤을 때</th></tr></thead><tbody>\n<tr><td>영국 스태퍼드셔대</td><td>본문, 소제목, 본문 속 인용 표시, 직접 인용</td><td>표지, 목차, 각주, 참고문헌, 부록</td><td>10%까지 허용, 넘으면 그 지점에서 채점 중단</td></tr>\n<tr><td>영국 엑서터대 인문대</td><td>본문, 각주, 인용문, 본문 속 인용 표시</td><td>제목, 참고문헌, 부록</td><td>감점(구체 기준은 과목 안내)</td></tr>\n<tr><td>호주국립대 CASS</td><td>본문</td><td>참고문헌, 각주, 미주</td><td>10%까지 감점 없음, 그 뒤 10% 감점</td></tr>\n<tr><td>뉴질랜드 오클랜드대 법대</td><td>제목과 소제목, 각주를 포함한 본문</td><td>참고문헌, 표지, 목차</td><td>5% 여유, 초과분 10%(일부 포함)마다 5점 감점</td></tr>\n</tbody></table></div>\n<p>각주를 볼까요? 엑서터와 오클랜드는 각주를 세고, 스태퍼드셔와 호주국립대는 빼요. 각주가 많은 2,000단어 과제라면 한 학교에서는 여유가 있고 다른 학교에서는 초과예요. 10% 여유도 마찬가지예요. 있는 곳도 있고 5%인 곳도 있어서, 다른 학교에서 들은 '10%는 괜찮대'를 그대로 믿으면 안 돼요. 결국 기준은 내 과목 안내문(module handbook, assessment brief)이에요.</p>\n<div class=\"box\"><ul class=\"ex fix\">\n<li><span class=\"ctx\">본문을 각주로 옮겨 분량을 줄인 경우</span><span class=\"no\">본문 설명 세 문장을 각주로 옮겨 '각주 제외' 규정으로 2,000단어를 맞춘다</span><span class=\"en\">Word count: 1,980 (excluding footnotes and references)</span><span class=\"ko\">단어 수: 1,980 (각주·참고문헌 제외)</span><span class=\"why\"><b>왜?</b>스태퍼드셔대는 제외 항목을 악용해 한도를 피하려 하면 학업 윤리 절차(Academic Conduct Procedure)로 다룬다고 밝혀요. 각주는 출처를 적는 자리로 쓰고, 단어 수는 무엇을 뺐는지까지 함께 적어요.</span></li>\n</ul></div>\n<h2>프로그램 숫자를 그대로 믿기 전에</h2>\n<p>워드는 글을 쓰는 동안 아래쪽 상태 표시줄에 단어 수를 보여 줘요. 일부만 선택하면 선택한 부분과 문서 전체의 단어 수가 함께 나와요. 그래서 참고문헌을 빼고 세야 할 때는 본문만 드래그해서 보면 돼요. 오클랜드대 법대는 워드의 단어 수 창에서 'Include textboxes, footnotes and endnotes'를 꼭 체크하고 세라고 안내해요. 같은 프로그램이라도 이 칸에 따라 숫자가 달라진다는 뜻이에요.</p>\n<p>카영의 <a href=\"/tools/english-word-count/\">영어 단어 수 세기</a>는 띄어쓰기로 나뉜 덩어리를 한 단어로 세요. 본문만 붙여 넣어 세고, 내 학교가 각주를 센다면 각주도 따로 붙여 넣어 더하면 돼요. 단어 수 제한을 넣으면 남은 단어 수도 바로 보여요.</p>\n<h2>애매하면 이렇게 물어봐요</h2>\n<p>안내문에 없으면 묻는 게 제일 빨라요. 엑서터대처럼 표지에 단어 수를 정직하게 적게 하는 학교도 있고, 호주국립대처럼 마지막 쪽에 적게 하는 곳도 있어요. 묻고, 적을 때 쓰는 문장이에요.</p>\n<ul class=\"ex\">\n<li><span class=\"en\">Does the word count include footnotes and the reference list?</span><span class=\"ko\">단어 수에 각주와 참고문헌도 들어가나요?</span></li>\n<li><span class=\"en\">Is there any leeway on the word limit, or is it a strict maximum?</span><span class=\"ko\">단어 수 한도에 여유가 있나요, 아니면 넘으면 안 되는 최대치인가요?</span></li>\n<li><span class=\"en\">Should I count the title and headings as well?</span><span class=\"ko\">제목과 소제목도 세야 하나요?</span></li>\n<li><span class=\"en\">Word count: 1,980 (excluding references and appendices)</span><span class=\"ko\">단어 수: 1,980 (참고문헌·부록 제외)</span></li>\n</ul>\n<p>leeway는 '여유, 재량의 폭'이라는 뜻이라 10% 여유가 있는지 물을 때 딱 맞아요. strict maximum은 넘으면 안 되는 상한이고요. 지원서라면 'Is the limit in words or characters?'처럼 단어인지 글자인지도 같이 확인해요.</p>\n<div class=\"linklist\"><h3>직접 확인해 보기</h3>\n<a href=\"https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-writing\" target=\"_blank\" rel=\"noopener\"><span class=\"tx\"><span class=\"t\">IELTS, Academic Writing format</span><span class=\"d\">Task 1·2 최소 단어 수와 시간</span></span><span class=\"go\" aria-hidden=\"true\">↗</span></a>\n<a href=\"https://ielts.org/cdn/ielts-downloadable-assets/ielts-guidance-and-support/ielts-guides/ielts-writing-band-descriptors.pdf\" target=\"_blank\" rel=\"noopener\"><span class=\"tx\"><span class=\"t\">IELTS Writing band descriptors (PDF)</span><span class=\"d\">베낀 문장과 짧은 답의 채점 기준</span></span><span class=\"go\" aria-hidden=\"true\">↗</span></a>\n<a href=\"https://admissions.umich.edu/essay-questions\" target=\"_blank\" rel=\"noopener\"><span class=\"tx\"><span class=\"t\">University of Michigan, Essay Questions</span><span class=\"d\">공통 지원서 에세이 250~650단어</span></span><span class=\"go\" aria-hidden=\"true\">↗</span></a>\n<a href=\"https://www.staffs.ac.uk/students/course-administration/academic-policies-and-regulations/assessment-limit-guidance\" target=\"_blank\" rel=\"noopener\"><span class=\"tx\"><span class=\"t\">Staffordshire University, Assessment Limit Guidance</span><span class=\"d\">세는 것과 빼는 것, 10% 규정</span></span><span class=\"go\" aria-hidden=\"true\">↗</span></a>\n<a href=\"https://cass.anu.edu.au/current-students/coursework-policy-and-guidelines/word-limits\" target=\"_blank\" rel=\"noopener\"><span class=\"tx\"><span class=\"t\">ANU CASS, Word limits</span><span class=\"d\">각주 제외, 10% 초과 감점</span></span><span class=\"go\" aria-hidden=\"true\">↗</span></a>\n<a href=\"https://teamdynamix.umich.edu/TDClient/154/Portal/KB/Article/7494/Transfer-Essay-Questions\" target=\"_blank\" rel=\"noopener\"><span class=\"tx\"><span class=\"t\">University of Michigan, Transfer Essay Questions</span><span class=\"d\">글자 수 제한과 단어 어림값</span></span><span class=\"go\" aria-hidden=\"true\">↗</span></a>\n<a href=\"https://www.auckland.ac.nz/en/law/current-students/llb-information/academic-information/word-limits.html\" target=\"_blank\" rel=\"noopener\"><span class=\"tx\"><span class=\"t\">University of Auckland Law, Word limits</span><span class=\"d\">워드 체크박스, 5% 여유와 감점</span></span><span class=\"go\" aria-hidden=\"true\">↗</span></a>\n<p class=\"note2\">2026년 12월 12일 각 페이지 기준이에요. 규정은 학교·학과·과목마다 다르니 내 과목 안내문을 먼저 따르세요.</p>\n</div>\n<p class=\"src\" style=\"font-size:13px;color:#8B95A1\">참고: IELTS 'Academic Writing format', 'IELTS Writing band descriptors' · British Council 'IELTS Writing Test Format', 블로그 'British or American English in IELTS' · ETS 'Writing for an Academic Discussion task' 안내 영상 대본 · University of Michigan Admissions 'Essay Questions', First-year·Transfer Essay Questions · Staffordshire University 'Assessment Limit Guidance' · University of Exeter Humanities 'Word count' · ANU CASS 'Word limits' · University of Auckland Law 'Word limits' · Microsoft Support 'Show word count' · 2026년 12월 12일 확인</p>",
+  "quiz": [
+    {
+      "tag": "고르기",
+      "q": "지원서에 'no more than 650 words'라고 적혀 있어요. 맞는 뜻은?",
+      "sub": "안내 문구 읽기",
+      "options": [
+        "650단어를 넘으면 안 된다",
+        "650단어 이상 써야 한다",
+        "정확히 650단어를 써야 한다",
+        "650글자를 넘으면 안 된다"
+      ],
+      "answer": 0,
+      "explain": "no more than은 '그보다 많지 않게', 즉 최대치예요. 최소는 at least, 글자 수는 characters로 따로 적어요.",
+      "mnemonic": "no more = 더는 안 돼요"
+    },
+    {
+      "tag": "고르기",
+      "q": "아이엘츠 쓰기에서 문제 문장을 그대로 옮겨 쓴 부분은 어떻게 다뤄질까요?",
+      "sub": "아이엘츠 채점 기준표 기준",
+      "options": [
+        "채점에서 빼고 본다",
+        "단어 수에 그대로 더한다",
+        "두 배로 계산한다",
+        "가산점을 준다"
+      ],
+      "answer": 0,
+      "explain": "공개 채점 기준표는 베낀 문제 문장(copied rubric)은 빼고 본다고 적어요. 베낀 문장으로 250단어를 채우면 인정되는 분량은 그보다 적어요.",
+      "mnemonic": "베낀 말은 내 말이 아니에요"
+    },
+    {
+      "tag": "영어로",
+      "q": "참고문헌이 단어 수에 들어가는지 교수님께 물을 때 자연스러운 문장은?",
+      "sub": "메일·질문 영어",
+      "options": [
+        "Does the word count include the reference list?",
+        "Is the reference list counted the words?",
+        "Do the words count the reference list?",
+        "Is word count including references?"
+      ],
+      "answer": 0,
+      "explain": "'단어 수가 ~을 포함하나요?'는 Does the word count include ~?로 물어요. 나머지는 주어나 태가 맞지 않는 문장이에요.",
+      "mnemonic": "word count가 주어, include가 동사"
+    }
+  ]
+}
