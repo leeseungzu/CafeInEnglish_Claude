@@ -1,0 +1,86 @@
+{
+  "id": "english-vocabulary-cards",
+  "cat": "info",
+  "sub": "학습도구",
+  "level": "기초",
+  "date": "2026-12-13",
+  "title": "영어 단어장 만드는 법, 적는 노트 말고 꺼내 보는 카드로",
+  "seo_title": "영어 단어장 만드는 법 - 영어 단어 외우는 법과 간격 반복 복습 날짜",
+  "lead": "맞힌 카드도 빼지 말고, 간격을 두고 다시 꺼내요",
+  "description": "영어 단어장, 열심히 적어도 일주일이면 잊히죠. 기억 연구로 본 영어 단어 외우는 법, 카드 앞뒤에 적을 것, 맞힌 단어를 빼면 안 되는 이유, 간격 반복 복습 날짜를 정리했어요.",
+  "og": {
+    "en": "Quiz yourself",
+    "ko": "단어장은 적기보다 꺼내기"
+  },
+  "icon": "card-index-dividers",
+  "chat": {
+    "q": "How do you study vocabulary?",
+    "a": "I quiz myself with flash cards.",
+    "key": "quiz myself",
+    "ko": "카드로 스스로 시험 봐요"
+  },
+  "thumb": {
+    "ko": "단어장, 적기만 하면 잊혀요",
+    "text": "Quiz yourself",
+    "key": "Quiz"
+  },
+  "related": [
+    {
+      "label": "혼자 영어 공부할 때 앱, AI 회화, 전화영어, 화상영어 고르는 기준",
+      "href": "/p/english-study-tools-by-goal/"
+    },
+    {
+      "label": "영어 발음기호 읽는 법, 사전마다 water가 다르게 적힌 이유부터",
+      "href": "/p/how-to-read-english-phonetic-symbols/"
+    },
+    {
+      "label": "오늘의 한 잔",
+      "href": "/tools/today-english/"
+    }
+  ],
+  "body_html": "<p>노트 한 권에 단어를 빼곡히 적고, 헷갈리는 단어에는 형광펜까지 칠해 뒀어요. 그런데 일주일 뒤 문제지에서 그 단어를 만나면, 분명 본 단어인데 뜻이 떠오르지 않아요. 단어장을 정성껏 만들수록 더 억울한 순간이에요. 이건 성의가 부족해서라기보다 단어장에 '적고 다시 읽는' 시간은 많은데 '떠올려 보는' 시간이 빠져 있어서일 수 있어요.</p>\n<h2>열심히 적은 시간이 덜 남는 이유</h2>\n<p>2013년 켄트 주립대 존 던로스키 교수 연구팀은 학생들이 흔히 쓰는 공부법 10가지를 두고, 그동안 나온 연구를 모아 평가했어요. 미국 심리과학회(APS) 학술지에 실린 이 보고서에서 가장 높은 평가를 받은 건 두 가지뿐이었어요. 스스로 시험 보기(practice testing)와 나눠서 공부하기(distributed practice)예요. 학생 대부분이 쓴다고 답한 다시 읽기와 형광펜 칠하기는 낮은 평가를 받았어요. 10가지 가운데 높음은 2개, 중간은 3개, 낮음은 5개였고, 아래 표는 그중 단어장과 이어지는 것만 골랐어요.</p>\n<div class=\"tbl\"><table class=\"cmp\"><thead><tr><th>공부 방법</th><th>보고서 평가</th><th>단어장에서는</th></tr></thead><tbody>\n<tr><td>스스로 시험 보기</td><td>높음</td><td>뜻을 가리고 먼저 떠올려 보기</td></tr>\n<tr><td>나눠서 공부하기</td><td>높음</td><td>같은 단어를 며칠 간격으로 다시 보기</td></tr>\n<tr><td>다시 읽기</td><td>낮음</td><td>적어 둔 페이지를 눈으로 훑기</td></tr>\n<tr><td>형광펜·밑줄</td><td>낮음</td><td>모르는 단어에 색칠하기</td></tr>\n<tr><td>키워드 연상법</td><td>낮음</td><td>발음이 비슷한 한국어로 외우기</td></tr>\n</tbody></table></div>\n<p>키워드 연상법이 낮은 평가를 받은 이유도 볼 만해요. 보고서는 이 방법이 일부 자료에서, 짧은 기간에만 도움이 되는 것으로 보인다고 적었어요. 그렇다고 연상법을 버릴 필요는 없어요. 처음 단어를 붙잡는 실마리로는 쓸 수 있어요. 오래 남기는 건 떠올리기와 간격이 맡아요. 단어장에서 시간을 가장 많이 써야 할 곳은 예쁘게 적는 단계가 아니라 꺼내 보는 단계예요.</p>\n<h2>한 번 맞힌 단어를 빼면 일주일 뒤</h2>\n<p>단어장을 이렇게 쓰는 사람이 많아요. 뜻을 맞힌 단어에는 동그라미를 치고, 다음부터는 틀린 단어만 다시 봐요. 2008년 학술지 사이언스에 실린 제프리 카르피크와 헨리 뢰디거의 실험이 바로 이 습관을 다뤘어요. 미국 세인트루이스 워싱턴대 학부생 40명이 스와힐리어와 영어 단어 40쌍을 외웠는데, 한 번 맞힌 단어를 어떻게 다루느냐에 따라 조건을 나눴어요. 그리고 일주일 뒤 모든 단어를 다시 시험 봤어요.</p>\n<div class=\"tbl\"><table class=\"cmp\"><thead><tr><th>한 번 맞힌 단어를</th><th>일주일 뒤 기억</th></tr></thead><tbody>\n<tr><td>계속 시험에 넣은 두 조건</td><td>약 80%</td></tr>\n<tr><td>시험에서 빼고 다시 읽기만 한 조건</td><td>약 36%</td></tr>\n<tr><td>시험에서도 공부에서도 뺀 조건</td><td>약 33%</td></tr>\n</tbody></table></div>\n<p>맞힌 단어를 계속 다시 읽어도 아예 손을 뗀 것과 거의 차이가 없었어요. 계속 떠올려 본 쪽은 두 배 넘게 남았고요. 더 눈여겨볼 건 학생들의 예상이에요. 어느 조건이든 학생들은 40쌍 가운데 절반쯤 기억할 거라고 비슷하게 예상했고, 그 예상은 실제 결과와 아무 상관이 없었어요. '이제 다 외웠다'는 느낌은 카드를 빼도 된다는 신호가 아니에요.</p>\n<div class=\"box\"><p><b>단어장에 바로 적용하기</b><br>맞힌 카드는 버리지 말고 '맞힌 칸'으로 옮겨 두세요. 다음 복습 날에는 맞힌 칸 카드도 다시 섞어서 한 번씩 떠올려 봐요. 틀린 카드만 남기는 것보다 처음엔 오래 걸리지만, 일주일 뒤에 남는 양이 달라질 수 있어요.</p></div>\n<h2>카드 앞면과 뒷면에 적을 것</h2>\n<p>뉴질랜드 빅토리아 웰링턴 대학의 어휘 연구자 폴 네이션은 단어 카드를 한쪽에 외국어 단어, 다른 쪽에 모국어 뜻을 적는 방식으로 설명해요. 그리고 떠올리기를 두 방향으로 나눠요. 영어를 보고 뜻을 떠올리는 쪽(receptive retrieval)과 뜻을 보고 영어를 떠올리는 쪽(productive retrieval)이에요. 네이션은 뒤쪽이 더 어렵다고 적었어요.</p>\n<p>네이션의 설명은 앞뒤에 영어와 뜻을 적는 데까지예요. 여기에 카영이 권하는 카드 구성을 더하면 이래요.</p>\n<div class=\"fitpair\">\n<div class=\"fitcard\"><span class=\"tag\">앞면</span><h3>영어는 짝과 함께</h3><ul><li>단어 하나보다 붙어 다니는 말까지 (brush up on)</li><li>실제로 만난 짧은 구절 하나</li><li>뜻은 앞면에 적지 않기</li></ul></div>\n<div class=\"fitcard\"><span class=\"tag\">뒷면</span><h3>짧은 뜻과 내 문장</h3><ul><li>한국어 뜻은 짧게 하나만</li><li>어디서 만났는지 (기사, 영상, 메일)</li><li>내가 쓸 문장 한 줄</li></ul></div>\n</div>\n<p>떠올리는 순서는 이렇게 권해요. 처음엔 영어를 보고 뜻을 떠올리고, 바로 떠오르는 카드는 뒤집어서 뜻을 보고 영어를 말해 봐요. 말하거나 쓸 때 필요한 건 뒤쪽 방향이라, 쉬워진 카드부터 어려운 쪽으로 넘겨요.</p>\n<div class=\"box\"><ul class=\"ex fix\">\n<li><span class=\"ctx\">단어 하나만 적은 카드</span><span class=\"no\">brush</span><span class=\"en\">I need to brush up on my English before the trip.</span><span class=\"ko\">여행 가기 전에 영어를 다시 다듬어야 해요.</span><span class=\"why\"><b>왜?</b>brush만 적으면 '솔질하다'만 떠올라요. brush up on은 옥스퍼드 학습자 사전 풀이대로 실력을 빠르게 다시 끌어올린다는 말이고, 특히 한동안 안 써서 무뎌진 실력에 써요. 뒤에 무엇을 다듬는지까지 한 줄로 적어야 바로 쓸 수 있는 형태로 남아요.</span></li>\n</ul></div>\n<h2>작은 묶음 여러 개보다 큰 묶음 하나</h2>\n<p>카드가 쌓이면 몇 장씩 작은 묶음으로 나눠서 한 묶음을 끝내고 다음 묶음으로 넘어가기 쉬워요. 윌리엄스 칼리지 네이트 코넬 교수는 2009년 실험에서 같은 단어 카드를 작은 묶음 여러 개로 따로 보는 경우와 큰 묶음 하나로 돌리는 경우를 비교했어요. 코넬 교수의 연구 소개 페이지는 작은 묶음을 한자리에서 몰아 보는 게 흔한 방식이고 참가자들도 효과가 있다고 생각했지만, 카드를 띄엄띄엄 봤을 때 GRE 수준 단어를 훨씬 많이 배웠다고 정리해요. 그래서 큰 묶음 하나를 며칠에 걸쳐 돌리는 방법을 예로 들어요.</p>\n<p>묶음이 작으면 한 카드가 몇 분 만에 다시 돌아오고, 묶음이 크면 한참 뒤에 돌아와요. 네이션도 카드로 공부할 때 여러 단어를 함께 돌리면 한 단어가 반복되는 사이에 간격이 생긴다고 설명해요. 작은 묶음이 더 잘 외워지는 것처럼 느껴지는 건 방금 본 카드가 금방 다시 나오기 때문일 가능성이 커요.</p>\n<p>다만 처음 보는 날까지 띄엄띄엄 볼 필요는 없어요. 단어 카드 연구 32편을 모은 2022년 종합 연구(레이·레이놀즈)는 새 단어를 처음 익힐 때는 몰아서 보고, 그 뒤 떠올리기 연습은 간격을 두라고 권해요. 첫날은 여러 번 돌려 익히고, 다음 날부터 간격을 벌리면 돼요.</p>\n<h2>복습 날짜는 기억해야 할 기간으로 정해요</h2>\n<p>그럼 얼마나 띄워야 할까요? 2008년 캐나다 요크대와 UC 샌디에이고의 니컬러스 세페다, 해럴드 패슐러 등 연구팀은 1,350명이 넘는 사람에게 잘 알려지지 않은 사실들을 가르치고, 최대 3.5개월 뒤에 한 번 복습하게 한 다음, 다시 최대 1년 뒤에 시험을 봤어요. 학술지에 실린 초록에 따르면 가장 좋은 복습 간격은 1주 뒤 시험이면 그 기간의 약 20~40%, 1년 뒤 시험이면 약 5~10%였어요. 기억할 기간이 길수록 간격도 길어지지만, 비율로는 줄어드는 거예요.</p>\n<div class=\"tbl\"><table class=\"cmp\"><thead><tr><th>시험까지 남은 기간</th><th>가장 좋았던 복습 간격 (떠올리기 기준)</th></tr></thead><tbody>\n<tr><td>35일 뒤</td><td>11일 뒤</td></tr>\n<tr><td>350일 뒤</td><td>21일 뒤</td></tr>\n</tbody></table></div>\n<p>이 연구는 단어가 아니라 사실 기억을, 그것도 복습 한 번을 다뤘어요. 그러니 정확한 공식보다는 방향으로 보는 게 좋아요. 오래 기억해야 할수록 간격도 길어져야 한다는 방향이요. 그래서 실제로 쓸 때는 짧은 간격에서 시작해 맞힐 때마다 간격을 늘리는 방식이 편해요. 카영 <a href=\"/notes/\">내 공부방</a>의 '오늘의 복습'도 이렇게 돌아가요.</p>\n<div class=\"tbl\"><table class=\"cmp\"><thead><tr><th>카드를 넘겼을 때</th><th>다음에 다시 나오는 날</th></tr></thead><tbody>\n<tr><td>처음 담은 문장</td><td>다음 날</td></tr>\n<tr><td>기억났어요</td><td>3일 → 7일 → 14일 → 30일 → 60일 뒤</td></tr>\n<tr><td>헷갈려요</td><td>다음 날, 간격은 처음부터</td></tr>\n</tbody></table></div>\n<p>카영 글 끝의 '복습에 담기'를 누르면 그 글의 문장이 다음 날부터 '오늘의 복습'에 올라와요. 종이 카드를 쓴다면 카드 귀퉁이에 다음 복습 날짜를 연필로 적어 두면 같은 방식으로 쓸 수 있어요. 매일 한 문장씩 새로 담고 싶다면 <a href=\"/tools/today-english/\">오늘의 한 잔</a>에서 시작해도 좋아요.</p>\n<h2>단어 공부 이야기할 때 쓰는 영어</h2>\n<ul class=\"ex\">\n<li><span class=\"en\">I go through my flash cards on the way to work.</span><span class=\"ko\">출근길에 단어 카드를 넘겨 봐요.</span></li>\n<li><span class=\"en\">I crammed for the test, and now I can't remember any of it.</span><span class=\"ko\">시험 전에 벼락치기했더니 지금은 하나도 기억이 안 나요.</span></li>\n<li><span class=\"en\">I keep mixing up these two words.</span><span class=\"ko\">이 두 단어가 자꾸 헷갈려요.</span></li>\n<li><span class=\"en\">The word is on the tip of my tongue.</span><span class=\"ko\">그 단어가 혀끝에서 맴돌아요.</span></li>\n</ul>\n<p>cram은 시험을 앞두고 짧은 시간에 몰아서 공부한다는 말이에요. 옥스퍼드 학습자 사전은 이 뜻을 북미 영어의 가벼운 말로 표시하고, 영국 영어에서는 예스러운 말로 적어 둬요. on the tip of my tongue은 아는 게 확실한데 떠오르지 않을 때 써요. 단어 카드를 넘기다 이 느낌이 들면 바로 뒤집지 말고 몇 초만 더 떠올려 보세요. 그 몇 초가 이 글에서 말한 떠올리기 연습이에요.</p>\n<div class=\"linklist\"><h3>직접 확인해 보기</h3>\n<a href=\"https://www.psychologicalscience.org/news/releases/which-study-strategies-make-the-grade.html\" target=\"_blank\" rel=\"noopener\"><span class=\"tx\"><span class=\"t\">APS, Which Study Strategies Make the Grade?</span><span class=\"d\">공부법 10가지 평가 보고서 소개</span></span><span class=\"go\" aria-hidden=\"true\">↗</span></a>\n<a href=\"https://pubmed.ncbi.nlm.nih.gov/18276894/\" target=\"_blank\" rel=\"noopener\"><span class=\"tx\"><span class=\"t\">Karpicke &amp; Roediger, The critical importance of retrieval for learning</span><span class=\"d\">맞힌 단어를 빼면 생기는 일 (Science, 2008)</span></span><span class=\"go\" aria-hidden=\"true\">↗</span></a>\n<a href=\"https://sites.williams.edu/nk2/research/\" target=\"_blank\" rel=\"noopener\"><span class=\"tx\"><span class=\"t\">Nate Kornell, Research Overview</span><span class=\"d\">카드 묶음 크기와 간격</span></span><span class=\"go\" aria-hidden=\"true\">↗</span></a>\n<a href=\"https://media.neliti.com/media/publications/242518-how-vocabulary-is-learned-45a2c109.pdf\" target=\"_blank\" rel=\"noopener\"><span class=\"tx\"><span class=\"t\">Paul Nation, How vocabulary is learned</span><span class=\"d\">단어 카드와 두 방향 떠올리기</span></span><span class=\"go\" aria-hidden=\"true\">↗</span></a>\n<a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC9485613/\" target=\"_blank\" rel=\"noopener\"><span class=\"tx\"><span class=\"t\">Lei &amp; Reynolds, Learning English vocabulary from word cards</span><span class=\"d\">단어 카드 연구 32편 종합 (2022)</span></span><span class=\"go\" aria-hidden=\"true\">↗</span></a>\n<a href=\"https://pubmed.ncbi.nlm.nih.gov/19076480/\" target=\"_blank\" rel=\"noopener\"><span class=\"tx\"><span class=\"t\">Cepeda et al., Spacing effects in learning</span><span class=\"d\">기억할 기간에 맞는 복습 간격 (2008)</span></span><span class=\"go\" aria-hidden=\"true\">↗</span></a>\n<p class=\"note2\">2026년 12월 13일 각 페이지 기준이에요. 연구 결과는 실험 조건에서 나온 평균이라 사람마다 차이가 있어요.</p>\n</div>\n<p class=\"src\" style=\"font-size:13px;color:#8B95A1\">참고: Dunlosky et al. (2013) 'Improving Students' Learning With Effective Learning Techniques', Psychological Science in the Public Interest · Karpicke &amp; Roediger (2008), Science 319 · Nate Kornell 'Research Overview' · Nation (2017) 'How vocabulary is learned', Indonesian Journal of English Language Teaching · Lei &amp; Reynolds (2022), Frontiers in Psychology 13 · Cepeda et al. (2008), Psychological Science 19 · Oxford Learner's Dictionaries 'cram', 'brush up', 'tongue' · Merriam-Webster 'cram', 'brush up', 'on the tip of one's tongue', 'flash card' · 2026년 12월 13일 확인</p>",
+  "quiz": [
+    {
+      "tag": "고르기",
+      "q": "카르피크와 뢰디거의 실험에서 일주일 뒤 단어를 가장 많이 기억한 쪽은?",
+      "sub": "2008년 사이언스 실험 기준",
+      "options": [
+        "맞힌 단어도 계속 시험에 넣은 쪽",
+        "맞힌 단어를 시험에서 빼고 다시 읽은 쪽",
+        "맞힌 단어를 시험과 공부에서 모두 뺀 쪽",
+        "세 쪽이 거의 같았다"
+      ],
+      "answer": 0,
+      "explain": "한 번 맞힌 단어도 계속 시험에 넣은 조건은 일주일 뒤 약 80%를 기억했어요. 시험에서 빼고 다시 읽기만 한 조건은 약 36%, 모두 뺀 조건은 약 33%였어요. 다시 읽기보다 다시 떠올리기가 기억을 남겼어요.",
+      "mnemonic": "맞힌 카드도 다시 섞기"
+    },
+    {
+      "tag": "고르기",
+      "q": "단어 카드 60장, 오래 기억하려면 어떻게 돌리는 게 좋을까?",
+      "sub": "코넬 교수 연구를 응용한 예",
+      "options": [
+        "15장씩 네 묶음으로 나눠 한 묶음씩 끝내기",
+        "60장을 한 묶음으로 며칠에 걸쳐 돌리기",
+        "시험 전날 60장을 몰아서 여러 번 보기",
+        "모르는 단어에 형광펜을 칠해 두고 다시 읽기"
+      ],
+      "answer": 1,
+      "explain": "작은 묶음은 같은 카드가 금방 다시 나와서 잘 외워지는 느낌이 들지만, 카드를 띄엄띄엄 봤을 때 더 많이 배웠어요. 큰 묶음 하나를 며칠에 나눠 돌리면 카드마다 간격이 생겨요.",
+      "mnemonic": "작은 묶음은 느낌만, 큰 묶음은 기억으로"
+    },
+    {
+      "tag": "빈칸",
+      "q": "아는 단어인데 딱 떠오르지 않을 때: The word is on the tip of my ___.",
+      "sub": "알 것 같은데 안 떠오를 때",
+      "options": [
+        "tongue",
+        "head",
+        "mind",
+        "pen"
+      ],
+      "answer": 0,
+      "explain": "on the tip of my tongue은 아는 게 확실한데 떠오르지 않을 때 쓰는 말이에요. 말이 혀끝까지 나왔는데 입 밖으로 안 나오는 장면을 떠올리면 돼요.",
+      "mnemonic": "혀끝(tip of my tongue)에서 맴도는 단어"
+    }
+  ]
+}

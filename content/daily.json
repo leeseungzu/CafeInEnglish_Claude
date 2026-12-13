@@ -778,5 +778,11 @@
   "en": "Is there an official English spelling for this place?",
   "ko": "이곳의 공식 영문 표기가 있나요?",
   "desc": "지명을 영어로 적기 전에 묻는 말. 한국 지명은 글자가 아니라 소리대로 적어서, 신라는 Silla, 왕십리는 Wangsimni예요."
+ },
+ {
+  "post": "english-vocabulary-cards",
+  "en": "I need to brush up on my English before the trip.",
+  "ko": "여행 가기 전에 영어를 다시 좀 다듬어야 해요",
+  "desc": "한동안 안 써서 무뎌진 실력을 빠르게 다시 끌어올린다고 할 때 쓰는 말. brush up on 뒤에 다듬을 실력을 붙여요."
  }
 ]
