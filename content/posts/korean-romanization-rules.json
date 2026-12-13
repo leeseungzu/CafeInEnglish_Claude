@@ -1,0 +1,86 @@
+{
+  "id": "korean-romanization-rules",
+  "cat": "info",
+  "sub": "영문 서류",
+  "level": "기초",
+  "date": "2026-12-13",
+  "title": "로마자 표기법, 신라가 Silla인 이유와 자주 틀리는 받침 표기",
+  "seo_title": "로마자 표기법 받침 정리 - 신라가 Silla인 이유, g와 k 구분과 자주 틀리는 지명",
+  "lead": "로마자는 한글 글자가 아니라 소리를 옮겨요",
+  "description": "로마자 표기법은 글자가 아니라 소리를 옮겨요. 받침 g와 k, r과 l 구분, 된소리·행정구역처럼 소리를 따르지 않는 예외, 대전·집안 같은 지명 표기 실수를 국립국어원 기준으로 정리했어요.",
+  "og": {
+    "en": "Sinla or Silla?",
+    "ko": "로마자는 글자가 아니라 소리를 옮겨요"
+  },
+  "icon": "input-latin-uppercase",
+  "chat": {
+    "q": "How do you spell Silla?",
+    "a": "It's Silla, with a double L.",
+    "key": "double L",
+    "ko": "신라는 L이 두 개인 Silla예요"
+  },
+  "thumb": {
+    "text": "Sinla or Silla?",
+    "key": "Silla",
+    "ko": "로마자 표기법, 소리대로 적을까?"
+  },
+  "related": [
+    {
+      "label": "여권 영문 이름, 처음 정하는 기준과 나중에 바꿀 수 있는 11가지 경우",
+      "href": "/p/passport-english-name/"
+    },
+    {
+      "label": "영문 주소 쓰는 법",
+      "href": "/p/english-address-format/"
+    },
+    {
+      "label": "영문 이름 변환기",
+      "href": "/tools/english-name/"
+    }
+  ],
+  "body_html": "<p>영어 메일 끝에 약속 장소를 적다가 손이 멈출 때가 있어요. '독립문역 3번 출구'를 쓰려는데 글자대로 옮기면 Doglibmun 같은 철자가 나와요. 그런데 역 표지판에는 Dongnimmun이라고 적혀 있어요. 한글을 한 글자씩 옮겨서는 나올 수 없는 철자예요. 표지판이 틀린 게 아니라, 로마자 표기법이 처음부터 글자가 아니라 소리를 옮기는 규칙이라서 그래요.</p>\n<h2>독립문이 Dongnimmun이 되는 이유</h2>\n<p>국어의 로마자 표기법(문화체육관광부 고시 제2014-42호) 첫 조항은 이렇게 시작해요. <b>\"국어의 로마자 표기는 국어의 표준 발음법에 따라 적는 것을 원칙으로 한다.\"</b> 독립문은 [동님문]으로 소리 나니 Dongnimmun이 돼요. 철자가 아니라 발음이 기준이에요.</p>\n<p>왜 이렇게 정했는지는 표기법을 마련한 당시 국립국어연구원의 해설에 나와요. '신라'를 Sinla나 Sinra로 적으면 <b>\"[실라]라는 발음을 기대하기 어렵다\"</b>는 설명이에요. 로마자 표기를 읽는 사람은 주로 한글을 모르는 사람이에요. 그 사람이 철자만 보고 소리 내도 우리 발음에 가깝게 나오게 하는 것이 이 표기법의 목적이에요. 그래서 <mark class=\"hl2\">헷갈릴 때는 먼저 표준 발음을 떠올려 그 소리대로 적고, 아래에 나오는 예외만 따로 기억하면 돼요.</mark></p>\n<h2>한 글자가 두 가지로 적히는 자리</h2>\n<p>소리대로 적다 보니 같은 자음이 자리에 따라 다른 알파벳이 돼요. 표기법 제2장 제2항의 붙임 규정이에요. 모음 앞에서는 g, d, b로, 자음 앞이나 단어 끝에서는 k, t, p로 적어요. ㄹ은 모음 앞에서 r, 그 밖에서는 l이에요.</p>\n<div class=\"tbl\"><table class=\"cmp\"><thead><tr><th>자음</th><th>모음 앞</th><th>자음 앞·단어 끝</th><th>보기</th></tr></thead><tbody>\n<tr><td>ㄱ</td><td>g</td><td>k</td><td>구미 Gumi, 옥천 Okcheon</td></tr>\n<tr><td>ㄷ</td><td>d</td><td>t</td><td>영동 Yeongdong, 한밭[한받] Hanbat</td></tr>\n<tr><td>ㅂ</td><td>b</td><td>p</td><td>합덕 Hapdeok, 호법 Hobeop</td></tr>\n<tr><td>ㄹ</td><td>r</td><td>l (ㄹㄹ은 ll)</td><td>설악 Seorak, 울릉 Ulleung</td></tr>\n</tbody></table></div>\n<p>특히 자주 틀리는 곳은 받침 뒤에 모음이 올 때예요. 받침이니 k나 p로 적고 싶어지지만, 실제로는 받침이 다음 음절로 넘어가 모음 앞 소리가 돼요. 백암은 [배감]으로 소리 나서 Baegam이에요. 당시 국립국어연구원에서 표기법 해설을 연재한 김세중 부장도 '목아', '집안'을 Moka, Jipan으로 적는 실수를 예로 들며 [모가], [지반]이니 Moga, Jiban이 맞다고 짚어요. 벚꽃이 [벋꼳]으로 소리 나서 beotkkot이 되는 것도 '소리 기준'이라는 같은 원리예요. 받침 ㅈ, ㅊ은 자음 앞이나 끝에서 [ㄷ]으로 소리 나니 t로 적어요. 월곶[월곧]이 Wolgot인 것도 그래서예요.</p>\n<div class=\"box\"><ul class=\"ex fix\">\n<li><span class=\"ctx\">받침 뒤에 모음이 오는 '집안'</span><span class=\"no\">Jipan</span><span class=\"en\">Jiban</span><span class=\"ko\">[지반]으로 소리 나니 모음 앞 b</span><span class=\"why\"><b>왜?</b>받침 ㅂ이 다음 음절 첫소리로 넘어가 모음 앞에 서요. 위치는 받침이 아니라 소리로 판단해요.</span></li>\n<li><span class=\"ctx\">'대전'을 음절마다 나눠 쓴 경우</span><span class=\"no\">Dae Jeon / DaeJeon</span><span class=\"en\">Daejeon</span><span class=\"ko\">한 단어로 붙여 쓰고 첫 글자만 대문자</span><span class=\"why\"><b>왜?</b>지명 전체가 하나의 고유 명사예요. 국립국어연구원 해설은 Dae Jeon, DaeJeon, Dae-Jeon을 모두 틀린 예로 들어요.</span></li>\n</ul></div>\n<h2>소리가 바뀌어도 글자를 지키는 곳</h2>\n<p>소리대로 적는 게 원칙이지만, 표기법은 소리가 바뀌어도 적지 않는 경우를 따로 정해 둬요. 반영하는 것과 반영하지 않는 것을 나란히 놓으면 이렇게 나뉘어요.</p>\n<div class=\"tbl\"><table class=\"cmp\"><thead><tr><th>소리 변화</th><th>보기</th><th>표기</th></tr></thead><tbody>\n<tr><td>자음끼리 닮는 소리</td><td>왕십리[왕심니], 신라[실라]</td><td>반영, Wangsimni, Silla</td></tr>\n<tr><td>ㄴ, ㄹ이 덧나는 소리</td><td>학여울[항녀울]</td><td>반영, Hangnyeoul</td></tr>\n<tr><td>구개음화</td><td>해돋이[해도지]</td><td>반영, haedoji</td></tr>\n<tr><td>된소리</td><td>압구정[압꾸정], 울산[울싼]</td><td>반영 안 함, Apgujeong, Ulsan</td></tr>\n<tr><td>이름 말(체언)의 ㅎ</td><td>묵호[무코]</td><td>ㅎ을 살려 Mukho</td></tr>\n<tr><td>ㅢ</td><td>광희문[광히문]</td><td>ㅣ로 소리 나도 Gwanghuimun</td></tr>\n<tr><td>행정구역 붙임표 앞뒤</td><td>삼죽면[삼중면]</td><td>반영 안 함, Samjuk-myeon</td></tr>\n</tbody></table></div>\n<p>된소리를 적지 않는 이유에 대해 해설은 된소리가 나는 현상이 불규칙해서, 된소리로 소리 나는지 가리기 어려운 경우가 많기 때문이라고 설명해요. 그래서 팔당도 된소리 없이 Paldang이에요. 그러니 압구정을 Apkkujeong으로 적고 싶어질 때는 '된소리는 적지 않는다' 한 줄만 기억하면 돼요.</p>\n<p>행정구역 이름은 한 번 더 조심해야 해요. 도, 시, 군, 구, 읍, 면, 리, 동, 가 앞에는 붙임표를 넣는데, 국립국어원 영문 안내는 이 부분을 <b>\"Assimilated sound changes before and after the hyphen are not transcribed.\"</b>라고 적어요. 붙임표를 사이에 둔 소리 변화는 적지 않는다는 뜻이에요. 삼죽면은 [삼중면]으로 소리 나도 Samjuk-myeon이에요. 붙임표를 '여기서 단위가 나뉜다'는 표시로 보면, 그 경계를 넘는 소리 변화를 따라가지 않는 이유가 이해돼요. 다만 시, 군, 읍은 생략할 수 있어서 청주시는 Cheongju라고만 써도 돼요.</p>\n<h2>지명과 사람 이름이 다르게 적히는 이유</h2>\n<p>같은 규칙 안에서도 대상에 따라 적는 방식이 갈려요. 표기법 제3장 제4항부터 제7항까지를 대상별로 정리했어요.</p>\n<div class=\"tbl\"><table class=\"cmp\"><thead><tr><th>대상</th><th>적는 방식</th><th>보기</th></tr></thead><tbody>\n<tr><td>사람 이름</td><td>성과 이름을 띄우고, 이름 안의 소리 변화는 반영하지 않음</td><td>Min Yongha</td></tr>\n<tr><td>행정구역</td><td>단위 앞에 붙임표</td><td>Dobong-gu, Jongno 2(i)-ga</td></tr>\n<tr><td>산, 강, 문화재, 건축물</td><td>붙임표 없이 붙여 씀</td><td>Namsan, Gyeongbokgung</td></tr>\n<tr><td>회사, 단체 이름</td><td>그동안 써 온 표기를 쓸 수 있음</td><td>회사가 정한 영문명</td></tr>\n</tbody></table></div>\n<p>마지막 줄이 실제로 자주 헷갈려요. 어떤 회사나 학교의 영문 이름이 표기법과 달라도 틀린 게 아니라, 제7항이 허용하는 관용 표기일 수 있어요. 영어 문서에 회사 이름을 쓸 때는 표기법으로 다시 옮기지 말고 그 회사가 공식으로 쓰는 영문명을 그대로 따르는 게 안전해요. 사람 이름은 공식 서류라면 여권 철자를 따르는 게 안전한데, 이름을 붙여 쓸지 붙임표를 넣을지는 <a href=\"/p/passport-english-name/\">여권 영문 이름</a> 글에 따로 정리했어요. 도로명 주소의 '로', '길' 표기는 <a href=\"/p/english-address-format/\">영문 주소 쓰는 법</a>에서 볼 수 있어요.</p>\n<h2>논문에서는 글자대로 적는 방식이 따로 있어요</h2>\n<p>소리대로 적으면 생기는 빈틈도 있어요. 박과 밖이 둘 다 [박]이니 로마자로는 같아지고, 로마자만 보고 원래 한글을 되살릴 수 없어요. 그래서 제8항은 학술 연구 논문처럼 한글 복원이 필요한 분야에서는 한글 글자를 대상으로 적게 해요. 이때는 ㄱ, ㄷ, ㅂ, ㄹ을 위치와 관계없이 g, d, b, l로만 적어서 집은 jib, 짚은 jip, 밖은 bakk, 값은 gabs가 돼요. 이 방식은 특수 분야용이에요. 메일, 발표 자료, 지도처럼 외국인이 읽고 발음할 글에는 앞에서 본 소리대로 적는 방식을 써요.</p>\n<h2>철자를 묻고 답하는 영어 문장</h2>\n<p>한국 지명이나 이름을 영어로 알려 줄 때는 철자를 정확히 전하는 게 먼저예요. 표지판이나 공식 표기를 근거로 말하면 상대도 지도에서 바로 찾을 수 있어요.</p>\n<ul class=\"ex\">\n<li><span class=\"en\">How do you spell that in English?</span><span class=\"ko\">그거 영어로 어떻게 써요?</span></li>\n<li><span class=\"en\">On the station signs, it's spelled Dongnimmun.</span><span class=\"ko\">역 표지판에는 Dongnimmun이라고 적혀 있어요.</span></li>\n<li><span class=\"en\">It's Silla, with a double L.</span><span class=\"ko\">Silla예요, L이 두 개예요.</span></li>\n<li><span class=\"en\">Is there an official English spelling for this place?</span><span class=\"ko\">이곳의 공식 영문 표기가 있나요?</span></li>\n<li><span class=\"en\">The company uses its own English name, so let's keep that spelling.</span><span class=\"ko\">회사가 정한 영문명이 있으니 그 철자를 그대로 쓰죠.</span></li>\n</ul>\n<p>with a double L처럼 철자 일부를 짚어 주면 상대가 받아 적을 때 실수가 줄어요. 이름 철자를 한 글자씩 불러야 할 때는 카영의 <a href=\"/tools/english-name/\">영문 이름 변환기</a>로 표기법 결과를 먼저 확인해 두면 편해요.</p>\n<div class=\"linklist\"><h3>직접 확인해 보기</h3>\n<a href=\"https://www.korean.go.kr/front/page/pageView.do?page_id=P000150&amp;mn_id=99\" target=\"_blank\" rel=\"noopener\"><span class=\"tx\"><span class=\"t\">국립국어원 로마자 표기법</span><span class=\"d\">표기상의 유의점, 음운 변화와 붙임표</span></span><span class=\"go\" aria-hidden=\"true\">↗</span></a>\n<a href=\"https://korean.go.kr/front_eng/roman/roman_01.do\" target=\"_blank\" rel=\"noopener\"><span class=\"tx\"><span class=\"t\">Romanization of Korean</span><span class=\"d\">국립국어원 영문 안내, 외국인에게 보여 줄 때</span></span><span class=\"go\" aria-hidden=\"true\">↗</span></a>\n<a href=\"https://www.korean.go.kr/nkview/nknews/200109/38_2.html\" target=\"_blank\" rel=\"noopener\"><span class=\"tx\"><span class=\"t\">로마자 표기법의 이해, 잘못 알기 쉬운 것</span><span class=\"d\">국립국어연구원 해설, 대전·목아·집안 예시</span></span><span class=\"go\" aria-hidden=\"true\">↗</span></a>\n<a href=\"https://www.korean.go.kr/nkview/nknews/200010/27_7.htm\" target=\"_blank\" rel=\"noopener\"><span class=\"tx\"><span class=\"t\">새 로마자 표기법의 원칙</span><span class=\"d\">국립국어연구원 해설, 신라·독립문 예시</span></span><span class=\"go\" aria-hidden=\"true\">↗</span></a>\n<a href=\"https://news.seoul.go.kr/culture/?p=527247\" target=\"_blank\" rel=\"noopener\"><span class=\"tx\"><span class=\"t\">국어의 로마자 표기법 전문</span><span class=\"d\">서울시 문화분야 누리집, 모음·자음 표</span></span><span class=\"go\" aria-hidden=\"true\">↗</span></a>\n<p class=\"note2\">2026년 12월 13일 기준, 현행 문화체육관광부 고시 제2014-42호 내용이에요. 지명의 공식 표기는 국립국어원 자료와 해당 기관 안내를 함께 확인하세요.</p>\n</div>\n<p class=\"src\" style=\"font-size:13px;color:#8B95A1\">참고: 국어의 로마자 표기법(문화체육관광부 고시 제2014-42호) 제1장~제3장 · 국립국어원 '국어의 로마자 표기법', 'Romanization of Korean' · 국립국어연구원 김세중 '로마자 표기법의 이해'(새 로마자 표기법의 원칙, 잘못 알기 쉬운 것) · 서울특별시 문화분야 누리집 '국어의 로마자 표기법' · 2026년 12월 13일 확인</p>",
+  "quiz": [
+    {
+      "tag": "고르기",
+      "q": "'왕십리'를 로마자 표기법대로 적으면?",
+      "sub": "국어의 로마자 표기법 제3장 제1항 기준",
+      "options": [
+        "Wangsimni",
+        "Wangsipri",
+        "Wangsimri",
+        "Wang Sip Ri"
+      ],
+      "answer": 0,
+      "explain": "왕십리는 [왕심니]로 소리 나요. 자음끼리 닮는 소리 변화는 표기에 반영하니 Wangsimni예요. 지명은 한 단어로 붙여 쓰고 첫 글자만 대문자예요.",
+      "mnemonic": "들리는 대로 '왕심니'"
+    },
+    {
+      "tag": "고르기",
+      "q": "'압구정'을 로마자 표기법대로 적으면?",
+      "sub": "된소리 규정 기준",
+      "options": [
+        "Apgujeong",
+        "Apkkujeong",
+        "Abgujeong",
+        "Apgujung"
+      ],
+      "answer": 0,
+      "explain": "압구정은 [압꾸정]으로 소리 나지만 된소리는 표기에 반영하지 않아요. 받침 ㅂ은 자음 앞이라 p, ㅓ는 eo라서 Apgujeong이에요.",
+      "mnemonic": "된소리는 귀로만, 철자엔 안 써요"
+    },
+    {
+      "tag": "고르기",
+      "q": "'삼죽면'을 로마자 표기법대로 적으면?",
+      "sub": "행정구역 붙임표 규정 기준",
+      "options": [
+        "Samjuk-myeon",
+        "Samjung-myeon",
+        "Samjuk Myeon",
+        "Samjukmyeon"
+      ],
+      "answer": 0,
+      "explain": "면 같은 행정구역 단위 앞에는 붙임표를 넣고, 붙임표 앞뒤에서 일어나는 소리 변화는 적지 않아요. [삼중면]으로 소리 나도 Samjuk-myeon이에요. 생략할 수 있는 단위는 시, 군, 읍이에요.",
+      "mnemonic": "붙임표는 소리 변화의 벽"
+    }
+  ]
+}

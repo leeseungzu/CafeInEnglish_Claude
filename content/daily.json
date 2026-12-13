@@ -772,5 +772,11 @@
   "en": "We're pulling out all the stops for the launch.",
   "ko": "출시를 위해 할 수 있는 건 다 하고 있어요",
   "desc": "총력을 기울이고 있다고 할 때 쓰는 말. 오르간 손잡이(stop)를 전부 당겨 가장 큰 소리를 낸다는 데서 왔어요."
+ },
+ {
+  "post": "korean-romanization-rules",
+  "en": "Is there an official English spelling for this place?",
+  "ko": "이곳의 공식 영문 표기가 있나요?",
+  "desc": "지명을 영어로 적기 전에 묻는 말. 한국 지명은 글자가 아니라 소리대로 적어서, 신라는 Silla, 왕십리는 Wangsimni예요."
  }
 ]

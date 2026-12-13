@@ -1,13 +1,5 @@
 {
  "days": {
-  "2026-12-09": {
-   "en": "Should I bring anything?",
-   "ko": "뭐 좀 가져갈까?",
-   "desc": "초대받았을 때 건네는 한마디. 물건이 상대에게 도착하니 take가 아니라 bring이에요.",
-   "url": "https://www.cafeinenglish.com/p/come-vs-go-bring-vs-take/",
-   "share": "https://www.cafeinenglish.com/d/should-i-bring-anything/",
-   "au": "/audio/a50d19b526d4.mp3"
-  },
   "2026-12-10": {
    "en": "Thank you for all your support this year.",
    "ko": "올 한 해 챙겨 주셔서 감사했어요.",
@@ -143,6 +135,14 @@
    "url": "https://www.cafeinenglish.com/p/ban-ki-moon-rm-un-speech-english/",
    "share": "https://www.cafeinenglish.com/d/it-was-only-possible-because-of-my-team/",
    "au": "/audio/64af3366153f.mp3"
+  },
+  "2026-12-27": {
+   "en": "Is there an official English spelling for this place?",
+   "ko": "이곳의 공식 영문 표기가 있나요?",
+   "desc": "지명을 영어로 적기 전에 묻는 말. 한국 지명은 글자가 아니라 소리대로 적어서, 신라는 Silla, 왕십리는 Wangsimni예요.",
+   "url": "https://www.cafeinenglish.com/p/korean-romanization-rules/",
+   "share": "https://www.cafeinenglish.com/d/is-there-an-official-english-spelling-for-this-place/",
+   "au": "/audio/c4f6bde1ce77.mp3"
   }
  }
 }
