@@ -1,13 +1,5 @@
 {
  "days": {
-  "2026-12-10": {
-   "en": "Thank you for all your support this year.",
-   "ko": "올 한 해 챙겨 주셔서 감사했어요.",
-   "desc": "윗사람에게 하는 연말 '수고하셨습니다'. 상대의 수고를 매기기보다 받은 도움에 고마워해요.",
-   "url": "https://www.cafeinenglish.com/p/thanks-for-your-hard-work/",
-   "share": "https://www.cafeinenglish.com/d/thank-you-for-all-your-support-this-year/",
-   "au": "/audio/49aeee692b64.mp3"
-  },
   "2026-12-11": {
    "en": "I keep making the same mistake.",
    "ko": "자꾸 같은 실수를 해요.",
@@ -143,6 +135,14 @@
    "url": "https://www.cafeinenglish.com/p/korean-romanization-rules/",
    "share": "https://www.cafeinenglish.com/d/is-there-an-official-english-spelling-for-this-place/",
    "au": "/audio/c4f6bde1ce77.mp3"
+  },
+  "2026-12-28": {
+   "en": "Can you type it in the chat?",
+   "ko": "채팅창에 써 주실 수 있어요?",
+   "desc": "화상 수업에서 들은 단어를 놓쳤을 때 쓰는 말. 소리로만 들은 단어도 채팅창에 받아 두면 수업이 끝난 뒤에도 남아요.",
+   "url": "https://www.cafeinenglish.com/p/kids-video-english-refund-check/",
+   "share": "https://www.cafeinenglish.com/d/can-you-type-it-in-the-chat/",
+   "au": "/audio/35469a8871ee.mp3"
   }
  }
 }

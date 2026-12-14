@@ -790,5 +790,11 @@
   "en": "Let me think about it for a moment.",
   "ko": "잠깐 생각해 볼게요",
   "desc": "바로 답이 안 떠오를 때 침묵 대신 꺼내는 말. 면접이나 회의에서 생각할 시간을 정중하게 버는 문장이에요."
+ },
+ {
+  "post": "kids-video-english-refund-check",
+  "en": "Can you type it in the chat?",
+  "ko": "채팅창에 써 주실 수 있어요?",
+  "desc": "화상 수업에서 들은 단어를 놓쳤을 때 쓰는 말. 소리로만 들은 단어도 채팅창에 받아 두면 수업이 끝난 뒤에도 남아요."
  }
 ]
