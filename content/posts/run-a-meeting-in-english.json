@@ -1,0 +1,82 @@
+{
+  "id": "run-a-meeting-in-english",
+  "cat": "info",
+  "sub": "업무영어",
+  "level": "실전",
+  "date": "2026-12-14",
+  "title": "영어 회의 진행 순서, table은 미국과 영국에서 거꾸로예요",
+  "seo_title": "영어 회의 진행 표현 - 시작 멘트부터 마무리, table·AOB·minutes 뜻",
+  "lead": "열기, 넘기기, 정리하기까지 사회자 문장",
+  "description": "영어 회의 사회를 처음 맡았다면? 시작 멘트, 발언 넘기기, 이야기가 샐 때, 마무리 문장을 순서대로 모으고 agenda·AOB·minutes 뜻과 미국과 영국에서 반대인 table을 사전으로 정리했어요.",
+  "og": {
+    "en": "Let's table this.",
+    "ko": "미국은 미루자, 영국은 올리자"
+  },
+  "icon": "clipboard",
+  "chat": {
+    "q": "Should we table this?",
+    "a": "Let's put it on hold until Friday.",
+    "key": "put it on hold",
+    "ko": "table 대신 이렇게 보류해요"
+  },
+  "thumb": {
+    "text": "Let's table this",
+    "key": "table",
+    "ko": "미국에선 미루자, 영국에선?"
+  },
+  "related": [
+    {
+      "label": "화상회의에서 바로 쓰는 영어, 'You're on mute'",
+      "href": "/p/video-call/"
+    },
+    {
+      "label": "회의에서 반대할 때, I disagree 대신 꺼내는 다섯 문장",
+      "href": "/p/disagree-politely-in-meetings/"
+    }
+  ],
+  "body_html": "<p>팀장님이 휴가를 가면서 내일 아침 해외 지사와의 주간 화상회의 진행을 맡기고 갔어요. 초대장을 열어 보니 안건 목록 끝에 AOB, 그 아래에 Minutes라는 칸이 있어요. 회의가 열리면 다들 카메라만 켜 놓고 누가 먼저 말하나 기다릴 텐데, 첫마디부터 막막해요. 사회를 볼 때 필요한 건 유창한 영어보다 순서예요. 지금 무엇을 할 차례인지 알면 문장이 짧아도 회의는 굴러가요.</p>\n<h2>초대장에 적힌 단어부터 읽기</h2>\n<p>회의 영어는 회의 전에 이미 시작돼요. 초대장과 회의록 양식에 나오는 단어는 몇 개로 정해져 있어서, 한 번 정리해 두면 회의마다 다시 써요.</p>\n<div class=\"tbl\"><table class=\"cmp\"><thead><tr><th>단어</th><th>사전 풀이</th><th>회의에서는</th></tr></thead><tbody><tr><td>agenda</td><td>검토하거나 할 일의 목록</td><td>오늘 다룰 안건 목록</td></tr><tr><td>AOB</td><td>any other business, 안건에 없던 이야기</td><td>회의 끝 기타 안건 순서</td></tr><tr><td>minutes</td><td>회의에서 말하고 정한 것의 공식 기록</td><td>회의록, take the minutes는 회의록 작성</td></tr><tr><td>chair</td><td>회의를 주재하다</td><td>Who's chairing? 누가 진행해요?</td></tr><tr><td>take something offline</td><td>나중에(회의 밖에서) 이야기하다</td><td>두 사람만의 이야기를 회의 밖으로</td></tr></tbody></table></div>\n<p>풀이는 agenda와 minutes는 메리엄웹스터와 롱맨, AOB와 chair, take something offline은 옥스퍼드 학습자 사전을 따랐어요. 롱맨은 minutes 예문으로 Will you take the minutes?를 들어요. '회의록 좀 적어 줄래요?'라는 부탁이에요. 시간의 '분'과 철자가 같지만, 회의록이라는 뜻으로는 복수형 minutes로 써요.</p>\n<p>AOB는 롱맨 사전이 영국 영어로 표시한 약자예요. 미국 쪽 동료와 하는 회의라면 약자로 적기보다 Anything else before we wrap up?처럼 풀어서 묻는 편이 안전해요.</p>\n<h2>회의 시작 멘트, 여는 첫 1분</h2>\n<p>화상회의는 시간이 돼도 사람들이 하나둘 들어와요. 사회자가 할 일은 기다릴지 시작할지 정해서 말로 알려 주는 거예요. 시작했으면 오늘 무엇을, 얼마 동안 이야기할지부터 말해요. <mark class=\"hl2\">안건 수와 시간을 처음에 말해 두면, 회의가 길어질 때 다시 꺼낼 기준이 생겨요.</mark></p>\n<ul class=\"ex\"><li><span class=\"en\">Let's give it another minute for everyone to join.</span><span class=\"ko\">다들 들어올 수 있게 1분만 더 기다릴게요.</span></li><li><span class=\"en\">Okay, let's get started. Thanks for joining, everyone.</span><span class=\"ko\">자, 시작할게요. 다들 들어와 줘서 고마워요.</span></li><li><span class=\"en\">We have three items on the agenda today.</span><span class=\"ko\">오늘 안건은 세 가지예요.</span></li><li><span class=\"en\">We have thirty minutes, so let's keep each item to about ten minutes.</span><span class=\"ko\">30분 있으니 안건마다 10분 정도로 할게요.</span></li><li><span class=\"en\">Is everyone okay if I record this meeting?</span><span class=\"ko\">이 회의 녹화해도 다들 괜찮을까요?</span></li></ul>\n<p>녹화나 자동 기록을 켤 생각이면 시작할 때 한 번 물어보세요. 녹화 규정은 회사마다 다르니 사내 안내가 있으면 그걸 먼저 따라요.</p>\n<h2>발언을 넘길 땐 이름부터</h2>\n<p>회의실에서는 눈짓으로 순서를 넘길 수 있지만, 화면 속 바둑판에서는 사회자가 누구를 보는지 알 수 없어요. 그래서 이름을 먼저 부르고 질문을 붙여요. 이름이 앞에 오면 듣는 사람이 마이크를 켤 준비를 하고, 두 사람이 동시에 말을 꺼내는 일도 줄어요.</p>\n<ul class=\"ex\"><li><span class=\"en\">Minji, could you give us a quick update on the launch?</span><span class=\"ko\">민지 씨, 출시 진행 상황 짧게 공유해 줄래요?</span></li><li><span class=\"en\">Over to you, Daniel.</span><span class=\"ko\">다니엘 씨, 넘겨 드릴게요.</span></li><li><span class=\"en\">Before we move on, does anyone have anything to add?</span><span class=\"ko\">다음으로 넘어가기 전에 덧붙일 분 있을까요?</span></li><li><span class=\"en\">I'd love to hear from someone we haven't heard from yet.</span><span class=\"ko\">아직 말씀 안 하신 분 이야기도 듣고 싶어요.</span></li></ul>\n<p>모두에게 Any thoughts?라고 던지면 화면 속에서는 다들 누가 먼저 말하나 기다리기 쉬워요. 꼭 의견을 듣고 싶은 사람이 있으면 그 사람 이름을 붙이세요. 마지막 문장은 조용한 사람에게 차례를 주면서도 한 사람을 콕 집지 않는 말이에요.</p>\n<h2>이야기가 옆으로 샐 때</h2>\n<p>사회자가 가장 곤란한 순간은 두 사람이 세부 사항으로 길게 이어 갈 때예요. 이때는 이야기를 끊기보다 '다른 자리로 옮기자'고 말하면 덜 무례하게 들려요. 옥스퍼드 학습자 사전은 take something offline을 회의의 다른 사람들에게는 관심 없을 수 있는 이야기를 나중에 하는 것으로 풀고, 두 사람이 그 이야기를 따로 하면 다른 안건으로 넘어갈 수 있다는 예문을 들어요.</p>\n<ul class=\"ex\"><li><span class=\"en\">That's a good point. Could we take this offline?</span><span class=\"ko\">좋은 이야기예요. 이건 회의 끝나고 따로 이야기해도 될까요?</span></li><li><span class=\"en\">In the interest of time, let's move on to the next item.</span><span class=\"ko\">시간 관계상 다음 안건으로 넘어갈게요.</span></li><li><span class=\"en\">Let's come back to this at the end if we have time.</span><span class=\"ko\">시간이 남으면 마지막에 다시 이야기해요.</span></li></ul>\n<p>의견이 부딪쳐서 길어지는 거라면 사회자가 한쪽 편을 들기보다 정리만 해 주세요. 반대 의견을 부드럽게 꺼내는 문장은 <a href=\"/p/disagree-politely-in-meetings/\">회의에서 반대할 때, I disagree 대신 꺼내는 다섯 문장</a>에 모아 두었어요.</p>\n<h2>table은 미국과 영국에서 거꾸로예요</h2>\n<p>안건을 미루거나 올릴 때 많이 걸리는 단어가 table이에요. 옥스퍼드 학습자 사전은 영국 영어의 table을 '논의하도록 공식적으로 내놓다'로, 북미 영어의 table을 '나중에 논의하도록 미뤄 두다'로 나눠 실었어요. 롱맨도 영국 영어는 '다른 사람들이 검토하도록 제안하다', 미국 영어는 '나중에 다루도록 남겨 두다'로 같은 구분을 해요. 메리엄웹스터는 '무기한 검토에서 빼다'를 첫 뜻으로 두고, '안건에 올리다'에는 영국 영어 표시를 달았어요.</p>\n<p>그래서 Let's table this.는 영국 동료에게는 '이걸 논의에 올리자'로, 미국 동료에게는 '이건 미뤄 두자'로 들릴 수 있어요. 여러 나라 사람이 함께 있는 회의라면 table 대신 뜻이 하나뿐인 말을 고르세요.</p>\n<div class=\"box\"><ul class=\"ex fix\"><li><span class=\"ctx\">미국·영국 동료가 함께 있는 회의에서 안건을 미룰 때</span><span class=\"no\">Let's table this.</span><span class=\"en\">Let's put this on hold until next week.</span><span class=\"ko\">이건 다음 주까지 보류할게요.</span><span class=\"why\"><b>왜?</b>table은 영국에서는 '올리다', 미국에서는 '미루다'라서 듣는 사람에 따라 정반대로 들릴 수 있어요. put on hold는 어느 쪽이든 '보류'예요.</span></li><li><span class=\"ctx\">새 안건을 꺼내고 싶을 때</span><span class=\"no\">I'd like to table a new idea.</span><span class=\"en\">I'd like to bring up a new idea.</span><span class=\"ko\">새 아이디어를 하나 꺼내고 싶어요.</span><span class=\"why\"><b>왜?</b>미국 동료는 '새 아이디어를 미뤄 두겠다'로 들을 수 있어요. bring up은 '말을 꺼내다'라서 오해가 없어요.</span></li></ul></div>\n<p>agenda도 쓰는 자리를 가려야 해요. 메리엄웹스터는 첫 뜻 '검토하거나 할 일의 목록' 다음에 '밑에 깔린, 흔히 이념적인 계획'이라는 뜻을 실었어요. What's on the agenda?는 안건을 묻는 말이지만, 사람을 두고 He has an agenda.라고 하면 '따로 속셈이 있다'는 말로 들릴 수 있어요. 안건 이야기를 할 때는 the agenda, today's agenda처럼 목록이라는 게 드러나게 말하면 돼요.</p>\n<h2>닫을 때는 누가, 무엇을, 언제까지</h2>\n<p>회의를 Thank you로만 끝내면 다음 날 각자 다르게 기억해요. 마지막 2~3분은 정한 것과 할 일을 소리 내어 한 번 더 읽는 데 쓰세요. 이름, 할 일, 날짜를 한 문장에 넣으면 나중에 따로 확인할 일이 줄어요. 회의를 마무리하자는 말 wrap up은 <a href=\"/p/wrap-up-meaning/\">회의 끝에도 외출 전에도 쓰는 wrap up</a>에서 자세히 다뤘어요.</p>\n<ul class=\"ex\"><li><span class=\"en\">Let's quickly recap what we've agreed on.</span><span class=\"ko\">합의한 내용을 빠르게 정리해 볼게요.</span></li><li><span class=\"en\">So, Minji will send the revised draft by Friday.</span><span class=\"ko\">그럼 민지 씨가 금요일까지 수정본을 보내 주는 걸로 할게요.</span></li><li><span class=\"en\">Any other business before we finish?</span><span class=\"ko\">마치기 전에 기타 안건 있을까요?</span></li><li><span class=\"en\">Thanks, everyone. I'll send out the minutes this afternoon.</span><span class=\"ko\">다들 고마워요. 회의록은 오늘 오후에 보낼게요.</span></li></ul>\n<h2>회의 뒤 정리 메일 한 통</h2>\n<p>회의록을 보내겠다고 했다면 길게 쓸 필요 없어요. 정한 것과 할 일 목록만 있어도 충분해요. 날짜는 숫자만 쓰지 말고 Dec 18처럼 달 이름을 넣으면 나라마다 다르게 읽힐 걱정이 없어요. 이유는 <a href=\"/p/english-date-format/\">영어 날짜 표기, 03/04는 3월 4일일까 4월 3일일까</a>에 정리해 두었어요.</p>\n<ul class=\"ex\"><li><span class=\"en\">Hi all, thanks for joining today's meeting. Here's a quick summary.</span><span class=\"ko\">오늘 회의 참석해 주셔서 감사해요. 짧게 정리해 드릴게요.</span></li><li><span class=\"en\">Action items: Minji to send the revised draft by Dec 18.</span><span class=\"ko\">할 일: 민지 씨, 12월 18일까지 수정본 보내기.</span></li><li><span class=\"en\">Let me know if I missed anything.</span><span class=\"ko\">빠진 게 있으면 알려 주세요.</span></li></ul>\n<p>편한 팀 회의라면 the minutes 대신 the notes나 a recap이라고 해도 돼요. 두 번째 줄처럼 회의록의 할 일 목록은 이름 뒤에 to와 동사를 붙여 짧게 적는 경우가 많아요. 문장을 다 갖추지 않아도 누가 무엇을 하는지 한눈에 보여요.</p>\n<div class=\"linklist\"><h3>직접 확인해 보기</h3><a href=\"https://www.oxfordlearnersdictionaries.com/definition/english/table_2\" target=\"_blank\" rel=\"noopener\"><span class=\"tx\"><span class=\"t\">Oxford Learner's Dictionaries, table (verb)</span><span class=\"d\">영국 영어와 북미 영어의 반대 뜻과 예문</span></span><span class=\"go\" aria-hidden=\"true\">↗</span></a><a href=\"https://www.merriam-webster.com/dictionary/table\" target=\"_blank\" rel=\"noopener\"><span class=\"tx\"><span class=\"t\">Merriam-Webster, table</span><span class=\"d\">검토에서 빼다, 영국 영어 안건에 올리다</span></span><span class=\"go\" aria-hidden=\"true\">↗</span></a><a href=\"https://www.oxfordlearnersdictionaries.com/definition/english/offline_1\" target=\"_blank\" rel=\"noopener\"><span class=\"tx\"><span class=\"t\">Oxford Learner's Dictionaries, take something offline</span><span class=\"d\">회의 밖에서 따로 이야기하기</span></span><span class=\"go\" aria-hidden=\"true\">↗</span></a><a href=\"https://www.ldoceonline.com/dictionary/minutes\" target=\"_blank\" rel=\"noopener\"><span class=\"tx\"><span class=\"t\">Longman Dictionary, minutes</span><span class=\"d\">회의록 뜻과 take the minutes 예문</span></span><span class=\"go\" aria-hidden=\"true\">↗</span></a><p class=\"note2\">2026년 12월 14일 각 페이지 기준이에요. 회사마다 회의록 양식이나 녹화 규정이 따로 있으면 그 안내를 먼저 따르세요.</p></div>\n<p class=\"src\" style=\"font-size:13px;color:#8B95A1\">참고: Oxford Learner's Dictionaries 'table', 'AOB', 'chair', 'take something offline' · Merriam-Webster 'table', 'agenda', 'minute' · Longman Dictionary of Contemporary English 'table', 'minutes', 'AOB' · 2026년 12월 14일 확인</p>",
+  "quiz": [
+    {
+      "tag": "뜻 고르기",
+      "q": "미국 동료가 Let's table this until next week.라고 했어요. 무슨 뜻일까요?",
+      "sub": "옥스퍼드 학습자 사전 북미 영어 기준",
+      "options": [
+        "이 안건은 다음 주로 미뤄요",
+        "이 안건을 지금 표로 정리해요",
+        "이 안건을 지금 바로 논의에 올려요",
+        "다음 주까지 회의실을 잡아 둬요"
+      ],
+      "answer": 0,
+      "explain": "옥스퍼드 학습자 사전은 북미 영어의 table을 '나중에 논의하도록 미뤄 두다'로 풀어요. until next week도 미룬다는 힌트예요. 영국 영어라면 '논의에 올리다'로 들릴 수 있어서, 섞인 회의에서는 put this on hold처럼 뜻이 하나인 말이 안전해요.",
+      "mnemonic": "미국 table은 미뤄요, 미국의 '미'"
+    },
+    {
+      "tag": "고르기",
+      "q": "회의 초대장 끝에 적힌 AOB는 무엇의 줄임말일까요?",
+      "sub": "옥스퍼드 학습자 사전 기준",
+      "options": [
+        "Any other business",
+        "Agenda of the board",
+        "Action on budget",
+        "After our break"
+      ],
+      "answer": 0,
+      "explain": "AOB는 any other business예요. 옥스퍼드 학습자 사전은 공식 회의 끝에 안건에 없던 것을 다루는 순서로 풀어요. 롱맨은 영국 영어로 표시해서, 미국 쪽 동료에게는 Any other business?라고 풀어 말하면 좋아요.",
+      "mnemonic": "Any Other Business, 남은 이야기는 맨 끝에"
+    },
+    {
+      "tag": "상황",
+      "q": "화상회의에서 두 사람이 세부 이야기로 길어질 때, 사회자가 하기 가장 알맞은 말은?",
+      "sub": "다른 안건으로 넘어가야 하는 상황",
+      "options": [
+        "Could we take this offline?",
+        "Please stop talking now.",
+        "Let's get started.",
+        "Can you take the minutes?"
+      ],
+      "answer": 0,
+      "explain": "take something offline은 회의 밖에서 따로 이야기하자는 말이에요. 옥스퍼드 학습자 사전 예문도 두 사람이 따로 이야기해 주면 다른 안건으로 넘어갈 수 있다는 상황이에요. Please stop talking now.는 너무 직접적이고, 나머지는 회의를 시작하거나 회의록을 부탁하는 말이에요.",
+      "mnemonic": "길어지는 이야기는 회의 밖(offline)으로"
+    }
+  ]
+}
