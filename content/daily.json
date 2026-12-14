@@ -802,5 +802,11 @@
   "en": "Could we take this offline?",
   "ko": "이건 회의 끝나고 따로 이야기해요",
   "desc": "회의에서 두 사람 이야기가 길어질 때 사회자가 꺼내는 말. 이야기를 끊지 않고 회의 밖으로 옮겨서 다음 안건으로 넘어가요."
+ },
+ {
+  "post": "english-self-study-time-split",
+  "en": "I try to split my study time evenly.",
+  "ko": "공부 시간을 고르게 나누려고 해요.",
+  "desc": "공부 계획을 말할 때 쓰는 말. split은 나누다, evenly는 고르게라서 단어·듣기·말하기에 시간을 골고루 쓴다는 뜻이 돼요."
  }
 ]
