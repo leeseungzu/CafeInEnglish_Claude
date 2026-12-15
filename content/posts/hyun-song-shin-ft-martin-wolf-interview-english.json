@@ -17,10 +17,10 @@
   "expressions_heading": "영상 속 표현 4개",
   "expressions": [
     {
-      "t": 722.69,
-      "end": 724.86,
-      "play_t": 723.2,
-      "play_end": 724.94,
+      "t": 720.6,
+      "end": 722.78,
+      "play_t": 721.11,
+      "play_end": 722.85,
       "play_en": "we go back a long time",
       "en": "go back a long time",
       "ko": "오래 알고 지낸 사이다",
@@ -36,10 +36,10 @@
       "memo": "시간을 한참 거슬러(back) 올라가야 처음 만난 때가 나온다."
     },
     {
-      "t": 748.42,
-      "end": 752.53,
-      "play_t": 750.21,
-      "play_end": 752.19,
+      "t": 746.33,
+      "end": 750.45,
+      "play_t": 748.12,
+      "play_end": 750.1,
       "play_en": "pull in opposite directions",
       "en": "pull in opposite directions",
       "ko": "서로 반대 방향으로 당기다",
@@ -55,10 +55,10 @@
       "memo": "줄다리기에서 양쪽이 반대로(opposite) 당긴다(pull)."
     },
     {
-      "t": 902.86,
-      "end": 907.65,
-      "play_t": 905.84,
-      "play_end": 908.0,
+      "t": 900.77,
+      "end": 905.57,
+      "play_t": 903.76,
+      "play_end": 905.92,
       "play_en": "disappear into a black hole",
       "en": "disappear into a black hole",
       "ko": "흔적도 없이 사라지다",
@@ -74,10 +74,10 @@
       "memo": "들어가면 아무것도 안 나오는 블랙홀."
     },
     {
-      "t": 963.29,
-      "end": 972.3,
-      "play_t": 967.72,
-      "play_end": 970.12,
+      "t": 961.2,
+      "end": 970.21,
+      "play_t": 965.63,
+      "play_end": 968.03,
       "play_en": "fishing in the same pool",
       "en": "fishing in the same pool",
       "ko": "같은 자원을 두고 경쟁하다",
@@ -140,443 +140,443 @@
   "line_times": [
     [
       "I consider him personally the leading financial economist.",
-      707.96,
-      712.68
+      705.87,
+      710.59
     ],
     [
       "And so it is perfect and wonderful that I'm talking to him.",
-      712.68,
-      717.4
+      710.59,
+      715.31
     ],
     [
       "So, welcome, Governor.",
-      717.4,
-      719.65
+      715.31,
+      717.56
     ],
     [
       "Thank you, Martin, and thank you for that very generous introduction.",
-      719.65,
-      722.69
+      717.56,
+      720.6
     ],
     [
       "And of course, we go back a long time.",
-      722.69,
-      724.86
+      720.6,
+      722.78
     ],
     [
       "We do indeed.",
-      724.86,
-      726.57
+      722.78,
+      724.48
     ],
     [
       "Well, thank you, Martin.",
-      726.66,
-      727.86
+      724.57,
+      725.77
     ],
     [
       "You mentioned the two big themes in the global economy this year,",
-      727.86,
-      732.93
+      725.77,
+      730.85
     ],
     [
       "namely the war in the Middle East and the AI investment boom.",
-      732.93,
-      738.5
+      730.85,
+      736.41
     ],
     [
       "And you can think of Korea as being right at the intersection",
-      738.5,
-      742.56
+      736.41,
+      740.48
     ],
     [
       "of those two themes.",
-      742.56,
-      744.91
+      740.48,
+      742.83
     ],
     [
       "Now, in terms of activity, of course,",
-      744.91,
-      748.42
+      742.83,
+      746.33
     ],
     [
       "those two themes pull in opposite directions.",
-      748.42,
-      752.53
+      746.33,
+      750.45
     ],
     [
       "The high energy costs have been a drag on activity,",
-      752.53,
-      754.67
+      750.45,
+      752.59
     ],
     [
       "while the AI boom has been a huge boost.",
-      754.67,
-      757.55
+      752.59,
+      755.47
     ],
     [
       "But the size of the AI boom has been sufficient to really swamp",
-      757.55,
-      763.14
+      755.47,
+      761.06
     ],
     [
       "the drag that comes from the war in the Middle East.",
-      763.14,
-      767.22
+      761.06,
+      765.14
     ],
     [
       "We've been raising our growth forecast throughout this year.",
-      767.22,
-      772.56
+      765.14,
+      770.48
     ],
     [
       "This year looks like coming in at 3.9%.",
-      772.56,
-      775.79
+      770.48,
+      773.7
     ],
     [
       "Next year, we raised our forecast to 4.1%.",
-      775.79,
-      778.29
+      773.7,
+      776.2
     ],
     [
       "So activity is pretty strong.",
-      778.29,
-      779.97
+      776.2,
+      777.88
     ],
     [
       "Now, of course, for inflation,",
-      779.97,
-      782.8
+      777.88,
+      780.72
     ],
     [
       "the two themes pull in the same direction because you have the cost push",
-      782.8,
-      788.26
+      780.72,
+      786.18
     ],
     [
       "coming from high energy prices,",
-      788.26,
-      790.44
+      786.18,
+      788.35
     ],
     [
       "as well as the demand pull.",
-      790.44,
-      792.07
+      788.35,
+      789.98
     ],
     [
       "In Korea's case,",
-      792.18,
-      794.81
+      790.1,
+      792.72
     ],
     [
       "both in terms of inflation, in terms of growth,",
-      794.81,
-      797.83
+      792.72,
+      795.75
     ],
     [
       "but also at the beginning of my term, the exchange rate.",
-      797.83,
-      803.27
+      795.75,
+      801.19
     ],
     [
       "The exchange rate was actually very weak.",
-      803.27,
-      805.91
+      801.19,
+      803.83
     ],
     [
       "The currency was quite weak.",
-      805.91,
-      807.85
+      803.83,
+      805.76
     ],
     [
       "So that was another reason why having a tighter stance in monetary policy was going to help us.",
-      807.85,
-      812.3
+      805.76,
+      810.22
     ],
     [
       "We've made the argument that a stronger currency",
-      812.3,
-      814.59
+      810.22,
+      812.5
     ],
     [
       "and a strengthening currency is going to be something that will be helpful",
-      814.59,
-      816.38
+      812.5,
+      814.29
     ],
     [
       "to mitigate the impact of the K-shaped economy,",
-      816.38,
-      819.18
+      814.29,
+      817.09
     ],
     [
       "that it's going to reduce import prices,",
-      819.18,
-      822.86
+      817.09,
+      820.77
     ],
     [
       "it's going to orient activity much more to the domestically oriented sectors",
-      822.86,
-      826.18
+      820.77,
+      824.1
     ],
     [
       "rather than the export sector.",
-      826.18,
-      828.55
+      824.1,
+      826.47
     ],
     [
       "And it's also going to raise the purchasing power of households.",
-      828.55,
-      834.07
+      826.47,
+      831.99
     ],
     [
       "And so the recent strengthening of the won, of the Korean won,",
-      834.07,
-      839.35
+      831.99,
+      837.27
     ],
     [
       "has been a help actually in that regard.",
-      839.35,
-      841.19
+      837.27,
+      839.11
     ],
     [
       "So that's also another reason why a tighter stance in monetary policy has been some help.",
-      841.19,
-      846.49
+      839.11,
+      844.41
     ],
     [
       "And of course, the final factor",
-      846.49,
-      849.55
+      844.41,
+      847.46
     ],
     [
       "is the macroprudential element to do with the housing market and household debt.",
-      849.55,
-      851.92
+      847.46,
+      849.84
     ],
     [
       "And the tighter stance in monetary policy has also helped in that regard.",
-      851.92,
-      857.49
+      849.84,
+      855.41
     ],
     [
       "So, rather than four rabbits running in different directions,",
-      857.49,
-      862.45
+      855.41,
+      860.37
     ],
     [
       "you have all four rabbits running in the same direction.",
-      862.45,
-      864.32
+      860.37,
+      862.24
     ],
     [
       "And in that sense, pursuing monetary policy",
-      864.32,
-      865.94
+      862.24,
+      863.86
     ],
     [
       "has been somewhat easier than typically is the case.",
-      865.94,
-      869.78
+      863.86,
+      867.7
     ],
     [
       "I was on a panel actually with the Director-General of the World Trade Organization, Ngozi.",
-      869.89,
-      877.16
+      867.81,
+      875.07
     ],
     [
       "And she had a very nice catchphrase,",
-      877.16,
-      881.46
+      875.07,
+      879.38
     ],
     [
       "which was: No trade, no compute.",
-      881.46,
-      885.03
+      879.38,
+      882.95
     ],
     [
       "And in fact, this is, I think, very appropriate in the current juncture.",
-      885.03,
-      889.75
+      882.95,
+      887.67
     ],
     [
       "So I think we can underestimate the importance of trade integration,",
-      889.75,
-      893.03
+      887.67,
+      890.94
     ],
     [
       "and regionally, supply chains in Asia",
-      893.03,
-      894.56
+      890.94,
+      892.48
     ],
     [
       "have remained surprisingly strong in the face of these headwinds.",
-      894.56,
-      896.75
+      892.48,
+      894.66
     ],
     [
       "is going to be spread to the rest of the economy.",
-      896.86,
-      899.74
+      894.77,
+      897.65
     ],
     [
       "And there are various channels to this, of course,",
-      899.74,
-      902.86
+      897.65,
+      900.77
     ],
     [
       "because the profits do not disappear into a black hole.",
-      902.86,
-      907.65
+      900.77,
+      905.57
     ],
     [
       "Ultimately, a big chunk is going to go to the fiscal coffers,",
-      907.65,
-      914.2
+      905.57,
+      912.11
     ],
     [
       "and that itself is going to be redistributed eventually.",
-      914.2,
-      916.4
+      912.11,
+      914.32
     ],
     [
       "A big chunk is going to go to investors through very high dividends.",
-      916.4,
-      922.37
+      914.32,
+      920.28
     ],
     [
       "And dividends have been very high actually for this sector.",
-      922.37,
-      925.44
+      920.28,
+      923.36
     ],
     [
       "A large portion is currently sitting in the short-term funding market,",
-      925.44,
-      931.46
+      923.36,
+      929.37
     ],
     [
       "because not all of it is going to be spent.",
-      931.46,
-      934.31
+      929.37,
+      932.22
     ],
     [
       "But even that large balance will eventually be recycled into higher investment.",
-      934.31,
-      941.11
+      932.22,
+      939.02
     ],
     [
       "They need to build additional factories to build additional capacity,",
-      941.11,
-      943.38
+      939.02,
+      941.29
     ],
     [
       "as well as for future dividends and other expenditures as well.",
-      943.38,
-      948.55
+      941.29,
+      946.46
     ],
     [
       "So all of this is going to be recycled eventually into the national economy,",
-      948.55,
-      952.39
+      946.46,
+      950.3
     ],
     [
       "but it will take some time.",
-      952.39,
-      954.08
+      950.3,
+      952.0
     ],
     [
       "I think certainly, in the cross-section across countries,",
-      954.17,
-      958.14
+      952.08,
+      956.05
     ],
     [
       "countries that have greater fiscal challenges",
-      958.14,
-      963.29
+      956.05,
+      961.2
     ],
     [
       "will tend to have higher rates because they are fishing in the same pool as the hyperscalers",
-      963.29,
-      972.3
+      961.2,
+      970.21
     ],
     [
       "borrowing to build the huge AI infrastructure.",
-      972.3,
-      975.98
+      970.21,
+      973.89
     ],
     [
       "And so there is much more competition for the same capital.",
-      975.98,
-      980.04
+      973.89,
+      977.95
     ],
     [
       "What we've seen though is that the higher long-term rates have also been in place",
-      980.04,
-      987.08
+      977.95,
+      985.0
     ],
     [
       "for countries with much lower debt",
-      987.08,
-      989.96
+      985.0,
+      987.88
     ],
     [
       "and with much stronger fiscal positions.",
-      989.96,
-      993.24
+      987.88,
+      991.16
     ],
     [
       "In Korea, we have a government debt to GDP ratio of less than 50%.",
-      993.24,
-      995.21
+      991.16,
+      993.13
     ],
     [
       "But still, our long-term rates have followed global rates up.",
-      995.21,
-      999.16
+      993.13,
+      997.07
     ],
     [
       "When I go to Basel for the BIS meetings,",
-      999.25,
-      1003.18
+      997.16,
+      1001.1
     ],
     [
       "it's really a source of great comfort to me that we have such good public servants at the helm,",
-      1003.18,
-      1007.94
+      1001.1,
+      1005.85
     ],
     [
       "and I have great confidence in all my colleagues in the central banking community.",
-      1007.94,
-      1011.98
+      1005.85,
+      1009.9
     ],
     [
       "Governor Shin, thank you very, very much.",
-      1011.98,
-      1016.06
+      1009.9,
+      1013.98
     ],
     [
       "That's an extremely interesting conversation, and the challenges to Korea",
-      1016.06,
-      1018.87
+      1013.98,
+      1016.78
     ],
     [
       "are ones which in many ways we in Europe would love to have,",
-      1018.87,
-      1023.43
+      1016.78,
+      1021.34
     ],
     [
       "with this extraordinary position in one of the most important technology sectors.",
-      1023.43,
-      1029.16
+      1021.34,
+      1027.08
     ],
     [
       "Thank you, Martin.",
-      1029.16,
-      1029.88
+      1027.08,
+      1027.8
     ],
     [
       "It was a pleasure to be able to join you.",
-      1029.88,
-      1032.92
+      1027.8,
+      1030.84
     ]
   ],
   "event": "한은총재 신현송 영어"

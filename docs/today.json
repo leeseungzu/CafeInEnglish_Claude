@@ -1,13 +1,5 @@
 {
  "days": {
-  "2026-12-12": {
-   "en": "In the end, it all worked out.",
-   "ko": "결국엔 다 잘 풀렸어.",
-   "desc": "이것저것 겪은 뒤의 결론을 말할 때. '결국'은 at the end가 아니라 in the end예요.",
-   "url": "https://www.cafeinenglish.com/p/in-the-end-vs-at-the-end/",
-   "share": "https://www.cafeinenglish.com/d/in-the-end-it-all-worked-out/",
-   "au": "/audio/0b95ce8a16d4.mp3"
-  },
   "2026-12-13": {
    "en": "She sends her warmest regards.",
    "ko": "그분이 안부 전해 달래요.",
@@ -143,6 +135,14 @@
    "url": "https://www.cafeinenglish.com/p/wonyoung-meryl-streep-vogue-interview-english/",
    "share": "https://www.cafeinenglish.com/d/thanks-for-putting-up-with-me-today/",
    "au": "/audio/d66e54636eea.mp3"
+  },
+  "2026-12-30": {
+   "en": "Could you let me know by Thursday if the quote works for you?",
+   "ko": "견적이 괜찮은지 목요일까지 알려 주실 수 있을까요?",
+   "desc": "답장 없는 메일을 다시 보낼 때 쓰는 한 줄. Any updates?보다 무엇을, 언제까지를 다시 적어야 상대가 바로 답할 수 있어요.",
+   "url": "https://www.cafeinenglish.com/p/follow-up-email-english/",
+   "share": "https://www.cafeinenglish.com/d/could-you-let-me-know-by-thursday-if-the-quote-works-for-you/",
+   "au": "/audio/f8dccd9da68c.mp3"
   }
  }
 }
