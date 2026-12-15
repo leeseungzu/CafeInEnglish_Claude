@@ -1,0 +1,82 @@
+{
+  "id": "follow-up-email-english",
+  "cat": "info",
+  "sub": "업무영어",
+  "level": "실전",
+  "date": "2026-12-15",
+  "title": "답장 없는 영어 메일, 다시 물을 때는 무엇을 언제까지 한 줄로",
+  "seo_title": "영어 follow up 메일 - 답장 없을 때 독촉 메일 예문과 다시 보내는 시기",
+  "lead": "Any updates? 대신 무엇을, 언제까지를 다시 적어요",
+  "description": "영어 follow up 메일, 독촉 메일이나 리마인드 메일은 며칠 뒤 어떻게 다시 쓸까요? 재촉처럼 들리는 문장 고치는 법과 두 번째 메일에 더할 것, chase up과의 차이까지 정리했어요.",
+  "og": {
+    "en": "Just following up on the quote",
+    "ko": "다시 묻는 메일은 무엇을, 언제까지"
+  },
+  "icon": "hourglass",
+  "chat": {
+    "q": "Did they get back to you?",
+    "a": "Not yet. I'll follow up on Thursday.",
+    "key": "follow up",
+    "ko": "아직이요, 목요일에 다시 물어볼게요"
+  },
+  "thumb": {
+    "text": "Just following up",
+    "key": "following up",
+    "ko": "답장 없을 때, 뭐라고 다시 쓰죠?"
+  },
+  "related": [
+    {
+      "label": "영어 이메일, 첫 줄과 끝 줄만 바꿔도 자연스러워져요",
+      "href": "/p/email-phrases/"
+    },
+    {
+      "label": "영어 부재중 메일, 회사 밖으로 가는 답장은 세 문장이면 돼요",
+      "href": "/p/out-of-office-email-english/"
+    }
+  ],
+  "body_html": "<p>거래처에 견적서를 보낸 지 일주일이 지났어요. 답이 없어요. 메일 창을 열고 'Any updates?'까지 쳤다가 손이 멈춰요. 너무 재촉하는 것 같기도 하고, 지난 메일을 통째로 다시 보내기도 애매하죠. 다시 묻는 메일에서 중요한 건 사과도 인사도 아니에요. <b>상대가 이 메일 하나만 보고 바로 답할 수 있는지</b>예요.</p>\n<h2>며칠 뒤에 다시 보낼까, 정해진 날짜는 없어요</h2>\n<p>'며칠 기다려야 하나요'의 답은 안내하는 곳마다 달라요. 미국 대학 커리어센터만 봐도 애리조나 대학교는 지원서를 내고 2주를 기다리라고 하고, 산타클라라 대학교는 3주 넘게 소식이 없을 때를 기준으로 들어요. 둘 다 채용 지원에 대한 안내라서 업무 메일에 그대로 옮길 숫자는 아니에요. 날짜를 세기 전에 먼저 볼 건 이미 오간 약속이에요.</p>\n<div class=\"tbl\"><table class=\"cmp\"><thead><tr><th>상황</th><th>다시 보낼 때</th></tr></thead><tbody>\n<tr><td>상대가 답할 날을 말했어요</td><td>그날이 지난 다음 업무일</td></tr>\n<tr><td>내 쪽에 마감이 있어요</td><td>마감 전에 상대가 일할 여유를 남기고, 마감 날짜를 함께 적어서</td></tr>\n<tr><td>약속도 마감도 없어요</td><td>그 사람이 평소 답하는 속도를 기준으로, 채용 지원이면 안내받은 일정부터</td></tr>\n</tbody></table></div>\n<p>보낸 메일은 보낸편지함에 묻혀 잊히기 쉬워요. 마이크로소프트 도움말은 데스크톱용 아웃룩에서 메일을 보낼 때 Follow Up 메뉴로 나에게 알림을 걸어 두는 방법을 안내해요. 다시 물을 날을 보내는 순간 정해 두면 '너무 빨랐나' 하는 고민이 줄어요.</p>\n<h2>'Any updates?'가 재촉처럼 들리는 이유</h2>\n<p>2018년 어도비 설문에서는 업무 메일로 받으면 가장 짜증 나는 문장으로 Not sure if you saw my last email, Per my last email, Any updates on this?, Sorry for the double email 같은 말이 꼽혔고, 가디언이 이를 기사로 다뤘어요. 문법은 다 맞아요. 걸리는 건 이 문장들이 상대가 아직 안 했다는 사실만 짚고, 무엇을 해 달라는지는 다시 말하지 않는다는 점이에요.</p>\n<p><mark class=\"hl2\">다시 묻는 메일은 '왜 답이 없냐'가 아니라 '무엇을, 언제까지'를 한 줄로 다시 적는 메일이에요.</mark> 상대가 지난 메일을 찾아 열지 않아도 답할 수 있게요.</p>\n<div class=\"box\"><ul class=\"ex fix\">\n<li><span class=\"ctx\">지난 메일을 읽었는지 물을 때</span><span class=\"no\">Did you check my email?</span><span class=\"en\">I wanted to follow up on the quote I sent last Tuesday.</span><span class=\"ko\">지난 화요일에 보내 드린 견적서 관련해 다시 연락드려요.</span><span class=\"why\"><b>왜?</b>읽었는지를 묻는 질문은 상대가 놓쳤다는 말로 들리기 쉬워요. follow up on 뒤에 무엇에 대한 메일인지 바로 적으면 첫 줄만 봐도 용건이 보여요.</span></li>\n<li><span class=\"ctx\">진행 상황을 물을 때</span><span class=\"no\">Any updates on this?</span><span class=\"en\">Could you let me know by Thursday if the quote works for you?</span><span class=\"ko\">견적이 괜찮은지 목요일까지 알려 주실 수 있을까요?</span><span class=\"why\"><b>왜?</b>this가 무엇인지, 언제까지인지를 상대가 다시 찾아야 해요. 예, 아니요로 답할 수 있는 질문으로 바꾸면 답장도 짧아져요.</span></li>\n<li><span class=\"ctx\">지난 메일 내용을 다시 꺼낼 때</span><span class=\"no\">Per my last email, the deadline is Friday.</span><span class=\"en\">Just a reminder that we need your approval by Friday.</span><span class=\"ko\">금요일까지 승인이 필요하다는 점 다시 말씀드려요.</span><span class=\"why\"><b>왜?</b>Per my last email은 위 설문에서 꼽힌 문장이에요. '지난번에 말했잖아요'처럼 들릴 수 있으니, 지난 메일을 가리키지 말고 필요한 내용을 그대로 다시 써요.</span></li>\n</ul></div>\n<h2>두 번째, 세 번째 메일은 무엇을 더할까</h2>\n<p>같은 문장을 두 번, 세 번 보내면 상대도 같은 이유로 답을 미루게 돼요. 롱맨 사전은 follow something up을 성공할 가능성을 높이려고 이미 한 일에 무언가를 더하는 것으로 풀고, 보도자료에 반응이 없으면 전화로 이어 가라는 예문을 들어요. 다시 묻는 메일도 보낼 때마다 무언가를 하나씩 더해 가는 거예요.</p>\n<div class=\"tbl\"><table class=\"cmp\"><thead><tr><th>몇 번째</th><th>더할 것</th></tr></thead><tbody>\n<tr><td>첫 번째</td><td>같은 메일 스레드에 답장으로, 요청을 한 줄로 다시</td></tr>\n<tr><td>두 번째</td><td>답하기 쉬운 선택지나 새 정보, 그리고 마감</td></tr>\n<tr><td>세 번째</td><td>다른 길: 짧은 통화 제안, 맞는 담당자 확인</td></tr>\n</tbody></table></div>\n<p>첫 번째는 새 메일을 쓰지 말고 지난 메일에 답장으로 보내요. 앞 메일이 아래에 붙어 있어서 상대가 맥락을 다시 찾지 않아도 돼요. 두 번째부터는 문장보다 내용을 바꿔요. 결정을 막고 있는 게 무엇일지 짐작해서 선택지를 하나 내밀면, 상대는 '검토 중'이 아니라 '이걸로 할게요'라고 답할 수 있어요. 아래 문장은 표 순서대로 첫 줄이 첫 번째, 둘째 줄이 두 번째, 마지막 두 줄이 세 번째 메일에 들어가요.</p>\n<ul class=\"ex\">\n<li><span class=\"en\">Just following up on the quote below.</span><span class=\"ko\">아래 견적서 관련해 다시 연락드려요.</span></li>\n<li><span class=\"en\">If it helps, I can send a version without the optional items.</span><span class=\"ko\">도움이 된다면 선택 항목을 뺀 견적도 보내 드릴 수 있어요.</span></li>\n<li><span class=\"en\">Would a quick call on Thursday be easier?</span><span class=\"ko\">목요일에 잠깐 통화하는 게 더 편하실까요?</span></li>\n<li><span class=\"en\">Is there someone else I should contact about this?</span><span class=\"ko\">이 건은 다른 분께 연락드리는 게 좋을까요?</span></li>\n</ul>\n<h2>follow up, follow-up, chase up은 어떻게 다를까</h2>\n<div class=\"tbl\"><table class=\"cmp\"><thead><tr><th>쓰는 말</th><th>어떻게 쓰나</th></tr></thead><tbody>\n<tr><td>follow up on</td><td>동사라 띄어 써요. on 뒤에 무엇에 대한 건지 적어요. I'm following up on the quote.</td></tr>\n<tr><td>follow-up</td><td>명사와 형용사는 하이픈으로 붙여요. a follow-up email</td></tr>\n<tr><td>chase up</td><td>영국 영어, 이미 했어야 할 일을 하라고 다시 연락하다. I'll chase up the invoice.</td></tr>\n</tbody></table></div>\n<p>메리엄웹스터는 follow up on에 주로 미국에서 쓴다는 표시를 달아 두었어요. follow up 자체는 롱맨에도 지역 표시 없이 실려 있어요. 반대로 롱맨 사전은 chase up을 영국 영어로 표시하고, 옥스퍼드도 필요한 것을 찾아내거나 잊힌 일을 처리한다는 뜻의 chase something up을 영국 영어로, 북미에서는 chase something down이라고 적어요. 영국 동료가 I'll chase them up이라고 하면 '내가 다시 연락해서 챙길게'라는 뜻이에요. 다만 옥스퍼드의 풀이 자체가 '이미 했어야 할 일'을 전제하니, 받는 사람에게 I'm chasing you up이라고 쓰면 늦었다는 말이 먼저 들려요. 사람 대신 일을 목적어로 두는 Just chasing this up 쪽이 덜 직접적이에요.</p>\n<div class=\"box\"><ul class=\"ex fix\">\n<li><span class=\"ctx\">다시 보내는 메일이라고 말할 때</span><span class=\"no\">This is a follow up email.</span><span class=\"en\">Just a quick follow-up on the quote below.</span><span class=\"ko\">아래 견적서 관련해 짧게 다시 연락드려요.</span><span class=\"why\"><b>왜?</b>명사로 쓸 때는 follow-up처럼 하이픈을 넣어요. 롱맨 사전도 동사 follow up과 명사·형용사 follow-up을 따로 실어요.</span></li>\n<li><span class=\"ctx\">마감을 다시 알려 줄 때</span><span class=\"no\">I want to remind you the deadline.</span><span class=\"en\">I wanted to remind you that the deadline is Friday.</span><span class=\"ko\">마감이 금요일이라는 점 다시 말씀드리고 싶었어요.</span><span class=\"why\"><b>왜?</b>remind는 사람 뒤에 that 문장, about, to do를 이어 써요. 롱맨 사전 예문도 remind Mr. Lee about the meeting, Remind me to buy some milk처럼 생겼어요. 사람과 일을 나란히 놓지 않아요.</span></li>\n</ul></div>\n<div class=\"linklist\"><h3>직접 확인해 보기</h3><a href=\"https://www.ldoceonline.com/dictionary/follow-up\" target=\"_blank\" rel=\"noopener\"><span class=\"tx\"><span class=\"t\">Longman Dictionary, follow up · follow-up</span><span class=\"d\">동사와 명사의 뜻, 전화로 이어 가는 예문</span></span><span class=\"go\" aria-hidden=\"true\">↗</span></a><a href=\"https://www.merriam-webster.com/dictionary/follow%20up%20on%20(something)\" target=\"_blank\" rel=\"noopener\"><span class=\"tx\"><span class=\"t\">Merriam-Webster, follow up on</span><span class=\"d\">주로 미국에서 쓴다는 표시와 뜻</span></span><span class=\"go\" aria-hidden=\"true\">↗</span></a><a href=\"https://www.oxfordlearnersdictionaries.com/definition/english/chase-up\" target=\"_blank\" rel=\"noopener\"><span class=\"tx\"><span class=\"t\">Oxford Learner's Dictionaries, chase up</span><span class=\"d\">영국 영어 표시와 북미의 chase down</span></span><span class=\"go\" aria-hidden=\"true\">↗</span></a><a href=\"https://support.microsoft.com/outlook/send-an-email-message-with-a-follow-up-reminder-in-outlook\" target=\"_blank\" rel=\"noopener\"><span class=\"tx\"><span class=\"t\">Microsoft 지원, 후속 알림이 있는 메일 보내기</span><span class=\"d\">보낼 때 나에게 알림 걸어 두기</span></span><span class=\"go\" aria-hidden=\"true\">↗</span></a><a href=\"https://career.arizona.edu/resources/i-applied-now-what/\" target=\"_blank\" rel=\"noopener\"><span class=\"tx\"><span class=\"t\">University of Arizona, I Applied, Now What?</span><span class=\"d\">지원 뒤 2주를 기다리라는 안내</span></span><span class=\"go\" aria-hidden=\"true\">↗</span></a><a href=\"https://scu.edu/careercenter/toolkit/professional-communication/employer-follow-up\" target=\"_blank\" rel=\"noopener\"><span class=\"tx\"><span class=\"t\">Santa Clara University, Employer Follow-Up</span><span class=\"d\">3주 넘게 소식이 없을 때의 안내</span></span><span class=\"go\" aria-hidden=\"true\">↗</span></a><a href=\"https://www.irishtimes.com/life-and-style/people/not-sure-if-you-saw-my-last-mail-and-other-passive-aggressive-email-phrases-1.3610047\" target=\"_blank\" rel=\"noopener\"><span class=\"tx\"><span class=\"t\">The Irish Times, 받기 싫은 업무 메일 문장</span><span class=\"d\">2018년 어도비 설문을 다룬 가디언 기사 전재</span></span><span class=\"go\" aria-hidden=\"true\">↗</span></a><p class=\"note2\">2026년 12월 15일 각 페이지 기준이에요. 채용 일정은 회사가 안내한 날짜가 먼저예요.</p></div>\n<div class=\"linklist\"><h3>카영에서 이어서 보기</h3><a href=\"/p/email-phrases/\"><span class=\"tx\"><span class=\"t\">영어 이메일, 첫 줄과 끝 줄만 바꿔도 자연스러워져요</span><span class=\"d\">다시 묻는 메일의 인사와 끝인사</span></span><span class=\"go\" aria-hidden=\"true\">›</span></a><a href=\"/p/out-of-office-email-english/\"><span class=\"tx\"><span class=\"t\">영어 부재중 메일, 회사 밖으로 가는 답장은 세 문장이면 돼요</span><span class=\"d\">상대가 휴가 중이라는 답장이 왔을 때</span></span><span class=\"go\" aria-hidden=\"true\">›</span></a></div>\n<h2>발음과 억양</h2>\n<p>동사 follow up은 뒤의 <b>up</b>에 힘이 실려요. Just following up on은 \"팔로잉 어펀\"처럼 up과 on이 이어지고, 끝의 on은 약하게 지나가요. 명사 follow-up은 반대로 앞의 <b>fol</b>에 강세가 와요. 같은 철자라도 동사인지 명사인지에 따라 강세 자리가 바뀌는 셈이에요.</p>\n<p class=\"src\" style=\"font-size:13px;color:#8B95A1\">참고: Longman Dictionary of Contemporary English 'follow up', 'follow-up', 'chase up', 'remind' · Merriam-Webster 'follow up on' · Oxford Learner's Dictionaries 'chase up' · Microsoft 지원 'Send an email message with a follow-up reminder in Outlook' · University of Arizona Career Center 'I Applied, Now What?' · Santa Clara University Career Center 'Employer Follow-Up' · The Irish Times(The Guardian 기사 전재) 2018년 8월 28일 · 2026년 12월 15일 확인</p>",
+  "quiz": [
+    {
+      "tag": "빈칸",
+      "q": "I wanted to remind you ___ the deadline is Friday.",
+      "sub": "마감을 다시 알려 주는 문장",
+      "options": [
+        "that",
+        "of",
+        "for",
+        "to"
+      ],
+      "answer": 0,
+      "explain": "뒤에 the deadline is Friday라는 문장이 통째로 오니 that으로 이어요. remind는 사람 뒤에 that 문장, about, to do를 붙여요.",
+      "mnemonic": "remind 사람 + that 문장"
+    },
+    {
+      "tag": "상황",
+      "q": "견적서에 일주일째 답이 없어요. 상대가 가장 답하기 쉬운 문장은?",
+      "sub": "다시 묻는 메일의 첫 줄",
+      "options": [
+        "Any updates on this?",
+        "Per my last email, please check.",
+        "Could you let me know by Thursday if the quote works for you?",
+        "Did you check my email?"
+      ],
+      "answer": 2,
+      "explain": "무엇을(견적이 괜찮은지), 언제까지(목요일)를 다시 적어서 상대가 지난 메일을 열지 않아도 바로 답할 수 있어요. 나머지는 상대가 아직 안 했다는 사실만 짚어요.",
+      "mnemonic": "다시 물을 땐 무엇을 + 언제까지"
+    },
+    {
+      "tag": "뜻",
+      "q": "영국 동료가 \"I'll chase them up.\"이라고 했어요. 무슨 뜻일까요?",
+      "sub": "chase up",
+      "options": [
+        "그 사람들을 내보낼게요",
+        "그 사람들에게 다시 연락해서 챙길게요",
+        "그 사람들을 따라잡을게요",
+        "그 사람들을 위로 올려 보낼게요"
+      ],
+      "answer": 1,
+      "explain": "chase someone up은 해야 할 일을 아직 안 한 사람에게 다시 연락해 챙기는 말이에요. 롱맨은 chase up을 영국 영어로 표시하고, 옥스퍼드는 '이미 했어야 할 일을 하라고 연락하다'로 풀어요.",
+      "mnemonic": "chase up = 쫓아가서 받아 내기"
+    }
+  ]
+}

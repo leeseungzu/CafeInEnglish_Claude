@@ -16,6 +16,10 @@
     {
       "label": "영어 부재중 메일, 회사 밖으로 가는 답장은 세 문장이면 돼요",
       "href": "/p/out-of-office-email-english/"
+    },
+    {
+      "label": "답장 없는 영어 메일, 다시 물을 때는 무엇을 언제까지 한 줄로",
+      "href": "/p/follow-up-email-english/"
     }
   ],
   "quiz": [
