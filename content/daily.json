@@ -820,5 +820,11 @@
   "en": "Thanks for putting up with me today.",
   "ko": "오늘 저 때문에 고생 많으셨어요, 고마워요",
   "desc": "오래 함께해 준 사람에게 겸손하게 고마움을 전하는 말. 메릴 스트립이 보그 코리아 인터뷰를 마치며 put up with로 인사했어요."
+ },
+ {
+  "post": "out-of-office-email-english",
+  "en": "I'll reply to your email when I return.",
+  "ko": "복귀하면 답장드리겠습니다",
+  "desc": "부재중 자동 응답 끝에 넣는 한 줄. reply는 답하는 대상을 to로 받아서 reply your email이 아니라 reply to your email이라고 써요."
  }
 ]

@@ -73,6 +73,10 @@
     {
       "label": "영어 날짜 표기, 03/04는 3월 4일일까 4월 3일일까",
       "href": "/p/english-date-format/"
+    },
+    {
+      "label": "영어 부재중 메일, 회사 밖으로 가는 답장은 세 문장이면 돼요",
+      "href": "/p/out-of-office-email-english/"
     }
   ]
 }
