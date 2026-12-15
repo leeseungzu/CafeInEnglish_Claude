@@ -1,13 +1,5 @@
 {
  "days": {
-  "2026-12-11": {
-   "en": "I keep making the same mistake.",
-   "ko": "자꾸 같은 실수를 해요.",
-   "desc": "'실수하다'는 do가 아니라 make. 실수는 저지르고 나면 하나 남는 결과라서요.",
-   "url": "https://www.cafeinenglish.com/p/make-vs-do/",
-   "share": "https://www.cafeinenglish.com/d/i-keep-making-the-same-mistake/",
-   "au": "/audio/de3a2b318979.mp3"
-  },
   "2026-12-12": {
    "en": "In the end, it all worked out.",
    "ko": "결국엔 다 잘 풀렸어.",
@@ -143,6 +135,14 @@
    "url": "https://www.cafeinenglish.com/p/kids-video-english-refund-check/",
    "share": "https://www.cafeinenglish.com/d/can-you-type-it-in-the-chat/",
    "au": "/audio/35469a8871ee.mp3"
+  },
+  "2026-12-29": {
+   "en": "Thanks for putting up with me today.",
+   "ko": "오늘 저 때문에 고생 많으셨어요, 고마워요",
+   "desc": "오래 함께해 준 사람에게 겸손하게 고마움을 전하는 말. 메릴 스트립이 보그 코리아 인터뷰를 마치며 put up with로 인사했어요.",
+   "url": "https://www.cafeinenglish.com/p/wonyoung-meryl-streep-vogue-interview-english/",
+   "share": "https://www.cafeinenglish.com/d/thanks-for-putting-up-with-me-today/",
+   "au": "/audio/d66e54636eea.mp3"
   }
  }
 }
