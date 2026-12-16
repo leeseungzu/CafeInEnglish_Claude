@@ -844,5 +844,11 @@
   "en": "Could you let me know by Thursday if the quote works for you?",
   "ko": "견적이 괜찮은지 목요일까지 알려 주실 수 있을까요?",
   "desc": "답장 없는 메일을 다시 보낼 때 쓰는 한 줄. Any updates?보다 무엇을, 언제까지를 다시 적어야 상대가 바로 답할 수 있어요."
+ },
+ {
+  "post": "it-goes-without-saying-vs-suffice-to-say",
+  "en": "Suffice it to say, we learned a lot.",
+  "ko": "이 정도만 말하면, 많이 배웠어요",
+  "desc": "더 할 말이 있지만 한 줄로 줄일 때 쓰는 말. '말할 것도 없이'(it goes without saying)와 달리 당연하다는 뜻은 없어요."
  }
 ]

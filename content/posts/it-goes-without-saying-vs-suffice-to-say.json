@@ -1,0 +1,82 @@
+{
+  "id": "it-goes-without-saying-vs-suffice-to-say",
+  "cat": "expr",
+  "sub": "비슷한·헷갈리는 표현",
+  "level": "실전",
+  "date": "2026-12-16",
+  "title": "'말할 것도 없이' 영어로, suffice to say는 다른 뜻이에요",
+  "seo_title": "it goes without saying 뜻 - needless to say, suffice to say 차이",
+  "lead": "다 아는 얘기인지, 줄이는 얘기인지부터 정해요",
+  "description": "it goes without saying과 needless to say는 '말할 것도 없이', suffice to say는 '이 정도만 말하면'이에요. 정기선·신현송 발표 장면으로 차이를 정리했어요.",
+  "og": {
+    "en": "It goes without saying",
+    "ko": "말할 것도 없이 vs 길게 말할 것 없이"
+  },
+  "icon": "speaking-head",
+  "chat": {
+    "q": "How did the pitch go?",
+    "a": "Suffice it to say, we're not celebrating.",
+    "key": "Suffice it to say",
+    "ko": "길게 말 안 할게, 축하할 분위기는 아냐"
+  },
+  "thumb": {
+    "text": "It goes without saying",
+    "key": "without saying",
+    "ko": "'말할 것도 없이'를 영어로"
+  },
+  "related": [
+    {
+      "label": "정기선 회장 APEC 기조연설 영어",
+      "href": "/p/chung-kisun-apec-keynote-english/"
+    },
+    {
+      "label": "신현송 총재 신트라 포럼 발표 영어",
+      "href": "/p/hyun-song-shin-sintra-presentation-english/"
+    }
+  ],
+  "quiz": [
+    {
+      "tag": "빈칸",
+      "q": "I won't bore you with the details. ___, the trip was a disaster.",
+      "sub": "자세한 얘기로 지루하게 하진 않을게요. 이 정도만 말하면, 여행은 엉망이었어요",
+      "options": [
+        "It goes without saying that",
+        "Suffice it to say",
+        "Needless to saying",
+        "It goes without say"
+      ],
+      "answer": 1,
+      "explain": "앞에서 자세한 얘기는 하지 않겠다고 했으니, 할 말을 한 줄로 줄이는 suffice it to say가 맞아요. Needless to saying과 It goes without say는 틀린 형태이고, It goes without saying that은 뒤에 쉼표 없이 문장이 바로 이어져야 해요.",
+      "mnemonic": "suffice = 충분하다, 이 한 줄이면 충분"
+    },
+    {
+      "tag": "뜻",
+      "q": "정기선 회장의 But it goes without saying that ~ we'll need much closer collaboration에서 it goes without saying이 전하는 속뜻은?",
+      "sub": "APEC CEO 서밋 기조연설 마무리",
+      "options": [
+        "다 아는 얘기지만 짚고 가자면",
+        "자세한 얘기는 빼고 한 줄만",
+        "말하기 조심스럽지만",
+        "아무 말 없이 조용히"
+      ],
+      "answer": 0,
+      "explain": "go without saying은 '자명하다'예요. 청중도 아는 이야기지만 결론 앞에서 한 번 못 박아 두는 말이에요. '자세한 얘기는 빼고'는 suffice to say의 속뜻이에요.",
+      "mnemonic": "말하지 않아도(without saying) 통하는(goes) 이야기"
+    },
+    {
+      "tag": "작문",
+      "q": "'말할 것도 없이, 이 일은 기밀이에요'를 영어로 바르게 말한 것은?",
+      "sub": "",
+      "options": [
+        "It goes without to say that this is confidential.",
+        "It goes without saying that this is confidential.",
+        "It goes without saying this is confidential that.",
+        "Without saying, this is confidential."
+      ],
+      "answer": 1,
+      "explain": "go without saying은 without 뒤에 동사 ing(saying)가 와요. 이어지는 내용은 that 뒤에 문장으로 붙여요. Without saying만 떼어 쓰면 '말하지 않고'라는 뜻이 돼요.",
+      "mnemonic": "without 뒤에 오는 동사는 ~ing"
+    }
+  ],
+  "body_html": "<p>발표 자료 마지막 장에 '말할 것도 없이, 협력이 필요합니다'를 영어로 옮기려고 검색해 보면 비슷한 표현 세 개가 함께 보여요. <b>It goes without saying</b>, <b>needless to say</b>, 그리고 <b>suffice to say</b>. 셋 다 '말'과 '필요 없다'가 들어 있어서 아무거나 골라도 될 것 같지만, 카영 영상 두 편을 나란히 놓고 보면 마지막 하나는 하는 일이 달라요.</p>\n<h2>정기선 회장이 마무리로 넘어갈 때</h2>\n<p>APEC CEO 서밋 기조연설에서 정기선 HD현대 회장은 AI 최적화, 전기 추진, 암모니아 연료까지 기술 이야기를 길게 펼친 뒤 마무리를 이렇게 열어요.</p>\n<div class=\"box\"><ul class=\"ex\">\n<li><span class=\"en\">But it goes without saying that for all these exciting possibilities to come true, we'll need much closer collaboration across industry boundaries.</span><span class=\"ko\">하지만 이 모든 가능성이 현실이 되려면, 말할 것도 없이 산업의 경계를 넘는 훨씬 긴밀한 협력이 필요합니다.</span></li>\n</ul></div>\n<p>메리엄웹스터는 go without saying을 '자명하다(to be self-evident)'로 풀이해요. 협력이 필요하다는 건 청중도 이미 아는 이야기예요. 그런데도 굳이 꺼내는 건, 다 아는 말일수록 마지막에 한 번 못 박아 두고 싶어서예요. '말할 필요도 없지만 그래도 짚고 갈게요'라는 신호라서, 발표의 결론이나 원칙 앞에 잘 어울려요.</p>\n<p>딕셔너리닷컴은 이 말을 프랑스어 cela va sans dire를 옮긴 표현으로 안내해요. 뒤에 that을 붙여 문장을 이어 가는 모양(It goes without saying that ~)으로 자주 써요.</p>\n<h2>신현송 총재가 곁가지를 접을 때</h2>\n<p>신트라 포럼 발표에서 신현송 총재는 스테이블코인 이야기가 나오자 길게 끌지 않겠다고 먼저 말해요.</p>\n<div class=\"box\"><ul class=\"ex\">\n<li><span class=\"en\">But I won't spend too much time on that, and maybe we can come back to it during the discussion or during the Q&amp;A.</span><span class=\"ko\">그 얘기는 길게 하지 않을게요. 토론이나 질의응답 때 다시 얘기하죠.</span></li>\n<li><span class=\"en\">But suffice to say that, for the well-known problems to do with the costs of maintaining decentralization, the crypto rails are prone to fragmentation,</span><span class=\"ko\">다만 이 정도만 말씀드리죠. 탈중앙화를 유지하는 비용이라는 잘 알려진 문제 때문에, 암호화폐 결제망은 쪼개지기 쉬워요.</span></li>\n</ul></div>\n<p>옥스퍼드 러너스 사전은 suffice (it) to say를 '더 말할 수도 있지만, 지금 하는 말만으로 뜻을 전하기에 충분하다는 걸 나타낼 때' 쓴다고 풀이해요. 여기에는 '당연하다'는 뜻이 없어요. 할 말은 더 있지만 <b>이 한 줄로 줄이겠다</b>는 말이에요. 바로 앞 문장(I won't spend too much time on that)과 짝을 이루는 것도 그래서예요.</p>\n<p>카영 영상 글에서는 이 장면을 '길게 말할 것 없이'로 옮겼어요. <mark class=\"hl2\">'말할 것도 없이'와 '길게 말할 것 없이'는 한국어로 몇 글자 차이지만, 앞은 다 아는 이야기를 강조하고 뒤는 할 말을 줄이는 말이에요.</mark> 영어도 이 둘을 다른 표현으로 나눠요.</p>\n<h2>세 표현이 맡은 자리</h2>\n<div class=\"tbl\"><table class=\"cmp\"><thead><tr><th>표현</th><th>말하는 사람의 속뜻</th><th>뒤에 오는 말</th></tr></thead><tbody>\n<tr><td>It goes without saying (that) ~</td><td>다 아는 얘기지만 짚고 갈게요</td><td>원칙이나 당연한 전제가 자주 와요</td></tr>\n<tr><td>Needless to say, ~</td><td>예상하셨겠지만</td><td>예상되는 결과가 자주 와요</td></tr>\n<tr><td>Suffice (it) to say (that) ~</td><td>더 할 말이 있지만 이 정도만</td><td>자세한 사정을 줄인 한 줄 요약</td></tr>\n</tbody></table></div>\n<p>needless to say도 옥스퍼드 러너스 사전에서 '지금 주는 정보가 뻔하다는 걸 강조할 때' 쓰는 말로 나와요. 케임브리지 사전 블로그도 두 표현을 '뻔한 것을 강조하는 말'로 함께 묶어요. 뜻은 가깝고, 차이는 모양에 있어요. needless to say는 that 없이 Needless to say, Mick forgot Mum's birthday(케임브리지 블로그 예문)처럼 쉼표와 함께 문장 앞에 붙이거나, The problem, needless to say, is the cost involved(옥스퍼드 예문)처럼 문장 중간에 끼워 넣기 쉬워요. 메리엄웹스터가 '자명하거나 예상할 수 있듯이(as is self-evident or to be expected)'로 풀이한 만큼, 앞 이야기를 들으면 짐작되는 결과 앞에 붙는 경우가 많아요.</p>\n<p>suffice 쪽은 it이 붙기도 하고 빠지기도 해요. 메리엄웹스터는 suffice it to say의 it이 문장에서 뚜렷한 역할이 없어서 빼고 말하는 사람도 있다고 설명해요. 신 총재처럼 suffice to say라고 해도, suffice it to say라고 해도 돼요. 다만 옥스퍼드는 동사 suffice 자체에 '격식(formal)' 표시를 달아 두었어요. 친구끼리 수다보다는 발표, 보고, 글에서 더 자주 만나게 돼요.</p>\n<h2>바꿔 끼우면 뜻이 어긋나는 순간</h2>\n<div class=\"box\"><ul class=\"ex fix\">\n<li><span class=\"ctx\">이번에 처음 공개하는 실적을 말할 때</span><span class=\"no\">It goes without saying that our sales doubled last quarter.</span><span class=\"en\">Our sales doubled last quarter.</span><span class=\"ko\">지난 분기 매출이 두 배가 됐어요.</span><span class=\"why\"><b>왜?</b>it goes without saying은 듣는 사람도 이미 아는 이야기 앞에 붙여요. 처음 듣는 소식에 붙이면 '다들 아시겠지만'처럼 들려 새 소식의 힘이 빠져요.</span></li>\n<li><span class=\"ctx\">회의가 잘 안 됐다는 걸 자세히 말하지 않고 넘어갈 때</span><span class=\"no\">It goes without saying that the meeting didn't go well.</span><span class=\"en\">Suffice it to say, the meeting didn't go well.</span><span class=\"ko\">길게 말하지 않을게요, 회의는 잘 안 됐어요.</span><span class=\"why\"><b>왜?</b>회의 결과가 당연하다는 게 아니라, 사정을 다 늘어놓지 않고 한 줄로 줄이는 거예요. 그 속뜻은 suffice (it) to say가 맡아요.</span></li>\n<li><span class=\"ctx\">아무 이야기도 하기 전에 첫 문장으로 꺼낼 때</span><span class=\"no\">Needless to say, we're launching a new app next month.</span><span class=\"en\">We're launching a new app next month.</span><span class=\"ko\">다음 달에 새 앱을 출시해요.</span><span class=\"why\"><b>왜?</b>needless to say는 '뻔하다, 예상할 수 있다'는 뜻이라, 듣는 사람이 짐작할 만한 이야기 앞에 어울려요. 아무 맥락 없이 첫 소식에 붙이면 상대가 이미 안다고 전제하는 셈이 돼요.</span></li>\n</ul></div>\n<h2>발표와 메일에서 바로 꺼내 쓰기</h2>\n<p>문장을 누르면 원어민 발음으로 들을 수 있어요.</p>\n<ul class=\"ex\">\n<li><span class=\"en\">It goes without saying that safety comes first.</span><span class=\"ko\">말할 것도 없이, 안전이 먼저예요.</span></li>\n<li><span class=\"en\">It goes without saying that none of this would have been possible without our partners.</span><span class=\"ko\">말할 것도 없이, 파트너들이 없었다면 이 중 어느 것도 가능하지 않았을 거예요.</span></li>\n<li><span class=\"en\">The flight was delayed three times. Needless to say, we missed the meeting.</span><span class=\"ko\">비행기가 세 번이나 지연됐어요. 당연히 회의는 놓쳤죠.</span></li>\n<li><span class=\"en\">The deadline, needless to say, is very tight.</span><span class=\"ko\">마감은 말할 것도 없이 아주 빠듯해요.</span></li>\n<li><span class=\"en\">I won't go into the details. Suffice it to say, we learned a lot.</span><span class=\"ko\">자세한 얘기는 하지 않을게요. 이 정도만 말하면, 많이 배웠어요.</span></li>\n</ul>\n<p>헷갈릴 때는 한 가지만 물어보면 돼요. 듣는 사람이 이미 아는 이야기인가요? 그렇다면 it goes without saying이나 needless to say. 아니면 내가 할 말을 줄이는 건가요? 그렇다면 suffice (it) to say예요.</p>\n<h2>발음과 억양</h2>\n<p>it goes without saying은 <b>\"잇 고우즈 위드아웃 세잉\"</b>처럼 들려요. goes의 o는 '오우'로 길게, without의 th는 혀끝을 이 사이에 살짝 대고 성대를 울리는 소리라 '드'에 가까워요. 힘은 saying의 <b>say</b>에 실려요. needless to say는 \"니들리스 터 세이\"로 to를 짧게 줄이고, suffice는 \"서<b>파이</b>스\"로 둘째 음절에 강세가 와요. suffice it to say는 it이 앞뒤에 붙어 \"서파이스 잇터 세이\"처럼 한 덩어리로 흘러가요.</p>\n<div class=\"linklist pics\"><h3>카영에서 이어서 보기</h3>\n<a href=\"/p/chung-kisun-apec-keynote-english/\"><img src=\"/images/yt/TUwzlceksmo-400.webp\" alt=\"\" width=\"400\" height=\"225\" loading=\"lazy\"><span class=\"tx\"><span class=\"t\">정기선 회장은 영어 발표를 어떻게 열고, 끌고 가고, 닫았을까?</span><span class=\"d\">it goes without saying이 나온 마무리 장면</span></span></a>\n<a href=\"/p/hyun-song-shin-sintra-presentation-english/\"><img src=\"/images/yt/BUZwAJEKIM0-400.webp\" alt=\"\" width=\"400\" height=\"225\" loading=\"lazy\"><span class=\"tx\"><span class=\"t\">신현송 총재는 어려운 토큰화를 영어로 어떻게 쉽게 발표했을까?</span><span class=\"d\">suffice to say로 곁가지를 접는 장면</span></span></a>\n</div>\n<p class=\"src\" style=\"font-size:13px;color:#8B95A1\">참고: Merriam-Webster 'go without saying', 'needless to say', 'What Does Suffice It To Say Mean?' · Oxford Learner's Dictionaries 'suffice', 'needless' · Dictionary.com 'go without saying', 'suffice it to say' · Cambridge Dictionary blog 'It goes without saying: phrases with say'(2020년 9월 2일) · 영상 장면: 정기선 HD현대 회장 APEC CEO 서밋 기조연설, 신현송 총재 신트라 포럼 발표(카영 영상 글) · 2026년 12월 16일 확인</p>"
+}
