@@ -1,5 +1,13 @@
 [
  {
+  "en": "How many in your party?",
+  "ko": "몇 분이세요?",
+  "desc": "party는 '파티'가 아니라 같이 온 '일행'이에요.",
+  "url": "https://www.cafeinenglish.com/p/travel-restaurant/",
+  "share": "https://www.cafeinenglish.com/d/how-many-in-your-party/",
+  "au": "/audio/d634987c1c4c.mp3"
+ },
+ {
   "en": "I'm just looking, thanks.",
   "ko": "그냥 둘러보는 거예요",
   "desc": "점원이 도와준다고 할 때 부드럽게 거절하는 한마디예요.",
@@ -672,6 +680,14 @@
   "au": "/audio/edef4fdac8a1.mp3"
  },
  {
+  "en": "You bet.",
+  "ko": "당연하죠, 물론이죠",
+  "desc": "내기(bet)를 걸어도 될 만큼 확실하다는 말. 워시 연준 의장은 Inflation is a choice. You bet it is.라고 스스로 맞장구를 쳤어요.",
+  "url": "https://www.cafeinenglish.com/p/powell-warsh-fomc-press-conference-english/",
+  "share": "https://www.cafeinenglish.com/d/you-bet/",
+  "au": "/audio/e1247198de7f.mp3"
+ },
+ {
   "en": "It's an honor to be here.",
   "ko": "이 자리에 서게 되어 영광입니다",
   "desc": "발표·축사 첫 줄. honor의 h는 소리가 나지 않아 a가 아니라 an이 붙어요. 함께한 시간을 돌아볼 때는 It's been a privilege처럼 시제를 바꿔 말하기도 해요.",
@@ -1142,13 +1158,5 @@
   "url": "https://www.cafeinenglish.com/p/travel-cafe/",
   "share": "https://www.cafeinenglish.com/d/for-here-or-to-go/",
   "au": "/audio/504bb2f05df0.mp3"
- },
- {
-  "en": "How many in your party?",
-  "ko": "몇 분이세요?",
-  "desc": "party는 '파티'가 아니라 같이 온 '일행'이에요.",
-  "url": "https://www.cafeinenglish.com/p/travel-restaurant/",
-  "share": "https://www.cafeinenglish.com/d/how-many-in-your-party/",
-  "au": "/audio/d634987c1c4c.mp3"
  }
 ]
