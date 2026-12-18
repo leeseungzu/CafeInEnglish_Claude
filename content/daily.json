@@ -856,5 +856,11 @@
   "en": "It's an honor to be here.",
   "ko": "이 자리에 서게 되어 영광입니다",
   "desc": "발표·축사 첫 줄. honor의 h는 소리가 나지 않아 a가 아니라 an이 붙어요. 함께한 시간을 돌아볼 때는 It's been a privilege처럼 시제를 바꿔 말하기도 해요."
+ },
+ {
+  "post": "what-stood-out-to-me",
+  "en": "What stood out to me was how simply she explained it.",
+  "ko": "가장 인상 깊었던 건 그분이 얼마나 쉽게 설명했는지였어요",
+  "desc": "여럿 중 하나를 꼽아 '인상 깊었다'고 할 때. 감탄했다면 I was impressed by ~, 오래 기억에 남았다면 It really stuck with me."
  }
 ]

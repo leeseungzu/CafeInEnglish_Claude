@@ -1,13 +1,5 @@
 [
  {
-  "en": "How many in your party?",
-  "ko": "몇 분이세요?",
-  "desc": "party는 '파티'가 아니라 같이 온 '일행'이에요.",
-  "url": "https://www.cafeinenglish.com/p/travel-restaurant/",
-  "share": "https://www.cafeinenglish.com/d/how-many-in-your-party/",
-  "au": "/audio/d634987c1c4c.mp3"
- },
- {
   "en": "I'm just looking, thanks.",
   "ko": "그냥 둘러보는 거예요",
   "desc": "점원이 도와준다고 할 때 부드럽게 거절하는 한마디예요.",
@@ -672,6 +664,14 @@
   "au": "/audio/1e7ffe2ce63e.mp3"
  },
  {
+  "en": "What stood out to me was how simply she explained it.",
+  "ko": "가장 인상 깊었던 건 그분이 얼마나 쉽게 설명했는지였어요",
+  "desc": "여럿 중 하나를 꼽아 '인상 깊었다'고 할 때. 감탄했다면 I was impressed by ~, 오래 기억에 남았다면 It really stuck with me.",
+  "url": "https://www.cafeinenglish.com/p/what-stood-out-to-me/",
+  "share": "https://www.cafeinenglish.com/d/what-stood-out-to-me-was-how-simply-she-explained-it/",
+  "au": "/audio/edef4fdac8a1.mp3"
+ },
+ {
   "en": "It's an honor to be here.",
   "ko": "이 자리에 서게 되어 영광입니다",
   "desc": "발표·축사 첫 줄. honor의 h는 소리가 나지 않아 a가 아니라 an이 붙어요. 함께한 시간을 돌아볼 때는 It's been a privilege처럼 시제를 바꿔 말하기도 해요.",
@@ -1142,5 +1142,13 @@
   "url": "https://www.cafeinenglish.com/p/travel-cafe/",
   "share": "https://www.cafeinenglish.com/d/for-here-or-to-go/",
   "au": "/audio/504bb2f05df0.mp3"
+ },
+ {
+  "en": "How many in your party?",
+  "ko": "몇 분이세요?",
+  "desc": "party는 '파티'가 아니라 같이 온 '일행'이에요.",
+  "url": "https://www.cafeinenglish.com/p/travel-restaurant/",
+  "share": "https://www.cafeinenglish.com/d/how-many-in-your-party/",
+  "au": "/audio/d634987c1c4c.mp3"
  }
 ]
