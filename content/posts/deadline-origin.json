@@ -4,10 +4,11 @@
   "sub": "단어의 유래",
   "level": "기초",
   "date": "2026-10-21",
+  "updated": "2026-12-18",
   "title": "deadline은 원래 넘으면 총에 맞는 선이었다",
   "seo_title": "deadline 어원 - 남북전쟁 수용소의 '죽음의 선'에서 온 마감",
   "lead": "1864년 수용소의 난간이 오늘의 마감이 되기까지",
-  "description": "deadline은 1864년 남북전쟁 앤더슨빌 수용소의 '넘으면 총에 맞는 선'에서 왔어요. 인쇄소를 거쳐 신문 마감이 된 과정과 meet·miss·extend the deadline 쓰는 법을 예문과 퀴즈로 정리했어요.",
+  "description": "deadline은 1864년 앤더슨빌 수용소의 '넘으면 총에 맞는 선'에서 왔어요. 다른 수용소의 데드라인, 1919년 신문 마감이 된 과정, meet·miss 쓰임을 정리했어요.",
   "og": {
     "en": "dead + line",
     "ko": "deadline은 원래 '죽음의 선'이었어요"
@@ -36,7 +37,7 @@
         "탈출용 땅굴"
       ],
       "answer": 1,
-      "explain": "울타리 안쪽 약 20피트 떨어진 곳의 낮은 난간이었어요. 넘거나 건드리면 경비병이 총을 쏠 수 있었어요.",
+      "explain": "울타리 안쪽 약 19피트(6m)에 세운 낮은 난간이었어요. 넘으면 경비병이 총을 쏠 수 있었어요.",
       "mnemonic": "dead + line = 넘으면 끝나는 선"
     },
     {
@@ -50,7 +51,7 @@
         "학교"
       ],
       "answer": 1,
-      "explain": "20세기 초 미국 신문 업계에서 원고를 넘겨야 하는 마지막 시각을 deadline이라고 부르기 시작했어요.",
+      "explain": "Etymonline은 이 뜻을 1919년 미국 신문 업계 말로 적어요. 원고를 인쇄소로 넘겨야 하는 마지막 시각이었어요.",
       "mnemonic": "기자들의 마감 = 넘으면 끝나는 선"
     },
     {
@@ -58,7 +59,7 @@
       "q": "'마감을 간신히 맞췄어요'를 영어로 하면?",
       "sub": "",
       "options": [
-        "We met the deadline barely.",
+        "We met at the deadline.",
         "We managed to meet the deadline.",
         "We kept the deadline until.",
         "We missed the deadline."
@@ -68,6 +69,19 @@
       "mnemonic": "마감과 만나면(meet) 성공, 놓치면(miss) 실패"
     }
   ],
-  "body_html": "<p>\"마감이 내일이야.\" 회사에서도 학교에서도 매일 듣는 말, <b>deadline</b>. 그런데 단어를 뜯어보면 조금 섬뜩해요. dead(죽은) + line(선), 말 그대로 <b>'죽음의 선'</b>이거든요. 이 이름은 비유가 아니었어요. 150여 년 전 미국에는 정말로 넘으면 목숨을 잃는 선이 있었어요.</p>\n<h2>1864년, 앤더슨빌 수용소</h2>\n<p>미국 남북전쟁이 한창이던 1864년, 남부군은 조지아주 앤더슨빌에 북부군 포로를 가두는 수용소를 만들었어요. 높은 나무 울타리 안에 수만 명이 갇혀 있었고, 환경이 너무 열악해 많은 포로가 목숨을 잃은 곳으로 기록돼 있어요.</p>\n<p>이 울타리 안쪽에는 <b>낮은 난간</b>이 하나 더 있었어요. 울타리에서 약 20피트(6m쯤) 떨어진 곳에 세운 선이었죠. 포로가 이 난간을 넘거나 건드리면 경비병이 경고 없이 총을 쏠 수 있었어요. 그래서 이름이 <b>dead line</b>이었어요. 1864년 8월 남부군 장교가 쓴 검열 보고서에도 이렇게 적혀 있어요.</p>\n<div class=\"box\"><ul class=\"ex\">\n<li><span class=\"en\">A railing around the inside of the stockade and about 20 feet from it constitutes the \"dead-line.\"</span><span class=\"ko\">울타리 안쪽을 따라, 울타리에서 약 20피트 떨어진 난간이 '데드라인'이다.</span></li>\n</ul></div>\n<figure class=\"fig\"><img src=\"/images/story-deadline-andersonville.webp\" alt=\"1864년 8월 앤더슨빌 수용소의 남서쪽 모습. 높은 나무 울타리 안에 천막이 빽빽하고, 울타리 안쪽을 따라 낮은 난간이 보인다\" width=\"1200\" height=\"745\" loading=\"lazy\"><figcaption>1864년 8월 17일, 앤더슨빌 수용소. 사진 원제는 '데드라인이 보이는 울타리 남서쪽 모습'이에요 (A. J. 리들 촬영, 미국 의회도서관 소장, 퍼블릭 도메인).</figcaption></figure>\n<p>전쟁이 끝난 뒤 수용소장 헨리 위르츠(Henry Wirz)는 전범 재판을 받았고, 재판 기록에 dead line이 여러 번 등장하면서 이 말이 널리 알려졌어요.</p>\n<h2>죽음의 선이 어떻게 마감이 됐을까</h2>\n<p>사실 그 사이에 다리가 하나 더 있어요. <mark class=\"hl2\">인쇄소에서는 인쇄기 판 위에 그어 둔 <b>기준선</b>을 dead line이라고 불렀어요.</mark> 이 선을 넘어간 글자는 제대로 찍히지 않았거든요. '넘으면 안 되는 선'이라는 뜻이 수용소와 인쇄소에서 이어진 셈이에요.</p>\n<p>그리고 20세기 초, 미국 신문 업계에서 deadline이 <b>\"원고를 넘겨야 하는 마지막 시각\"</b>이라는 뜻으로 쓰이기 시작했어요. 1920년 무렵의 기록부터 이 뜻이 보여요. 신문사 기자들에게 마감 시각은 정말 '넘으면 끝나는 선'이었으니까요. 지금은 무서운 뜻은 다 사라지고 '마감, 기한'만 남았어요.</p>\n<h2>지금은 이렇게 써요</h2>\n<div class=\"box\"><ul class=\"ex\">\n<li><span class=\"en\">What's the deadline for this?</span><span class=\"ko\">이거 마감이 언제예요?</span></li>\n<li><span class=\"en\">The deadline is Friday.</span><span class=\"ko\">마감은 금요일이에요.</span></li>\n<li><span class=\"en\">We managed to meet the deadline.</span><span class=\"ko\">간신히 마감을 맞췄어요.</span></li>\n<li><span class=\"en\">Can we extend the deadline by a week?</span><span class=\"ko\">마감을 일주일 미룰 수 있을까요?</span></li>\n<li><span class=\"en\">I'm on a tight deadline.</span><span class=\"ko\">마감이 빠듯해요.</span></li>\n</ul></div>\n<div class=\"tbl\"><table class=\"cmp\"><thead><tr><th>말하고 싶은 것</th><th>영어</th></tr></thead><tbody><tr><td>마감을 지키다</td><td>meet the deadline</td></tr><tr><td>마감을 놓치다</td><td>miss the deadline</td></tr><tr><td>마감을 연장하다</td><td>extend the deadline</td></tr><tr><td>마감이 다가오다</td><td>The deadline is coming up.</td></tr><tr><td>~까지 내야 해요</td><td>It's due by ~.</td></tr></tbody></table></div>\n<p>deadline 말고 <b>due</b>도 많이 써요. The report is due Friday(보고서는 금요일까지예요)처럼 '제출해야 하는 날'을 말할 때 짧고 편해요.</p>\n<h2>마감 직전을 말하는 영어</h2>\n<p>마감이 코앞일 때 원어민이 자주 쓰는 표현도 같이 알아 두면 좋아요. 신문사에서 deadline이 생긴 것처럼, 이 표현들도 대부분 스포츠나 일터의 긴박한 순간에서 나왔어요. 회의나 메신저에서 바로 쓸 수 있어요.</p>\n<div class=\"box\"><ul class=\"ex\">\n<li><span class=\"en\">It's crunch time.</span><span class=\"ko\">이제 진짜 막판이야. (가장 바쁘고 중요한 시기)</span></li>\n<li><span class=\"en\">It came down to the wire.</span><span class=\"ko\">마지막 순간까지 갔어. (끝까지 아슬아슬했다)</span></li>\n<li><span class=\"en\">Sorry for the last-minute request.</span><span class=\"ko\">급하게 부탁드려서 죄송해요.</span></li>\n</ul></div>\n<p>특히 마지막 문장은 업무 메일에서 정말 자주 보여요. 마감 직전에 부탁할 일이 생겼다면 이 한 줄을 먼저 붙이는 게 예의예요. 반대로 여유 있게 끝냈다면 <b>We finished ahead of schedule.</b>(일정보다 일찍 끝냈어요)라고 말할 수 있어요.</p>\n<h2>자주 하는 실수</h2>\n<div class=\"box\"><ul class=\"ex fix\">\n<li><span class=\"ctx\">마감이 금요일이라고 말할 때</span><span class=\"no\">The deadline is until Friday.</span><span class=\"en\">The deadline is Friday.</span><span class=\"ko\">마감은 금요일이에요.</span><span class=\"why\"><b>왜?</b>deadline 자체가 '마지막 시점'이라 until(~까지 계속)을 붙이면 어색해요. '금요일까지 내야 해요'라고 하고 싶다면 It's due by Friday.처럼 by를 써요.</span></li>\n</ul></div>\n<p>\"이번 주 금요일\"과 \"다음 주 금요일\"을 헷갈리면 마감 날짜가 일주일 틀어질 수도 있어요. <a href=\"/p/this-vs-next/\">next Friday는 언제일까</a>도 같이 확인해 보세요.</p>\n<p class=\"src\" style=\"font-size:13px;color:#8B95A1\">참고: D. T. 챈들러 중령의 앤더슨빌 검열 보고서(1864년 8월), 헨리 위르츠 재판 기록, Etymonline 'deadline', Grammarphobia(2011), 미국 의회도서관 사진 자료.</p>",
-  "related": []
+  "body_html": "<p>1864년 8월, 남부군의 D. T. 챈들러 중령이 조지아주 앤더슨빌 포로수용소를 시찰하고 보고서를 썼어요. 그 보고서에 이런 문장이 나와요.</p>\n<div class=\"box\"><ul class=\"ex\">\n<li><span class=\"en\">A railing around the inside of the stockade and about 20 feet from it constitutes the \"dead-line.\"</span><span class=\"ko\">울타리 안쪽을 따라, 울타리에서 약 20피트 떨어진 난간이 '데드라인'이다.</span></li>\n</ul></div>\n<p>오늘 우리가 \"마감이 내일이야\"라고 할 때 쓰는 그 deadline의 옛 모습이에요. 메리엄웹스터도 deadline의 첫 기록을 1864년으로 적고, 첫 번째 뜻을 '죄수가 넘으면 총에 맞을 위험이 있는, 감옥 안이나 둘레에 그은 선'으로 풀어요. dead(죽은) + line(선)은 비유가 아니었던 거예요.</p>\n<div class=\"box\"><b>deadline</b> = 처음엔 '넘으면 총에 맞는 선', 지금은 '무언가를 끝내야 하는 날짜나 시각'</div>\n<h2>울타리 안쪽 19피트, 앤더슨빌의 난간</h2>\n<p>남북전쟁 중이던 1864년, 남부군은 앤더슨빌(정식 이름 캠프 섬터)에 북부군 포로를 가뒀어요. 미국 국립공원관리청(NPS) 자료에 따르면 이 수용소는 14개월 동안 운영됐고, 1864년 8월에는 갇힌 사람이 3만 2천 명을 넘었어요. 모두 약 4만 5천 명이 거쳐 갔고, 그중 1만 2,912명이 숨졌어요.</p>\n<p>NPS는 데드라인을 울타리 안쪽 19피트(약 6m) 지점에 작은 나무 기둥을 박고 그 위에 나무 가로대를 얹은 선으로 설명해요. 포로가 이 선을 넘으면 감시 초소의 경비병이 총을 쏠 수 있었어요. 챈들러 보고서는 약 20피트, NPS는 19피트라고 적어서 숫자가 조금 다르지만, 둘 다 울타리 바로 안쪽의 좁은 띠를 가리켜요.</p>\n<figure class=\"fig\"><img src=\"/images/story-deadline-andersonville.webp\" alt=\"1864년 8월 앤더슨빌 수용소의 남서쪽 모습. 높은 나무 울타리 안에 천막이 빽빽하고, 울타리 안쪽을 따라 낮은 난간이 보인다\" width=\"1200\" height=\"745\" loading=\"lazy\"><figcaption>1864년 8월 17일, 앤더슨빌 수용소. 사진 원제는 '데드라인이 보이는 울타리 남서쪽 모습'이에요 (A. J. 리들 촬영, 미국 의회도서관 소장, 퍼블릭 도메인).</figcaption></figure>\n<p>전쟁이 끝난 뒤 수용소장 헨리 위르츠(Henry Wirz)는 워싱턴 D.C.에서 전범 재판을 받았고, 1865년 11월 10일 교수형을 당했어요. Etymonline도 dead line이라는 말이 이 위르츠 재판에 나왔다고 적어요.</p>\n<h2>앤더슨빌에만 있던 선은 아니었어요</h2>\n<p>deadline 이야기는 보통 앤더슨빌 하나로만 전해져요. 그런데 NPS는 '데드라인은 앤더슨빌에만 있었다'는 생각을 아예 <b>잘못 알려진 이야기(myth)</b>로 따로 다뤄요. 당시 군 포로수용소, 특히 지붕 없이 울타리만 둘러친 수용소에서는 데드라인이 흔한 통제 방법이었다는 거예요. 모양도 곳곳마다 달랐어요.</p>\n<div class=\"tbl\"><table class=\"cmp\"><thead><tr><th>수용소</th><th>데드라인의 모양</th></tr></thead><tbody><tr><td>앤더슨빌, 캠프 로턴, 캠프 더글러스, 플로렌스</td><td>낮은 난간</td></tr><tr><td>모리스섬</td><td>말뚝 사이에 맨 밧줄</td></tr><tr><td>벨아일</td><td>둑과 도랑</td></tr><tr><td>록아일랜드</td><td>흰 말뚝, 밤에는 등불로 비춤</td></tr><tr><td>엘마이라</td><td>울타리 수용소였지만 데드라인 없음</td></tr></tbody></table></div>\n<p>NPS는 앤더슨빌에서 데드라인 때문에 수백 명이 죽었다는 이야기가 돌았다고 소개하지만, 그 숫자를 사실로 확인해 주지는 않아요. 그러면서도 이 말이 앤더슨빌과 거의 같은 뜻처럼 쓰인다는 점은 인정해요. 단어의 고향은 한 곳으로 기억되지만, 실제 선은 여러 수용소에 있었어요.</p>\n<h2>감옥의 선이 신문사 마감 시각이 되기까지</h2>\n<p>'마감'이라는 뜻은 꽤 늦게 나와요. Etymonline은 '원고를 인쇄소로 보낼 수 있는 마지막 순간'이라는 뜻을 1919년 미국 신문 업계 말로 적어요. Grammarphobia가 소개한 옥스퍼드 영어 사전(OED)의 첫 예는 1920년, 신문 업계를 다룬 연극 제목 『Deadline at Eleven』이에요. 앤더슨빌에서 반세기쯤 지난 뒤예요.</p>\n<p>그 사이에 무엇이 다리를 놓았는지는 아직 확실하지 않아요. Etymonline은 남북전쟁 수용소의 '넘으면 안 되는 선'이 신문 쪽 뜻에 <b>영향을 줬을 수 있다</b>고 쓰고, Grammarphobia는 <b>인쇄기 판 위에 표시한 기준선</b>도 영향을 줬을 수 있다고 해요. 두 곳 모두 '그럴 수 있다'는 정도로만 말해요. 확실한 연결 고리는 아직 밝혀지지 않았어요.</p>\n<p>Etymonline에는 덜 알려진 중간 단계도 하나 있어요. 19세기 말에서 20세기 초에는 deadline이 '넘을 수 없는 최종 한계'를 뜻하기도 했고, 특히 <b>공장에서 일할 수 있는 나이의 상한선</b>을 가리켰대요. 그 나이는 흔히 35세였대요.</p>\n<p><mark class=\"hl2\">넘으면 총에 맞는 선 → 넘을 수 없는 한계 → 원고를 넘겨야 하는 시각.</mark> 지금 deadline에는 무서운 뜻이 다 빠지고 '기한'만 남았어요. 메리엄웹스터는 2번 뜻으로 '무언가를 해야 하는 날짜나 시각', 그리고 '출판물의 한 호에 원고를 더 받지 않는 시각'을 따로 둬요. 신문사 시절의 흔적이 사전에 그대로 남아 있는 거예요.</p>\n<h2>deadline과 함께 다니는 동사</h2>\n<p>옥스퍼드 학습자 사전과 메리엄웹스터 예문을 모아 보면 deadline과 함께 다니는 말이 보여요. 마감을 맞추는 meet은 두 사전 예문에 모두 나오고, 옥스퍼드에는 마감을 미루는 extend the deadline 예문도 있어요. 놓쳤을 땐 miss를 써요. 옥스퍼드는 빠듯한 마감을 tight deadline이라고 하고, 마감이 다가오는 모습을 approach나 loom으로 그린 예를 실었어요.</p>\n<div class=\"box\"><ul class=\"ex\">\n<li><span class=\"en\">What's the deadline for this?</span><span class=\"ko\">이거 마감이 언제예요?</span></li>\n<li><span class=\"en\">The deadline is Friday.</span><span class=\"ko\">마감은 금요일이에요.</span></li>\n<li><span class=\"en\">We managed to meet the deadline.</span><span class=\"ko\">간신히 마감을 맞췄어요.</span></li>\n<li><span class=\"en\">Can we extend the deadline by a week?</span><span class=\"ko\">마감을 일주일 미룰 수 있을까요?</span></li>\n<li><span class=\"en\">I'm on a tight deadline.</span><span class=\"ko\">마감이 빠듯해요.</span></li>\n</ul></div>\n<div class=\"tbl\"><table class=\"cmp\"><thead><tr><th>말하고 싶은 것</th><th>영어</th></tr></thead><tbody><tr><td>마감을 지키다</td><td>meet the deadline</td></tr><tr><td>마감을 놓치다</td><td>miss the deadline</td></tr><tr><td>마감을 연장하다</td><td>extend the deadline</td></tr><tr><td>마감에 맞춰 일하다</td><td>work to a deadline</td></tr><tr><td>마감에 쫓기며 일하다</td><td>work under a deadline</td></tr><tr><td>~까지 내야 해요</td><td>It's due by ~.</td></tr></tbody></table></div>\n<p>work to a deadline은 옥스퍼드 예문에, work under a deadline은 메리엄웹스터 예문에 나와요. 짧게 말하고 싶을 땐 due도 편해요. The report is due Friday.(보고서는 금요일까지예요)처럼 '제출해야 하는 날'을 바로 말할 수 있어요.</p>\n<p>마감이 코앞일 때 쓰는 말도 같이 알아 두면 좋아요. 급하게 부탁할 일이 생겼다면 사과 한 줄을 먼저 붙이고, 여유 있게 끝냈다면 일정보다 빨랐다고 말하면 돼요.</p>\n<div class=\"box\"><ul class=\"ex\">\n<li><span class=\"en\">Sorry for the last-minute request.</span><span class=\"ko\">급하게 부탁드려서 죄송해요.</span></li>\n<li><span class=\"en\">We finished ahead of schedule.</span><span class=\"ko\">일정보다 일찍 끝냈어요.</span></li>\n</ul></div>\n<h2>'금요일까지'에 until을 붙이면</h2>\n<p>옥스퍼드는 deadline과 함께 쓰는 전치사로 by와 before를 꼽아요. '마감까지'를 말할 때 한국어 '까지'를 그대로 옮겨 until을 붙이는 경우가 많은데, 여기서는 어색해요.</p>\n<div class=\"box\"><ul class=\"ex fix\">\n<li><span class=\"ctx\">마감이 금요일이라고 말할 때</span><span class=\"no\">The deadline is until Friday.</span><span class=\"en\">The deadline is Friday.</span><span class=\"ko\">마감은 금요일이에요.</span><span class=\"why\"><b>왜?</b>deadline 자체가 '마지막 시점'이라 until(~까지 계속)을 붙이면 어색해요. '금요일까지 내야 해요'라고 하고 싶다면 It's due by Friday.처럼 by를 써요.</span></li>\n</ul></div>\n<p>'까지'를 고르는 기준은 <a href=\"/p/by-vs-until/\">'금요일까지'는 by일까 until일까</a>에, 마감 날짜가 일주일 틀어지는 실수는 <a href=\"/p/this-vs-next/\">next Friday는 언제일까</a>에 정리해 두었어요.</p>\n<p class=\"src\" style=\"font-size:13px;color:#8B95A1\">참고: D. T. 챈들러 중령의 앤더슨빌 시찰 보고서(1864년 8월, 남북전쟁 공식 기록), 미국 국립공원관리청(NPS) 앤더슨빌 국립사적지 'Myth: The Deadline Was Unique To Andersonville'·'Andersonville: Prisoner of War Camp', Etymonline 'deadline', Grammarphobia(2016), Merriam-Webster 'deadline', Oxford Learner's Dictionaries 'deadline', 미국 의회도서관 사진 자료 · 2026년 12월 18일 확인</p>",
+  "related": [
+    {
+      "label": "'금요일까지'는 by일까 until일까, 끝내는 '까지'와 이어지는 '까지'",
+      "href": "/p/by-vs-until/"
+    },
+    {
+      "label": "quarantine은 원래 '40일'이었다, 격리라는 말이 태어난 항구 이야기",
+      "href": "/p/quarantine-origin/"
+    },
+    {
+      "label": "컴퓨터 버그는 진짜 벌레였다? 1947년 나방 한 마리 이야기",
+      "href": "/p/bug-origin/"
+    }
+  ]
 }
