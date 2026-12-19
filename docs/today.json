@@ -1,13 +1,5 @@
 {
  "days": {
-  "2026-12-15": {
-   "en": "Any plans over Christmas?",
-   "ko": "크리스마스 연휴에 계획 있어?",
-   "desc": "연휴 계획을 물을 때. over는 연휴의 처음부터 끝까지를 덮어요.",
-   "url": "https://www.cafeinenglish.com/p/at-christmas-on-christmas-day/",
-   "share": "https://www.cafeinenglish.com/d/any-plans-over-christmas/",
-   "au": "/audio/022cb84ad550.mp3"
-  },
   "2026-12-16": {
    "en": "Can you tell the difference?",
    "ko": "차이 알겠어?",
@@ -143,6 +135,14 @@
    "url": "https://www.cafeinenglish.com/p/what-stood-out-to-me/",
    "share": "https://www.cafeinenglish.com/d/what-stood-out-to-me-was-how-simply-she-explained-it/",
    "au": "/audio/edef4fdac8a1.mp3"
+  },
+  "2027-01-02": {
+   "en": "You bet.",
+   "ko": "당연하죠, 물론이죠",
+   "desc": "내기(bet)를 걸어도 될 만큼 확실하다는 말. 워시 연준 의장은 Inflation is a choice. You bet it is.라고 스스로 맞장구를 쳤어요.",
+   "url": "https://www.cafeinenglish.com/p/powell-warsh-fomc-press-conference-english/",
+   "share": "https://www.cafeinenglish.com/d/you-bet/",
+   "au": "/audio/e1247198de7f.mp3"
   }
  }
 }
