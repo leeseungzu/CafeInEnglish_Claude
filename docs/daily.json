@@ -1,5 +1,29 @@
 [
  {
+  "en": "find one's footing",
+  "ko": "자리를 잡다, 적응하다",
+  "desc": "미끄러운 바닥에서 발 디딜 곳(footing)을 찾는 모습을 떠올려 보세요.",
+  "url": "https://www.cafeinenglish.com/p/pichai/",
+  "share": "https://www.cafeinenglish.com/d/find-ones-footing/",
+  "au": "/audio/a69dc64e6b6b.mp3"
+ },
+ {
+  "en": "Keep me posted.",
+  "ko": "진행되는 대로 계속 알려줘",
+  "desc": "한 번이면 Let me know, 계속이면 Keep me posted예요.",
+  "url": "https://www.cafeinenglish.com/p/keep-me-posted/",
+  "share": "https://www.cafeinenglish.com/d/keep-me-posted/",
+  "au": "/audio/c329640bea2f.mp3"
+ },
+ {
+  "en": "For here or to go?",
+  "ko": "드시고 가세요, 가져가세요?",
+  "desc": "'퍼히어러 투고?'로 붙어서 들려요. 가져갈 땐 To go, please.",
+  "url": "https://www.cafeinenglish.com/p/travel-cafe/",
+  "share": "https://www.cafeinenglish.com/d/for-here-or-to-go/",
+  "au": "/audio/504bb2f05df0.mp3"
+ },
+ {
   "en": "How many in your party?",
   "ko": "몇 분이세요?",
   "desc": "party는 '파티'가 아니라 같이 온 '일행'이에요.",
@@ -688,6 +712,13 @@
   "au": "/audio/e1247198de7f.mp3"
  },
  {
+  "en": "I'll get back to you by Wednesday.",
+  "ko": "수요일까지 답드릴게요.",
+  "desc": "휴가 뒤 바로 답하기 어려운 메일엔 ASAP보다 날짜를 먼저 알려요. by를 쓰면 '그날까지 답한다'는 약속이 돼요.",
+  "url": "https://www.cafeinenglish.com/p/back-from-vacation-email-english/",
+  "share": "https://www.cafeinenglish.com/d/ill-get-back-to-you-by-wednesday/"
+ },
+ {
   "en": "It's an honor to be here.",
   "ko": "이 자리에 서게 되어 영광입니다",
   "desc": "발표·축사 첫 줄. honor의 h는 소리가 나지 않아 a가 아니라 an이 붙어요. 함께한 시간을 돌아볼 때는 It's been a privilege처럼 시제를 바꿔 말하기도 해요.",
@@ -1134,29 +1165,5 @@
   "url": "https://www.cafeinenglish.com/p/its-on-me/",
   "share": "https://www.cafeinenglish.com/d/its-on-me/",
   "au": "/audio/48971b2806f8.mp3"
- },
- {
-  "en": "find one's footing",
-  "ko": "자리를 잡다, 적응하다",
-  "desc": "미끄러운 바닥에서 발 디딜 곳(footing)을 찾는 모습을 떠올려 보세요.",
-  "url": "https://www.cafeinenglish.com/p/pichai/",
-  "share": "https://www.cafeinenglish.com/d/find-ones-footing/",
-  "au": "/audio/a69dc64e6b6b.mp3"
- },
- {
-  "en": "Keep me posted.",
-  "ko": "진행되는 대로 계속 알려줘",
-  "desc": "한 번이면 Let me know, 계속이면 Keep me posted예요.",
-  "url": "https://www.cafeinenglish.com/p/keep-me-posted/",
-  "share": "https://www.cafeinenglish.com/d/keep-me-posted/",
-  "au": "/audio/c329640bea2f.mp3"
- },
- {
-  "en": "For here or to go?",
-  "ko": "드시고 가세요, 가져가세요?",
-  "desc": "'퍼히어러 투고?'로 붙어서 들려요. 가져갈 땐 To go, please.",
-  "url": "https://www.cafeinenglish.com/p/travel-cafe/",
-  "share": "https://www.cafeinenglish.com/d/for-here-or-to-go/",
-  "au": "/audio/504bb2f05df0.mp3"
  }
 ]

@@ -1,0 +1,86 @@
+{
+  "id": "back-from-vacation-email-english",
+  "cat": "info",
+  "sub": "업무영어",
+  "level": "실전",
+  "date": "2026-12-20",
+  "title": "휴가 복귀 영어 메일, 밀린 답장은 사과보다 '언제'가 먼저예요",
+  "seo_title": "휴가 복귀 영어 메일 - 밀린 메일 답장 예문과 back in the office",
+  "lead": "기다린 사람에게 답할 날부터 알려요",
+  "description": "휴가 복귀 영어 메일과 복귀 인사 영어 예문. 밀린 메일 답장에서 Sorry와 Thanks for your patience 고르는 기준, 답할 날짜 먼저 보내기, back in the office 뜻까지 정리했어요.",
+  "og": {
+    "en": "I'll get back to you by Wednesday",
+    "ko": "휴가 복귀 메일, 사과보다 날짜 먼저"
+  },
+  "icon": "luggage",
+  "chat": {
+    "q": "Welcome back! How was your break?",
+    "a": "Great, thanks! Just catching up on emails.",
+    "key": "Catching up on",
+    "ko": "밀린 메일 확인하는 중이에요"
+  },
+  "thumb": {
+    "text": "Back in the office",
+    "key": "the office",
+    "ko": "복귀 메일, in office라고 쓰면?"
+  },
+  "related": [
+    {
+      "label": "영어 부재중 메일, 회사 밖으로 가는 답장은 세 문장이면 돼요",
+      "href": "/p/out-of-office-email-english/"
+    },
+    {
+      "label": "답장 없는 영어 메일, 다시 물을 때는 무엇을 언제까지 한 줄로",
+      "href": "/p/follow-up-email-english/"
+    },
+    {
+      "label": "'금요일까지'는 by일까 until일까, 끝내는 '까지'와 이어지는 '까지'",
+      "href": "/p/by-vs-until/"
+    }
+  ],
+  "body_html": "<p>1월 4일 월요일 아침, 연휴를 끝내고 메일함을 열었더니 안 읽은 메일이 백 통이 넘어요. 맨 위부터 하나씩 답하다 보면 점심이 지나도 정작 급한 사람은 아직 기다리고 있죠. 돌아온 날의 첫 답장에서 중요한 건 길고 완벽한 답이 아니에요. <b>기다린 사람이 언제 답을 받는지 아는 것</b>이에요.</p>\n<h2>돌아온 날, 답장보다 먼저 끌 것</h2>\n<p>휴가 전에 켜 둔 자동 회신부터 확인해요. 마이크로소프트 도움말을 보면 클래식 아웃룩은 날짜 범위를 정해 두었을 때 끝나는 시각에 자동 회신이 꺼져요. 끝나는 시각을 정하지 않았다면 직접 꺼야 하고, 리본 아래 뜨는 안내에서 Turn off를 누르면 돼요. 새 아웃룩은 Send replies only during a time period를 골라 기간을 정하는 방식이에요. 이걸 잊으면 이미 자리에 돌아왔는데도 거래처에 부재중 답장이 나갈 수 있어요.</p>\n<p>그다음엔 메일함을 위에서부터 읽지 말고, 답을 기다리는 사람부터 골라요. 내 이름이 받는 사람 칸에 있고 질문이 들어 있는 메일이에요. 참조로 받은 공지나 뉴스레터는 오후에 몰아서 읽어도 늦지 않아요.</p>\n<h2>바로 못 하는 답은 '언제'만 먼저 보내요</h2>\n<p>위스콘신 매디슨 대학교의 업무 글쓰기 안내는 자세한 답에 시간이 걸릴 때, 언제 답을 보낼지 짧고 정중한 메시지로 먼저 알리라고 권해요. 같은 안내는 직장마다 기대하는 답장 속도가 몇 분에서 24~48시간까지 다르다고도 적어요. 밀린 메일함에 그대로 쓸 수 있는 방법이에요. 모든 메일에 제대로 답하려면 며칠이 걸리지만, '언제까지 답드릴게요'는 한 줄이면 되니까요.</p>\n<div class=\"fitpair\">\n<div class=\"fitcard\"><span class=\"tag\">몇 분이면 끝나는 메일</span><h3>오늘 바로 답하기</h3><ul><li>자료 전달, 일정 확인처럼 바로 되는 일</li><li>기다려 준 것에 한 줄 감사</li><li>그 뒤에 바로 답</li></ul></div>\n<div class=\"fitcard\"><span class=\"tag\">확인이 필요한 메일</span><h3>날짜만 먼저 보내기</h3><ul><li>메일을 받았다는 것</li><li>무엇을 확인해야 하는지 한 줄</li><li>답할 날을 요일과 함께</li></ul></div>\n</div>\n<ul class=\"ex\">\n<li><span class=\"en\">Thanks for your patience. I've attached the file you asked for.</span><span class=\"ko\">기다려 주셔서 감사해요. 요청하신 파일 첨부했어요.</span></li>\n<li><span class=\"en\">I'm back and catching up on emails.</span><span class=\"ko\">복귀해서 밀린 메일을 확인하고 있어요.</span></li>\n<li><span class=\"en\">I need to check a few details with my team first.</span><span class=\"ko\">먼저 팀과 몇 가지 확인해야 해요.</span></li>\n<li><span class=\"en\">I'll get back to you by Wednesday, January 6.</span><span class=\"ko\">1월 6일 수요일까지 답드릴게요.</span></li>\n</ul>\n<p>반더빌트 대학교 영어센터의 메일 예문 모음에는 I'll get back to you ASAP.도 있어요. 평소엔 괜찮은 말이지만, 휴가 뒤 밀린 답장이라면 ASAP보다 날짜가 나아요. <mark class=\"hl2\">날짜가 있어야 상대가 그날에 맞춰 자기 일정을 잡을 수 있어요.</mark> by를 쓰면 '그날까지 끝낸다'는 뜻이 되는 이유는 <a href=\"/p/by-vs-until/\">by와 until 글</a>에 정리해 두었어요.</p>\n<p>둘째 문장의 catch up on은 밀린 일을 처리할 때 잘 맞는 말이에요. 옥스퍼드 러너스 사전은 이 말을 '전에 하지 못한 일을 하느라 시간을 더 들이다'로 풀고 I have a lot of work to catch up on.을 예로 들어요. 메리엄웹스터에서 catch up with는 앞서간 사람을 따라잡는 뜻이 먼저 나와요. 밀린 메일처럼 쌓인 일에는 on이 잘 어울려요.</p>\n<h2>Sorry로 열까, Thanks로 열까</h2>\n<p>늦은 답장의 첫 문장으로는 Sorry for the late reply.가 먼저 떠올라요. 틀린 말은 아니에요. 다만 부재중 자동 회신으로 복귀일을 미리 알렸다면, 상대는 내가 쉬는 줄 알고 기다린 거예요. 그럴 땐 사과보다 기다려 준 데 대한 고마움이 상황에 더 맞아요.</p>\n<div class=\"tbl\"><table class=\"cmp\"><thead><tr><th>상황</th><th>첫 문장</th></tr></thead><tbody>\n<tr><td>복귀일을 미리 알렸고, 돌아와서 답할 때</td><td>Thanks for your patience.</td></tr>\n<tr><td>알리지 못한 채 답이 늦었을 때</td><td>Sorry for the late reply.</td></tr>\n<tr><td>급하다는 메일이었는데 늦었을 때</td><td>Sorry for the delay. Here's the update.</td></tr>\n</tbody></table></div>\n<p>어느 쪽으로 열든 둘째 문장에 답이나 날짜가 바로 와야 해요. 사과만 길고 답이 없으면 상대는 메일을 한 번 더 써야 하니까요. 그래도 답이 안 오는 메일을 다시 물을 때는 <a href=\"/p/follow-up-email-english/\">follow-up 메일 글</a>을 참고하세요.</p>\n<h2>보내기 전에 고칠 두 문장</h2>\n<div class=\"box\"><ul class=\"ex fix\">\n<li><span class=\"ctx\">사무실에 돌아왔다고 알릴 때</span><span class=\"no\">I'm back in office.</span><span class=\"en\">I'm back in the office.</span><span class=\"ko\">사무실에 복귀했어요.</span><span class=\"why\"><b>왜?</b>the 하나 차이지만 뜻이 달라져요. 옥스퍼드 러너스 사전은 office를 '특히 정부에서 권한 있는 자리'라는 뜻으로도 풀고, 그 뜻의 예문으로 How long has he been in office?를 들어요. 그래서 in office는 주로 공직 같은 자리에 있다는 말로 쓰여요. 일하는 장소에 있다고 할 때는 not in the office today처럼 the가 붙어요. 재택근무라면 I'm back at work.나 그냥 I'm back.이 더 정확해요.</span></li>\n<li><span class=\"ctx\">지난주에 휴가였다고 할 때</span><span class=\"no\">I was in vacation last week.</span><span class=\"en\">I was on vacation last week.</span><span class=\"ko\">지난주에 휴가였어요.</span><span class=\"why\"><b>왜?</b>휴가 중인 상태는 on으로 말해요. 옥스퍼드 러너스 사전 예문도 They're on vacation in Hawaii right now.예요. 같은 사전은 영국 영어에서는 이런 휴가를 holiday라고 한다고 적어요. 영국 동료라면 on holiday도 자연스러워요.</span></li>\n</ul></div>\n<p>부재중 답장을 out of office reply라고 부를 때는 the 없이 써요. 마이크로소프트 도움말 제목도 How to set up out of office automatic replies in Outlook이에요. 이건 자동 회신을 가리키는 이름처럼 굳은 말이고, 내가 자리에 있는지를 말할 때는 위처럼 the office를 써요.</p>\n<h2>팀에는 맡아 준 사람부터</h2>\n<p>쉬는 동안 내 일을 대신 맡아 준 동료가 있다면, 팀 메신저에 복귀를 알릴 때 그 사람 이름을 먼저 넣어요. 메리엄웹스터는 cover를 '자리를 비운 사람 대신 일을 맡다'라는 뜻으로도 풀어요. cover for me라고 하면 내 일을 대신 맡아 준 거예요.</p>\n<ul class=\"ex\">\n<li><span class=\"en\">Hi all, I'm back from vacation.</span><span class=\"ko\">다들 안녕하세요, 휴가에서 돌아왔어요.</span></li>\n<li><span class=\"en\">Thanks to Alex for covering for me.</span><span class=\"ko\">제 일을 맡아 준 Alex에게 고마워요.</span></li>\n<li><span class=\"en\">Let me know if anything urgent came up while I was away.</span><span class=\"ko\">제가 없는 동안 급한 일이 있었으면 알려 주세요.</span></li>\n</ul>\n<p>휴가 전에 쓰는 부재중 자동 회신은 <a href=\"/p/out-of-office-email-english/\">영어 부재중 메일 글</a>에 따로 정리해 두었어요. 떠나기 전과 돌아온 뒤를 같이 보면 메일 흐름이 한 번에 이어져요.</p>\n<div class=\"linklist\"><h3>직접 확인해 보기</h3><a href=\"https://support.microsoft.com/en-us/office/send-automatic-out-of-office-replies-from-outlook-9742f476-5348-4f9f-997f-5e208513bd67\" target=\"_blank\" rel=\"noopener\"><span class=\"tx\"><span class=\"t\">Microsoft 지원, Outlook 자동 회신 보내기</span><span class=\"d\">날짜 범위와 자동 회신 끄기</span></span><span class=\"go\" aria-hidden=\"true\">↗</span></a><a href=\"https://guide.businesscommunication.wisc.edu/?p=268\" target=\"_blank\" rel=\"noopener\"><span class=\"tx\"><span class=\"t\">UW-Madison, Email Strategies</span><span class=\"d\">답이 늦어질 때 먼저 알리는 법</span></span><span class=\"go\" aria-hidden=\"true\">↗</span></a><a href=\"https://www.oxfordlearnersdictionaries.com/definition/english/office\" target=\"_blank\" rel=\"noopener\"><span class=\"tx\"><span class=\"t\">Oxford Learner's Dictionaries, office</span><span class=\"d\">in office와 in the office의 차이</span></span><span class=\"go\" aria-hidden=\"true\">↗</span></a><a href=\"https://www.oxfordlearnersdictionaries.com/definition/english/catch-up-on\" target=\"_blank\" rel=\"noopener\"><span class=\"tx\"><span class=\"t\">Oxford Learner's Dictionaries, catch up on</span><span class=\"d\">밀린 일을 처리한다는 뜻과 예문</span></span><span class=\"go\" aria-hidden=\"true\">↗</span></a><p class=\"note2\">2026년 12월 20일 각 페이지 기준이에요. 아웃룩 메뉴 이름은 버전에 따라 바뀔 수 있어요.</p></div>\n<div class=\"linklist\"><h3>카영에서 이어서 보기</h3><a href=\"/p/out-of-office-email-english/\"><span class=\"tx\"><span class=\"t\">영어 부재중 메일, 회사 밖으로 가는 답장은 세 문장이면 돼요</span><span class=\"d\">떠나기 전에 켜 두는 자동 회신</span></span><span class=\"go\" aria-hidden=\"true\">›</span></a><a href=\"/p/follow-up-email-english/\"><span class=\"tx\"><span class=\"t\">답장 없는 영어 메일, 다시 물을 때는 무엇을 언제까지 한 줄로</span><span class=\"d\">답이 안 올 때 다시 묻는 메일</span></span><span class=\"go\" aria-hidden=\"true\">›</span></a></div>\n<p class=\"src\" style=\"font-size:13px;color:#8B95A1\">참고: Microsoft 지원 'How to set up out of office automatic replies in Outlook' · UW-Madison 'Email Strategies' · Vanderbilt University English Language Center 'Email Messages Guide' · Oxford Learner's Dictionaries 'office', 'catch up on', 'vacation' · Merriam-Webster 'office', 'catch up', 'cover' · 2026년 12월 20일 확인</p>",
+  "quiz": [
+    {
+      "tag": "상황",
+      "q": "오늘도 집에서 일해요. 휴가에서 돌아와 다시 일을 시작했다고 팀에 알리려고 해요.",
+      "sub": "사무실에 가지 않은 날",
+      "options": [
+        "I'm back at work.",
+        "I'm back in office.",
+        "I'm back to office.",
+        "I'm back in the office."
+      ],
+      "answer": 0,
+      "explain": "in office는 주로 공직 같은 자리에 있다는 뜻으로 쓰이고, back to office는 the도 빠졌고 be back 뒤에는 in/at the office가 와요. in the office는 문법은 맞지만 오늘은 집에서 일하니 사실과 달라요. 일에 복귀했다는 뜻은 I'm back at work.예요.",
+      "mnemonic": "사무실이면 in the office, 어디서든 일에 복귀했으면 back at work"
+    },
+    {
+      "tag": "빈칸",
+      "q": "I have a lot of emails to catch up ___.",
+      "sub": "밀린 메일이 많다고 할 때",
+      "options": [
+        "on",
+        "to",
+        "at",
+        "for"
+      ],
+      "answer": 0,
+      "explain": "전에 못 한 일을 따로 시간을 내서 처리할 때는 catch up on을 써요. 옥스퍼드 러너스 사전 예문도 I have a lot of work to catch up on.이에요.",
+      "mnemonic": "밀린 일 위에(on) 올라타서 처리"
+    },
+    {
+      "tag": "상황",
+      "q": "1월 4일 월요일에 복귀했어요. 거래처 질문에 답하려면 팀 확인이 필요해서 사흘쯤 걸려요. 첫 답장에 넣을 문장으로 가장 알맞은 것은?",
+      "sub": "상대가 언제 답이 오는지 알 수 있도록",
+      "options": [
+        "I'll get back to you by Thursday, January 7.",
+        "I'll get back to you ASAP.",
+        "Sorry for the late reply.",
+        "I'm back in office."
+      ],
+      "answer": 0,
+      "explain": "바로 답하지 못할 때는 언제 답할지를 먼저 알려요. ASAP 자체가 틀린 말은 아니지만 날짜가 없어 상대가 일정을 잡기 어렵고, 사과만으로는 답이 언제 오는지 알 수 없어요. in office는 주로 공직 같은 자리에 있다는 말이에요.",
+      "mnemonic": "못 하는 답은 날짜로 대신"
+    }
+  ]
+}

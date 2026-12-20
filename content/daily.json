@@ -868,5 +868,11 @@
   "en": "You bet.",
   "ko": "당연하죠, 물론이죠",
   "desc": "내기(bet)를 걸어도 될 만큼 확실하다는 말. 워시 연준 의장은 Inflation is a choice. You bet it is.라고 스스로 맞장구를 쳤어요."
+ },
+ {
+  "post": "back-from-vacation-email-english",
+  "en": "I'll get back to you by Wednesday.",
+  "ko": "수요일까지 답드릴게요.",
+  "desc": "휴가 뒤 바로 답하기 어려운 메일엔 ASAP보다 날짜를 먼저 알려요. by를 쓰면 '그날까지 답한다'는 약속이 돼요."
  }
 ]

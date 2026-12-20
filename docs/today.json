@@ -1,13 +1,5 @@
 {
  "days": {
-  "2026-12-16": {
-   "en": "Can you tell the difference?",
-   "ko": "차이 알겠어?",
-   "desc": "둘이 다른지 알아보겠냐고 물을 때. 이 tell은 '말하다'가 아니라 '알아보다'예요.",
-   "url": "https://www.cafeinenglish.com/p/say-tell-speak-talk/",
-   "share": "https://www.cafeinenglish.com/d/can-you-tell-the-difference/",
-   "au": "/audio/9bf3f37d91b1.mp3"
-  },
   "2026-12-17": {
    "en": "I agree with you up to a point.",
    "ko": "어느 정도까지는 동의해요.",
@@ -143,6 +135,13 @@
    "url": "https://www.cafeinenglish.com/p/powell-warsh-fomc-press-conference-english/",
    "share": "https://www.cafeinenglish.com/d/you-bet/",
    "au": "/audio/e1247198de7f.mp3"
+  },
+  "2027-01-03": {
+   "en": "I'll get back to you by Wednesday.",
+   "ko": "수요일까지 답드릴게요.",
+   "desc": "휴가 뒤 바로 답하기 어려운 메일엔 ASAP보다 날짜를 먼저 알려요. by를 쓰면 '그날까지 답한다'는 약속이 돼요.",
+   "url": "https://www.cafeinenglish.com/p/back-from-vacation-email-english/",
+   "share": "https://www.cafeinenglish.com/d/ill-get-back-to-you-by-wednesday/"
   }
  }
 }
