@@ -1,13 +1,5 @@
 {
  "days": {
-  "2026-12-17": {
-   "en": "I agree with you up to a point.",
-   "ko": "어느 정도까지는 동의해요.",
-   "desc": "전부가 아니라 일부만 다르다고 말할 때. 이 뒤에 어디부터 다른지 이유를 붙여요.",
-   "url": "https://www.cafeinenglish.com/p/disagree-politely-in-meetings/",
-   "share": "https://www.cafeinenglish.com/d/i-agree-with-you-up-to-a-point/",
-   "au": "/audio/014d4a1a2600.mp3"
-  },
   "2026-12-18": {
    "en": "It was over in the blink of an eye.",
    "ko": "눈 깜짝할 새에 끝났어.",
@@ -143,6 +135,14 @@
    "url": "https://www.cafeinenglish.com/p/back-from-vacation-email-english/",
    "share": "https://www.cafeinenglish.com/d/ill-get-back-to-you-by-wednesday/",
    "au": "/audio/008bbf9d8eba.mp3"
+  },
+  "2027-01-04": {
+   "en": "It's an honor to be here.",
+   "ko": "이 자리에 서게 되어 영광입니다",
+   "desc": "발표·축사 첫 줄. honor의 h는 소리가 나지 않아 a가 아니라 an이 붙어요. 함께한 시간을 돌아볼 때는 It's been a privilege처럼 시제를 바꿔 말하기도 해요.",
+   "url": "https://www.cafeinenglish.com/p/its-an-honor-to-be-here/",
+   "share": "https://www.cafeinenglish.com/d/its-an-honor-to-be-here/",
+   "au": "/audio/6ae89ec51eb5.mp3"
   }
  }
 }
