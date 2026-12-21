@@ -1,5 +1,45 @@
 [
  {
+  "en": "a dream come true",
+  "ko": "꿈이 이루어진 것, 꿈만 같은 일",
+  "desc": "젠슨 황은 '나는 부모님의 꿈이 이루어진 모습'이라고 말했어요.",
+  "url": "https://www.cafeinenglish.com/p/jensen/",
+  "share": "https://www.cafeinenglish.com/d/a-dream-come-true/",
+  "au": "/audio/52e9e8c9c13e.mp3"
+ },
+ {
+  "en": "I'm craving pizza.",
+  "ko": "피자가 너무 당겨",
+  "desc": "crave는 '간절히 원하다'. want보다 훨씬 생생한 '당긴다'예요.",
+  "url": "https://www.cafeinenglish.com/p/craving/",
+  "share": "https://www.cafeinenglish.com/d/im-craving-pizza/",
+  "au": "/audio/df9f1bd40538.mp3"
+ },
+ {
+  "en": "give back",
+  "ko": "받은 걸 돌려주다, 보답하다",
+  "desc": "받은 걸 다시(back) 주다(give)! 손흥민은 팬들에게 돌려주고 싶다고 했어요.",
+  "url": "https://www.cafeinenglish.com/p/son/",
+  "share": "https://www.cafeinenglish.com/d/give-back/",
+  "au": "/audio/92aa68cd5ca9.mp3"
+ },
+ {
+  "en": "Does that make sense?",
+  "ko": "제 설명, 이해되세요?",
+  "desc": "Do you understand?보다 부드러워요. 상대가 아니라 내 설명을 묻는 말이거든요.",
+  "url": "https://www.cafeinenglish.com/p/make-sense/",
+  "share": "https://www.cafeinenglish.com/d/does-that-make-sense/",
+  "au": "/audio/4ba4a394a6f2.mp3"
+ },
+ {
+  "en": "It's on me.",
+  "ko": "내가 낼게, 내가 쏠게",
+  "desc": "계산서가 내 위에(on me)! I'll shoot이라고 하면 안 통해요.",
+  "url": "https://www.cafeinenglish.com/p/its-on-me/",
+  "share": "https://www.cafeinenglish.com/d/its-on-me/",
+  "au": "/audio/48971b2806f8.mp3"
+ },
+ {
   "en": "find one's footing",
   "ko": "자리를 잡다, 적응하다",
   "desc": "미끄러운 바닥에서 발 디딜 곳(footing)을 찾는 모습을 떠올려 보세요.",
@@ -728,6 +768,14 @@
   "au": "/audio/6ae89ec51eb5.mp3"
  },
  {
+  "en": "Thanks for that, but you didn't answer my question.",
+  "ko": "말씀 고마운데, 제 질문에는 답을 안 하셨어요.",
+  "desc": "질문을 비켜 간 답에는 감사부터 하고 but 뒤에서 다시 짚어요. 영국 하원의 버가트 의원도 I thank her for her answer, but she didn't answer my question.이라고 했어요.",
+  "url": "https://www.cafeinenglish.com/p/pmqs-bbc-licence-fee-english/",
+  "share": "https://www.cafeinenglish.com/d/thanks-for-that-but-you-didnt-answer-my-question/",
+  "au": "/audio/886f4ade339a.mp3"
+ },
+ {
   "en": "I'll reply to your email when I return.",
   "ko": "복귀하면 답장드리겠습니다",
   "desc": "부재중 자동 응답 끝에 넣는 한 줄. reply는 답하는 대상을 to로 받아서 reply your email이 아니라 reply to your email이라고 써요.",
@@ -1126,45 +1174,5 @@
   "url": "https://www.cafeinenglish.com/p/im-on-it/",
   "share": "https://www.cafeinenglish.com/d/im-on-it/",
   "au": "/audio/b465293dc14f.mp3"
- },
- {
-  "en": "a dream come true",
-  "ko": "꿈이 이루어진 것, 꿈만 같은 일",
-  "desc": "젠슨 황은 '나는 부모님의 꿈이 이루어진 모습'이라고 말했어요.",
-  "url": "https://www.cafeinenglish.com/p/jensen/",
-  "share": "https://www.cafeinenglish.com/d/a-dream-come-true/",
-  "au": "/audio/52e9e8c9c13e.mp3"
- },
- {
-  "en": "I'm craving pizza.",
-  "ko": "피자가 너무 당겨",
-  "desc": "crave는 '간절히 원하다'. want보다 훨씬 생생한 '당긴다'예요.",
-  "url": "https://www.cafeinenglish.com/p/craving/",
-  "share": "https://www.cafeinenglish.com/d/im-craving-pizza/",
-  "au": "/audio/df9f1bd40538.mp3"
- },
- {
-  "en": "give back",
-  "ko": "받은 걸 돌려주다, 보답하다",
-  "desc": "받은 걸 다시(back) 주다(give)! 손흥민은 팬들에게 돌려주고 싶다고 했어요.",
-  "url": "https://www.cafeinenglish.com/p/son/",
-  "share": "https://www.cafeinenglish.com/d/give-back/",
-  "au": "/audio/92aa68cd5ca9.mp3"
- },
- {
-  "en": "Does that make sense?",
-  "ko": "제 설명, 이해되세요?",
-  "desc": "Do you understand?보다 부드러워요. 상대가 아니라 내 설명을 묻는 말이거든요.",
-  "url": "https://www.cafeinenglish.com/p/make-sense/",
-  "share": "https://www.cafeinenglish.com/d/does-that-make-sense/",
-  "au": "/audio/4ba4a394a6f2.mp3"
- },
- {
-  "en": "It's on me.",
-  "ko": "내가 낼게, 내가 쏠게",
-  "desc": "계산서가 내 위에(on me)! I'll shoot이라고 하면 안 통해요.",
-  "url": "https://www.cafeinenglish.com/p/its-on-me/",
-  "share": "https://www.cafeinenglish.com/d/its-on-me/",
-  "au": "/audio/48971b2806f8.mp3"
  }
 ]

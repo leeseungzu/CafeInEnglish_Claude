@@ -1230,7 +1230,7 @@ def add_heading_ids(body_html, toc):
     """본문 <h2>에 id를 붙이고 목차(toc)에 추가"""
     def sub(m):
         n = len(toc) + 1
-        text = re.sub(r"<[^>]+>", "", m.group(2))
+        text = html.unescape(re.sub(r"<[^>]+>", "", m.group(2)))  # &nbsp;가 목차에 글자로 보이지 않게
         toc.append((f"s{n}", text))
         return f'<h2{m.group(1)} id="s{n}">{m.group(2)}</h2>'
     return re.sub(r"<h2([^>]*)>(.*?)</h2>", sub, body_html)
