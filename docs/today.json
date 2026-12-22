@@ -1,13 +1,5 @@
 {
  "days": {
-  "2026-12-18": {
-   "en": "It was over in the blink of an eye.",
-   "ko": "눈 깜짝할 새에 끝났어.",
-   "desc": "시간이 정말 빨리 지나갔을 때. 눈 한 번 깜빡할 만큼의 시간이에요.",
-   "url": "https://www.cafeinenglish.com/p/hyun-song-shin-ecb-forum-english/",
-   "share": "https://www.cafeinenglish.com/d/it-was-over-in-the-blink-of-an-eye/",
-   "au": "/audio/68dd633b5458.mp3"
-  },
   "2026-12-19": {
    "en": "I'll be out of the office for two weeks.",
    "ko": "2주 동안 자리를 비워요.",
@@ -143,6 +135,14 @@
    "url": "https://www.cafeinenglish.com/p/its-an-honor-to-be-here/",
    "share": "https://www.cafeinenglish.com/d/its-an-honor-to-be-here/",
    "au": "/audio/6ae89ec51eb5.mp3"
+  },
+  "2027-01-05": {
+   "en": "Thanks for that, but you didn't answer my question.",
+   "ko": "말씀 고마운데, 제 질문에는 답을 안 하셨어요.",
+   "desc": "질문을 비켜 간 답에는 감사부터 하고 but 뒤에서 다시 짚어요. 영국 하원의 버가트 의원도 I thank her for her answer, but she didn't answer my question.이라고 했어요.",
+   "url": "https://www.cafeinenglish.com/p/pmqs-bbc-licence-fee-english/",
+   "share": "https://www.cafeinenglish.com/d/thanks-for-that-but-you-didnt-answer-my-question/",
+   "au": "/audio/886f4ade339a.mp3"
   }
  }
 }
