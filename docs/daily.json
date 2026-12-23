@@ -1,5 +1,61 @@
 [
  {
+  "en": "What do you call this in English?",
+  "ko": "이거 영어로 뭐라고 해요?",
+  "desc": "call A B에서 모르는 건 이름(B)이라 What으로 물어요.",
+  "url": "https://www.cafeinenglish.com/p/what-do-you-call/",
+  "share": "https://www.cafeinenglish.com/d/what-do-you-call-this-in-english/",
+  "au": "/audio/fbec9c56330e.mp3"
+ },
+ {
+  "en": "Can I get a blanket, please?",
+  "ko": "담요 좀 주시겠어요?",
+  "desc": "기내에서 필요한 건 Can I get ~? 하나로 다 돼요. 물, 베개, 펜까지!",
+  "url": "https://www.cafeinenglish.com/p/in-flight/",
+  "share": "https://www.cafeinenglish.com/d/can-i-get-a-blanket-please/",
+  "au": "/audio/8e860412dd29.mp3"
+ },
+ {
+  "en": "Put him on speaker.",
+  "ko": "스피커폰으로 돌려 줘",
+  "desc": "전화 속 사람을 스피커 위에 올려놓는 느낌! 여럿이 같이 들을 때 써요.",
+  "url": "https://www.cafeinenglish.com/p/jensen-trump-call/",
+  "share": "https://www.cafeinenglish.com/d/put-him-on-speaker/",
+  "au": "/audio/934b756f0d69.mp3"
+ },
+ {
+  "en": "right off the bat",
+  "ko": "처음부터 바로, 대뜸",
+  "desc": "야구공이 배트에 맞자마자 튀어 나가듯, 시작하자마자!",
+  "url": "https://www.cafeinenglish.com/p/james-conversation/",
+  "share": "https://www.cafeinenglish.com/d/right-off-the-bat/",
+  "au": "/audio/fa51f9642006.mp3"
+ },
+ {
+  "en": "Is there a ~ around here?",
+  "ko": "이 근처에 ~ 있나요?",
+  "desc": "길 물을 땐 Do you have the time? 대신 이 한마디로 대화를 시작해 보세요.",
+  "url": "https://www.cafeinenglish.com/p/james-conversation/",
+  "share": "https://www.cafeinenglish.com/d/is-there-a-around-here/",
+  "au": "/audio/c91233e47e6c.mp3"
+ },
+ {
+  "en": "I'd like to open an account.",
+  "ko": "계좌를 개설하고 싶어요",
+  "desc": "I want보다 정중한 I'd like to. 은행, 병원 창구에서 첫마디로 딱이에요.",
+  "url": "https://www.cafeinenglish.com/p/id-like-to/",
+  "share": "https://www.cafeinenglish.com/d/id-like-to-open-an-account/",
+  "au": "/audio/71e6ef4768ce.mp3"
+ },
+ {
+  "en": "I'm on it.",
+  "ko": "바로 할게요, 제가 처리할게요",
+  "desc": "일을 부탁받았을 때 OK보다 훨씬 믿음직한 대답이에요.",
+  "url": "https://www.cafeinenglish.com/p/im-on-it/",
+  "share": "https://www.cafeinenglish.com/d/im-on-it/",
+  "au": "/audio/b465293dc14f.mp3"
+ },
+ {
   "en": "a dream come true",
   "ko": "꿈이 이루어진 것, 꿈만 같은 일",
   "desc": "젠슨 황은 '나는 부모님의 꿈이 이루어진 모습'이라고 말했어요.",
@@ -776,6 +832,14 @@
   "au": "/audio/886f4ade339a.mp3"
  },
  {
+  "en": "I lost my nerve.",
+  "ko": "겁이 나서 용기가 사라졌어.",
+  "desc": "nerve에는 신경 말고 배짱이라는 뜻도 있어요. 밴스 부통령은 야유하던 사람이 무대에 올라오지 않자 All of a sudden, he lost his nerve.라고 했어요.",
+  "url": "https://www.cafeinenglish.com/p/jd-vance-americafest-speech-english/",
+  "share": "https://www.cafeinenglish.com/d/i-lost-my-nerve/",
+  "au": "/audio/5bb6fc0a3b05.mp3"
+ },
+ {
   "en": "I'll reply to your email when I return.",
   "ko": "복귀하면 답장드리겠습니다",
   "desc": "부재중 자동 응답 끝에 넣는 한 줄. reply는 답하는 대상을 to로 받아서 reply your email이 아니라 reply to your email이라고 써요.",
@@ -1118,61 +1182,5 @@
   "url": "https://www.cafeinenglish.com/p/email-phrases/",
   "share": "https://www.cafeinenglish.com/d/just-following-up-on-my-last-email/",
   "au": "/audio/db0c6533a416.mp3"
- },
- {
-  "en": "What do you call this in English?",
-  "ko": "이거 영어로 뭐라고 해요?",
-  "desc": "call A B에서 모르는 건 이름(B)이라 What으로 물어요.",
-  "url": "https://www.cafeinenglish.com/p/what-do-you-call/",
-  "share": "https://www.cafeinenglish.com/d/what-do-you-call-this-in-english/",
-  "au": "/audio/fbec9c56330e.mp3"
- },
- {
-  "en": "Can I get a blanket, please?",
-  "ko": "담요 좀 주시겠어요?",
-  "desc": "기내에서 필요한 건 Can I get ~? 하나로 다 돼요. 물, 베개, 펜까지!",
-  "url": "https://www.cafeinenglish.com/p/in-flight/",
-  "share": "https://www.cafeinenglish.com/d/can-i-get-a-blanket-please/",
-  "au": "/audio/8e860412dd29.mp3"
- },
- {
-  "en": "Put him on speaker.",
-  "ko": "스피커폰으로 돌려 줘",
-  "desc": "전화 속 사람을 스피커 위에 올려놓는 느낌! 여럿이 같이 들을 때 써요.",
-  "url": "https://www.cafeinenglish.com/p/jensen-trump-call/",
-  "share": "https://www.cafeinenglish.com/d/put-him-on-speaker/",
-  "au": "/audio/934b756f0d69.mp3"
- },
- {
-  "en": "right off the bat",
-  "ko": "처음부터 바로, 대뜸",
-  "desc": "야구공이 배트에 맞자마자 튀어 나가듯, 시작하자마자!",
-  "url": "https://www.cafeinenglish.com/p/james-conversation/",
-  "share": "https://www.cafeinenglish.com/d/right-off-the-bat/",
-  "au": "/audio/fa51f9642006.mp3"
- },
- {
-  "en": "Is there a ~ around here?",
-  "ko": "이 근처에 ~ 있나요?",
-  "desc": "길 물을 땐 Do you have the time? 대신 이 한마디로 대화를 시작해 보세요.",
-  "url": "https://www.cafeinenglish.com/p/james-conversation/",
-  "share": "https://www.cafeinenglish.com/d/is-there-a-around-here/",
-  "au": "/audio/c91233e47e6c.mp3"
- },
- {
-  "en": "I'd like to open an account.",
-  "ko": "계좌를 개설하고 싶어요",
-  "desc": "I want보다 정중한 I'd like to. 은행, 병원 창구에서 첫마디로 딱이에요.",
-  "url": "https://www.cafeinenglish.com/p/id-like-to/",
-  "share": "https://www.cafeinenglish.com/d/id-like-to-open-an-account/",
-  "au": "/audio/71e6ef4768ce.mp3"
- },
- {
-  "en": "I'm on it.",
-  "ko": "바로 할게요, 제가 처리할게요",
-  "desc": "일을 부탁받았을 때 OK보다 훨씬 믿음직한 대답이에요.",
-  "url": "https://www.cafeinenglish.com/p/im-on-it/",
-  "share": "https://www.cafeinenglish.com/d/im-on-it/",
-  "au": "/audio/b465293dc14f.mp3"
  }
 ]
