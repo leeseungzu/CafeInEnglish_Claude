@@ -1,5 +1,333 @@
 [
  {
+  "en": "I can't help ~ing",
+  "ko": "~하지 않을 수가 없어요",
+  "desc": "참으려 해도 저절로 그렇게 된다는 말이에요. help 뒤에 to가 아니라 -ing가 와요.",
+  "url": "https://www.cafeinenglish.com/p/english-patterns-why/",
+  "share": "https://www.cafeinenglish.com/d/i-cant-help-ing/",
+  "au": "/audio/e7c545cb649b.mp3"
+ },
+ {
+  "en": "I ended up ~ing",
+  "ko": "결국 ~하게 됐어요",
+  "desc": "계획과 다르게 흘러간 결과를 말할 때 써요. '어쩌다 보니'의 느낌이라 일상 이야기에 자주 나와요.",
+  "url": "https://www.cafeinenglish.com/p/english-patterns-why/",
+  "share": "https://www.cafeinenglish.com/d/i-ended-up-ing/",
+  "au": "/audio/811d2c8157b6.mp3"
+ },
+ {
+  "en": "It's not that ~, it's just that ~",
+  "ko": "~라서가 아니라, 그냥 ~해서요",
+  "desc": "오해를 풀면서 진짜 이유를 말하는 틀이에요. 앞에는 오해할 만한 이유, 뒤에는 진짜 이유를 넣어요.",
+  "url": "https://www.cafeinenglish.com/p/english-patterns-why/",
+  "share": "https://www.cafeinenglish.com/d/its-not-that-its-just-that/",
+  "au": "/audio/7baad183c370.mp3"
+ },
+ {
+  "en": "The thing is, ~",
+  "ko": "그게 말이죠, 사실은 ~",
+  "desc": "본론이나 곤란한 사정을 꺼내기 직전에 붙여요. 거절 앞에 두면 말이 덜 딱딱해져요.",
+  "url": "https://www.cafeinenglish.com/p/english-patterns-why/",
+  "share": "https://www.cafeinenglish.com/d/the-thing-is/",
+  "au": "/audio/bece3a20701c.mp3"
+ },
+ {
+  "en": "I'm thinking of ~ing",
+  "ko": "~할까 생각 중이에요",
+  "desc": "아직 정하지 않은 계획을 말할 때 써요. 단정하지 않아서 상대 의견을 묻는 말로 이어 가기 좋아요.",
+  "url": "https://www.cafeinenglish.com/p/english-patterns-why/",
+  "share": "https://www.cafeinenglish.com/d/im-thinking-of-ing/",
+  "au": "/audio/a5afe99fb7c3.mp3"
+ },
+ {
+  "en": "Do you mind if I ~?",
+  "ko": "~해도 괜찮을까요?",
+  "desc": "mind는 '꺼리다'라서 속뜻은 '제가 ~하면 싫으세요?'예요. 괜찮다고 답할 땐 No, go ahead.로 해요.",
+  "url": "https://www.cafeinenglish.com/p/english-patterns-why/",
+  "share": "https://www.cafeinenglish.com/d/do-you-mind-if-i/",
+  "au": "/audio/886cd004c970.mp3"
+ },
+ {
+  "en": "I was wondering if ~",
+  "ko": "혹시 ~할 수 있을까 해서요",
+  "desc": "과거형이지만 지금 하는 부탁이에요. 한 발 물러서서 말하니 Can you ~?보다 훨씬 공손하게 들려요.",
+  "url": "https://www.cafeinenglish.com/p/english-patterns-why/",
+  "share": "https://www.cafeinenglish.com/d/i-was-wondering-if/",
+  "au": "/audio/f0004b6e2fea.mp3"
+ },
+ {
+  "en": "I'll reply to your email when I return.",
+  "ko": "복귀하면 답장드리겠습니다",
+  "desc": "부재중 자동 응답 끝에 넣는 한 줄. reply는 답하는 대상을 to로 받아서 reply your email이 아니라 reply to your email이라고 써요.",
+  "url": "https://www.cafeinenglish.com/p/out-of-office-email-english/",
+  "share": "https://www.cafeinenglish.com/d/ill-reply-to-your-email-when-i-return/",
+  "au": "/audio/4ae7bf1f979b.mp3"
+ },
+ {
+  "en": "What stood out to me was her kindness.",
+  "ko": "제게 가장 인상 깊었던 건 그녀의 친절함이었어요",
+  "desc": "인상 깊었던 점을 말할 때 쓰는 말. 장원영이 메릴 스트립 앞에서 가장 와닿은 대사를 소개하며 stood out to me라고 했어요.",
+  "url": "https://www.cafeinenglish.com/p/wonyoung-meryl-streep-vogue-interview-english/",
+  "share": "https://www.cafeinenglish.com/d/what-stood-out-to-me-was-her-kindness/",
+  "au": "/audio/8a13c0f5fc15.mp3"
+ },
+ {
+  "en": "I try to split my study time evenly.",
+  "ko": "공부 시간을 고르게 나누려고 해요.",
+  "desc": "공부 계획을 말할 때 쓰는 말. split은 나누다, evenly는 고르게라서 단어·듣기·말하기에 시간을 골고루 쓴다는 뜻이 돼요.",
+  "url": "https://www.cafeinenglish.com/p/english-self-study-time-split/",
+  "share": "https://www.cafeinenglish.com/d/i-try-to-split-my-study-time-evenly/",
+  "au": "/audio/eb7467145ea1.mp3"
+ },
+ {
+  "en": "Could we take this offline?",
+  "ko": "이건 회의 끝나고 따로 이야기해요",
+  "desc": "회의에서 두 사람 이야기가 길어질 때 사회자가 꺼내는 말. 이야기를 끊지 않고 회의 밖으로 옮겨서 다음 안건으로 넘어가요.",
+  "url": "https://www.cafeinenglish.com/p/run-a-meeting-in-english/",
+  "share": "https://www.cafeinenglish.com/d/could-we-take-this-offline/",
+  "au": "/audio/09fe4be66ad7.mp3"
+ },
+ {
+  "en": "Let me think about it for a moment.",
+  "ko": "잠깐 생각해 볼게요",
+  "desc": "바로 답이 안 떠오를 때 침묵 대신 꺼내는 말. 면접이나 회의에서 생각할 시간을 정중하게 버는 문장이에요.",
+  "url": "https://www.cafeinenglish.com/p/english-job-interview-questions/",
+  "share": "https://www.cafeinenglish.com/d/let-me-think-about-it-for-a-moment/",
+  "au": "/audio/61f21869c991.mp3"
+ },
+ {
+  "en": "I need to brush up on my English before the trip.",
+  "ko": "여행 가기 전에 영어를 다시 좀 다듬어야 해요",
+  "desc": "한동안 안 써서 무뎌진 실력을 빠르게 다시 끌어올린다고 할 때 쓰는 말. brush up on 뒤에 다듬을 실력을 붙여요.",
+  "url": "https://www.cafeinenglish.com/p/english-vocabulary-cards/",
+  "share": "https://www.cafeinenglish.com/d/i-need-to-brush-up-on-my-english-before-the-trip/",
+  "au": "/audio/b9ab1d9c31d2.mp3"
+ },
+ {
+  "en": "We're pulling out all the stops for the launch.",
+  "ko": "출시를 위해 할 수 있는 건 다 하고 있어요",
+  "desc": "총력을 기울이고 있다고 할 때 쓰는 말. 오르간 손잡이(stop)를 전부 당겨 가장 큰 소리를 낸다는 데서 왔어요.",
+  "url": "https://www.cafeinenglish.com/p/chung-kisun-apec-keynote-english/",
+  "share": "https://www.cafeinenglish.com/d/were-pulling-out-all-the-stops-for-the-launch/",
+  "au": "/audio/1821dd38edaf.mp3"
+ },
+ {
+  "en": "Let's put our heads together and find a solution.",
+  "ko": "머리를 맞대고 해결책을 찾아봐요",
+  "desc": "다 같이 모여 방법을 찾자고 할 때 쓰는 말. 정기선 HD현대 회장이 APEC 기조연설을 마무리하며 '머리를 맞대자'고 했어요.",
+  "url": "https://www.cafeinenglish.com/p/chung-kisun-apec-keynote-english/",
+  "share": "https://www.cafeinenglish.com/d/lets-put-our-heads-together-and-find-a-solution/",
+  "au": "/audio/d689b92aee8e.mp3"
+ },
+ {
+  "en": "Is there any leeway on the word limit?",
+  "ko": "단어 수 한도에 여유가 있나요?",
+  "desc": "과제 분량 규정이 애매할 때 교수님께 묻는 말. leeway는 '여유, 재량의 폭'이라 10% 초과가 괜찮은지 확인할 때 딱 맞아요.",
+  "url": "https://www.cafeinenglish.com/p/english-essay-word-count-rules/",
+  "share": "https://www.cafeinenglish.com/d/is-there-any-leeway-on-the-word-limit/",
+  "au": "/audio/7a489f81e897.mp3"
+ },
+ {
+  "en": "Where's the stress in this word?",
+  "ko": "이 단어는 어디에 강세가 있어요?",
+  "desc": "발음이 헷갈리는 단어를 원어민에게 물을 때 쓰는 말. 사전 발음기호에서는 ˈ 표시 바로 뒤 음절이 세게 읽는 곳이에요.",
+  "url": "https://www.cafeinenglish.com/p/how-to-read-english-phonetic-symbols/",
+  "share": "https://www.cafeinenglish.com/d/wheres-the-stress-in-this-word/",
+  "au": "/audio/72175515495c.mp3"
+ },
+ {
+  "en": "Do you accept TOEIC scores?",
+  "ko": "토익 점수를 인정해 주시나요?",
+  "desc": "학교나 회사에 어떤 시험 점수를 받는지 물을 때 쓰는 말. accept는 점수를 받아 주고 인정한다는 뜻이에요.",
+  "url": "https://www.cafeinenglish.com/p/toeic-vs-toefl/",
+  "share": "https://www.cafeinenglish.com/d/do-you-accept-toeic-scores/",
+  "au": "/audio/df930bb3b203.mp3"
+ },
+ {
+  "en": "Let's wrap up here.",
+  "ko": "여기서 마무리하죠",
+  "desc": "회의나 통화를 끝낼 때 쓰는 말. wrap up은 일을 원만하게 끝맺는다는 뜻이에요. 추운 날 Wrap up warm!이면 따뜻하게 껴입으라는 말이고요.",
+  "url": "https://www.cafeinenglish.com/p/wrap-up-meaning/",
+  "share": "https://www.cafeinenglish.com/d/lets-wrap-up-here/",
+  "au": "/audio/01cf9beb740c.mp3"
+ },
+ {
+  "en": "Reclaiming my time.",
+  "ko": "제 (질문) 시간 되찾겠습니다",
+  "desc": "미국 하원에서 증인의 답이 길어질 때 질문자가 시간을 되찾는 말이에요. 2017년 맥신 워터스 의원 덕에 유행어가 됐어요.",
+  "url": "https://www.cafeinenglish.com/p/uk-us-parliament-english/",
+  "share": "https://www.cafeinenglish.com/d/reclaiming-my-time/",
+  "au": "/audio/59d7691e5585.mp3"
+ },
+ {
+  "en": "We're all fishing in the same pool.",
+  "ko": "다들 같은 걸 두고 경쟁하고 있어요.",
+  "desc": "한정된 손님·인재·자금을 여럿이 노릴 때. 물고기가 정해진 연못에 낚싯대가 여러 개 드리운 그림이에요.",
+  "url": "https://www.cafeinenglish.com/p/hyun-song-shin-ft-martin-wolf-interview-english/",
+  "share": "https://www.cafeinenglish.com/d/were-all-fishing-in-the-same-pool/",
+  "au": "/audio/99b75a190d9f.mp3"
+ },
+ {
+  "en": "We go back a long time.",
+  "ko": "우리 오래된 사이예요.",
+  "desc": "오랜 친구나 동료를 소개할 때. 처음 만난 때까지 시간을 한참 거슬러 올라간다는 그림이에요.",
+  "url": "https://www.cafeinenglish.com/p/hyun-song-shin-ft-martin-wolf-interview-english/",
+  "share": "https://www.cafeinenglish.com/d/we-go-back-a-long-time/",
+  "au": "/audio/b3250717832e.mp3"
+ },
+ {
+  "en": "Don't be put off by the price.",
+  "ko": "가격 보고 미리 겁먹지 마세요.",
+  "desc": "상대가 겉모습만 보고 물러서려 할 때. put off는 마음을 밀어내 물러서게 한다는 뜻이에요.",
+  "url": "https://www.cafeinenglish.com/p/hyun-song-shin-sintra-presentation-english/",
+  "share": "https://www.cafeinenglish.com/d/dont-be-put-off-by-the-price/",
+  "au": "/audio/c00721311376.mp3"
+ },
+ {
+  "en": "With that out of the way, let's get started.",
+  "ko": "그건 됐으니, 이제 시작해 볼까요?",
+  "desc": "회의나 발표에서 인사와 안내를 마치고 본론으로 넘어갈 때. 방해되던 것을 길 밖으로 치웠다는 그림이에요.",
+  "url": "https://www.cafeinenglish.com/p/hyun-song-shin-sintra-presentation-english/",
+  "share": "https://www.cafeinenglish.com/d/with-that-out-of-the-way-lets-get-started/",
+  "au": "/audio/3716a27d0007.mp3"
+ },
+ {
+  "en": "Let's start with the low hanging fruit.",
+  "ko": "쉬운 것부터 시작하죠.",
+  "desc": "회의에서 일의 순서를 정할 때. 손만 뻗으면 딸 수 있는 낮은 열매부터 따자는 그림이에요.",
+  "url": "https://www.cafeinenglish.com/p/hyun-song-shin-ecb-forum-english/",
+  "share": "https://www.cafeinenglish.com/d/lets-start-with-the-low-hanging-fruit/",
+  "au": "/audio/7c9a365db267.mp3"
+ },
+ {
+  "en": "We can't keep kicking the can down the road.",
+  "ko": "언제까지 미루기만 할 수는 없어요.",
+  "desc": "미뤄 온 문제를 이제 풀자고 할 때. 깡통을 차서 앞으로 보내는 그림이에요.",
+  "url": "https://www.cafeinenglish.com/p/rhee-chang-yong-korea-society-interview-english/",
+  "share": "https://www.cafeinenglish.com/d/we-cant-keep-kicking-the-can-down-the-road/",
+  "au": "/audio/733d901ed3e7.mp3"
+ },
+ {
+  "en": "I'm afraid I can't comment on that.",
+  "ko": "죄송하지만 그건 말씀드리기 어려워요.",
+  "desc": "곤란한 질문을 정중하게 피할 때. comment 뒤에는 on을 붙여요.",
+  "url": "https://www.cafeinenglish.com/p/rhee-chang-yong-korea-society-interview-english/",
+  "share": "https://www.cafeinenglish.com/d/im-afraid-i-cant-comment-on-that/",
+  "au": "/audio/a3cf21dc9388.mp3"
+ },
+ {
+  "en": "I chose this job for three reasons.",
+  "ko": "제가 이 일을 고른 이유는 세 가지예요.",
+  "desc": "이유의 개수부터 말하면 듣는 사람이 길을 알아요. 이창용 전 한은 총재가 ECB 패널에서 쓴 틀이에요.",
+  "url": "https://www.cafeinenglish.com/p/bok-governors-english/",
+  "share": "https://www.cafeinenglish.com/d/i-chose-this-job-for-three-reasons/",
+  "au": "/audio/b551a830cf24.mp3"
+ },
+ {
+  "en": "Don't worry. We're only human.",
+  "ko": "괜찮아요. 우리도 사람인걸요.",
+  "desc": "실수한 사람을 다독일 때. only human은 '사람일 뿐이니 실수할 수 있다'는 뜻이에요.",
+  "url": "https://www.cafeinenglish.com/p/word-of-the-year-2026-human/",
+  "share": "https://www.cafeinenglish.com/d/dont-worry-were-only-human/",
+  "au": "/audio/b6495baec389.mp3"
+ },
+ {
+  "en": "Truth be told, I'm a little nervous.",
+  "ko": "솔직히 말하면, 저 좀 떨려요.",
+  "desc": "털어놓기 어려운 말을 꺼낼 때 문장 맨 앞에 붙여요. 잡스가 졸업식 축사를 이렇게 시작했어요.",
+  "url": "https://www.cafeinenglish.com/p/great-speeches-first-sentence/",
+  "share": "https://www.cafeinenglish.com/d/truth-be-told-im-a-little-nervous/",
+  "au": "/audio/c22da3f8e690.mp3"
+ },
+ {
+  "en": "I've been really busy lately.",
+  "ko": "요즘 정말 바빴어.",
+  "desc": "오랜만에 연락할 때 근황을 전하는 한마디. lately는 '요즘'이라 I've been 같은 현재완료와 함께 써요.",
+  "url": "https://www.cafeinenglish.com/p/hard-vs-hardly/",
+  "share": "https://www.cafeinenglish.com/d/ive-been-really-busy-lately/",
+  "au": "/audio/3b37ee177d14.mp3"
+ },
+ {
+  "en": "I'm inclined to agree with you.",
+  "ko": "네 말에 동의하는 쪽이야.",
+  "desc": "단정하지 않고 내 생각을 부드럽게 밝힐 때. I agree보다 한 발 부드러워서 회의에서도 자연스러워요.",
+  "url": "https://www.cafeinenglish.com/p/kagan-would-you-want-to-live-forever/",
+  "share": "https://www.cafeinenglish.com/d/im-inclined-to-agree-with-you/",
+  "au": "/audio/f02b82692293.mp3"
+ },
+ {
+  "en": "We need to discuss the budget.",
+  "ko": "예산을 논의해야 해요",
+  "desc": "discuss 뒤에는 about 없이 바로 내용이 와요. about을 쓰려면 talk about.",
+  "url": "https://www.cafeinenglish.com/p/discuss-about/",
+  "share": "https://www.cafeinenglish.com/d/we-need-to-discuss-the-budget/",
+  "au": "/audio/d09df5bc1418.mp3"
+ },
+ {
+  "en": "Go ahead, I'm all ears.",
+  "ko": "말해 봐, 듣고 있어",
+  "desc": "온몸이 귀가 된 것처럼 집중해서 듣겠다는 말. ears의 s를 빼먹지 마세요.",
+  "url": "https://www.cafeinenglish.com/p/all-ears/",
+  "share": "https://www.cafeinenglish.com/d/go-ahead-im-all-ears/",
+  "au": "/audio/6c4d62cc0b67.mp3"
+ },
+ {
+  "en": "Sorry, I'm running a little late.",
+  "ko": "미안, 조금 늦을 것 같아",
+  "desc": "가는 중에 미리 알리는 말. 도착해서 사과할 땐 Sorry I'm late.",
+  "url": "https://www.cafeinenglish.com/p/running-late/",
+  "share": "https://www.cafeinenglish.com/d/sorry-im-running-a-little-late/",
+  "au": "/audio/496cab398295.mp3"
+ },
+ {
+  "en": "It's not just a job. It's my passion.",
+  "ko": "그냥 일이 아니라, 제 열정이에요",
+  "desc": "not just = 단지 ~만이 아닌. 젠슨 황의 AI is not just software technology에서 건졌어요.",
+  "url": "https://www.cafeinenglish.com/p/jensen-huang-ai-five-layer-cake/",
+  "share": "https://www.cafeinenglish.com/d/its-not-just-a-job-its-my-passion/",
+  "au": "/audio/7aee72345a0e.mp3"
+ },
+ {
+  "en": "This is a big deal.",
+  "ko": "이건 정말 중요한 문제예요",
+  "desc": "젠슨 황이 'AI란 무엇인가'라는 질문 바로 뒤에 붙인 말. 반대로 It's not a big deal은 '별일 아니야'.",
+  "url": "https://www.cafeinenglish.com/p/jensen-huang-ai-five-layer-cake/",
+  "share": "https://www.cafeinenglish.com/d/this-is-a-big-deal/",
+  "au": "/audio/583d656db2f4.mp3"
+ },
+ {
+  "en": "Can you lend me your pen?",
+  "ko": "펜 좀 빌려줄래?",
+  "desc": "borrow me는 틀려요. 상대가 빌려주는 거라면 lend me, 내가 빌리면 Can I borrow ~?",
+  "url": "https://www.cafeinenglish.com/p/borrow-vs-lend/",
+  "share": "https://www.cafeinenglish.com/d/can-you-lend-me-your-pen/",
+  "au": "/audio/5bce80177e67.mp3"
+ },
+ {
+  "en": "It is an honor to be here.",
+  "ko": "이 자리에 서게 되어 영광입니다",
+  "desc": "김동관 부회장이 P4G 정상회의 기조연설을 연 첫 문장. 발표·축사 첫인사로 가장 많이 써요.",
+  "url": "https://www.cafeinenglish.com/p/kim-dongkwan-persuasive-english/",
+  "share": "https://www.cafeinenglish.com/d/it-is-an-honor-to-be-here/",
+  "au": "/audio/6ba5f5deea55.mp3"
+ },
+ {
+  "en": "It's up to you.",
+  "ko": "네가 정해",
+  "desc": "Whatever만 툭 던지면 짜증처럼 들려요. 결정을 넘길 땐 이 말로.",
+  "url": "https://www.cafeinenglish.com/p/its-up-to-you/",
+  "share": "https://www.cafeinenglish.com/d/its-up-to-you/",
+  "au": "/audio/18507abc2a36.mp3"
+ },
+ {
+  "en": "I already have plans.",
+  "ko": "이미 약속이 있어",
+  "desc": "친구와의 약속은 promise가 아니라 plans예요.",
+  "url": "https://www.cafeinenglish.com/p/plans-appointment-promise/",
+  "share": "https://www.cafeinenglish.com/d/i-already-have-plans/",
+  "au": "/audio/a4c64571a6ac.mp3"
+ },
+ {
   "en": "Fair enough.",
   "ko": "인정, 그럴 만하네",
   "desc": "상대 이유가 납득될 때 하는 말. 기쁜 소식에 쓰면 시큰둥하게 들려요.",
@@ -920,275 +1248,27 @@
   "au": "/audio/cba2c15f2211.mp3"
  },
  {
-  "en": "I'll reply to your email when I return.",
-  "ko": "복귀하면 답장드리겠습니다",
-  "desc": "부재중 자동 응답 끝에 넣는 한 줄. reply는 답하는 대상을 to로 받아서 reply your email이 아니라 reply to your email이라고 써요.",
-  "url": "https://www.cafeinenglish.com/p/out-of-office-email-english/",
-  "share": "https://www.cafeinenglish.com/d/ill-reply-to-your-email-when-i-return/",
-  "au": "/audio/4ae7bf1f979b.mp3"
+  "en": "What if ~?",
+  "ko": "~하면 어떡하죠? / ~하면 어때요?",
+  "desc": "걱정을 말할 때도, 새 아이디어를 던질 때도 써요. 어느 뜻인지는 말투와 상황이 정해요.",
+  "url": "https://www.cafeinenglish.com/p/english-patterns-why/",
+  "share": "https://www.cafeinenglish.com/d/what-if/",
+  "au": "/audio/094072476a11.mp3"
  },
  {
-  "en": "What stood out to me was her kindness.",
-  "ko": "제게 가장 인상 깊었던 건 그녀의 친절함이었어요",
-  "desc": "인상 깊었던 점을 말할 때 쓰는 말. 장원영이 메릴 스트립 앞에서 가장 와닿은 대사를 소개하며 stood out to me라고 했어요.",
-  "url": "https://www.cafeinenglish.com/p/wonyoung-meryl-streep-vogue-interview-english/",
-  "share": "https://www.cafeinenglish.com/d/what-stood-out-to-me-was-her-kindness/",
-  "au": "/audio/8a13c0f5fc15.mp3"
+  "en": "I'm used to ~ing",
+  "ko": "~하는 데 익숙해요",
+  "desc": "여기서 to는 전치사라 뒤에 -ing나 명사가 와요. used to + 동사원형(예전엔 ~했다)과 달라요.",
+  "url": "https://www.cafeinenglish.com/p/english-patterns-why/",
+  "share": "https://www.cafeinenglish.com/d/im-used-to-ing/",
+  "au": "/audio/53caf0ad10ac.mp3"
  },
  {
-  "en": "I try to split my study time evenly.",
-  "ko": "공부 시간을 고르게 나누려고 해요.",
-  "desc": "공부 계획을 말할 때 쓰는 말. split은 나누다, evenly는 고르게라서 단어·듣기·말하기에 시간을 골고루 쓴다는 뜻이 돼요.",
-  "url": "https://www.cafeinenglish.com/p/english-self-study-time-split/",
-  "share": "https://www.cafeinenglish.com/d/i-try-to-split-my-study-time-evenly/",
-  "au": "/audio/eb7467145ea1.mp3"
- },
- {
-  "en": "Could we take this offline?",
-  "ko": "이건 회의 끝나고 따로 이야기해요",
-  "desc": "회의에서 두 사람 이야기가 길어질 때 사회자가 꺼내는 말. 이야기를 끊지 않고 회의 밖으로 옮겨서 다음 안건으로 넘어가요.",
-  "url": "https://www.cafeinenglish.com/p/run-a-meeting-in-english/",
-  "share": "https://www.cafeinenglish.com/d/could-we-take-this-offline/",
-  "au": "/audio/09fe4be66ad7.mp3"
- },
- {
-  "en": "Let me think about it for a moment.",
-  "ko": "잠깐 생각해 볼게요",
-  "desc": "바로 답이 안 떠오를 때 침묵 대신 꺼내는 말. 면접이나 회의에서 생각할 시간을 정중하게 버는 문장이에요.",
-  "url": "https://www.cafeinenglish.com/p/english-job-interview-questions/",
-  "share": "https://www.cafeinenglish.com/d/let-me-think-about-it-for-a-moment/",
-  "au": "/audio/61f21869c991.mp3"
- },
- {
-  "en": "I need to brush up on my English before the trip.",
-  "ko": "여행 가기 전에 영어를 다시 좀 다듬어야 해요",
-  "desc": "한동안 안 써서 무뎌진 실력을 빠르게 다시 끌어올린다고 할 때 쓰는 말. brush up on 뒤에 다듬을 실력을 붙여요.",
-  "url": "https://www.cafeinenglish.com/p/english-vocabulary-cards/",
-  "share": "https://www.cafeinenglish.com/d/i-need-to-brush-up-on-my-english-before-the-trip/",
-  "au": "/audio/b9ab1d9c31d2.mp3"
- },
- {
-  "en": "We're pulling out all the stops for the launch.",
-  "ko": "출시를 위해 할 수 있는 건 다 하고 있어요",
-  "desc": "총력을 기울이고 있다고 할 때 쓰는 말. 오르간 손잡이(stop)를 전부 당겨 가장 큰 소리를 낸다는 데서 왔어요.",
-  "url": "https://www.cafeinenglish.com/p/chung-kisun-apec-keynote-english/",
-  "share": "https://www.cafeinenglish.com/d/were-pulling-out-all-the-stops-for-the-launch/",
-  "au": "/audio/1821dd38edaf.mp3"
- },
- {
-  "en": "Let's put our heads together and find a solution.",
-  "ko": "머리를 맞대고 해결책을 찾아봐요",
-  "desc": "다 같이 모여 방법을 찾자고 할 때 쓰는 말. 정기선 HD현대 회장이 APEC 기조연설을 마무리하며 '머리를 맞대자'고 했어요.",
-  "url": "https://www.cafeinenglish.com/p/chung-kisun-apec-keynote-english/",
-  "share": "https://www.cafeinenglish.com/d/lets-put-our-heads-together-and-find-a-solution/",
-  "au": "/audio/d689b92aee8e.mp3"
- },
- {
-  "en": "Is there any leeway on the word limit?",
-  "ko": "단어 수 한도에 여유가 있나요?",
-  "desc": "과제 분량 규정이 애매할 때 교수님께 묻는 말. leeway는 '여유, 재량의 폭'이라 10% 초과가 괜찮은지 확인할 때 딱 맞아요.",
-  "url": "https://www.cafeinenglish.com/p/english-essay-word-count-rules/",
-  "share": "https://www.cafeinenglish.com/d/is-there-any-leeway-on-the-word-limit/",
-  "au": "/audio/7a489f81e897.mp3"
- },
- {
-  "en": "Where's the stress in this word?",
-  "ko": "이 단어는 어디에 강세가 있어요?",
-  "desc": "발음이 헷갈리는 단어를 원어민에게 물을 때 쓰는 말. 사전 발음기호에서는 ˈ 표시 바로 뒤 음절이 세게 읽는 곳이에요.",
-  "url": "https://www.cafeinenglish.com/p/how-to-read-english-phonetic-symbols/",
-  "share": "https://www.cafeinenglish.com/d/wheres-the-stress-in-this-word/",
-  "au": "/audio/72175515495c.mp3"
- },
- {
-  "en": "Do you accept TOEIC scores?",
-  "ko": "토익 점수를 인정해 주시나요?",
-  "desc": "학교나 회사에 어떤 시험 점수를 받는지 물을 때 쓰는 말. accept는 점수를 받아 주고 인정한다는 뜻이에요.",
-  "url": "https://www.cafeinenglish.com/p/toeic-vs-toefl/",
-  "share": "https://www.cafeinenglish.com/d/do-you-accept-toeic-scores/",
-  "au": "/audio/df930bb3b203.mp3"
- },
- {
-  "en": "Let's wrap up here.",
-  "ko": "여기서 마무리하죠",
-  "desc": "회의나 통화를 끝낼 때 쓰는 말. wrap up은 일을 원만하게 끝맺는다는 뜻이에요. 추운 날 Wrap up warm!이면 따뜻하게 껴입으라는 말이고요.",
-  "url": "https://www.cafeinenglish.com/p/wrap-up-meaning/",
-  "share": "https://www.cafeinenglish.com/d/lets-wrap-up-here/",
-  "au": "/audio/01cf9beb740c.mp3"
- },
- {
-  "en": "Reclaiming my time.",
-  "ko": "제 (질문) 시간 되찾겠습니다",
-  "desc": "미국 하원에서 증인의 답이 길어질 때 질문자가 시간을 되찾는 말이에요. 2017년 맥신 워터스 의원 덕에 유행어가 됐어요.",
-  "url": "https://www.cafeinenglish.com/p/uk-us-parliament-english/",
-  "share": "https://www.cafeinenglish.com/d/reclaiming-my-time/",
-  "au": "/audio/59d7691e5585.mp3"
- },
- {
-  "en": "We're all fishing in the same pool.",
-  "ko": "다들 같은 걸 두고 경쟁하고 있어요.",
-  "desc": "한정된 손님·인재·자금을 여럿이 노릴 때. 물고기가 정해진 연못에 낚싯대가 여러 개 드리운 그림이에요.",
-  "url": "https://www.cafeinenglish.com/p/hyun-song-shin-ft-martin-wolf-interview-english/",
-  "share": "https://www.cafeinenglish.com/d/were-all-fishing-in-the-same-pool/",
-  "au": "/audio/99b75a190d9f.mp3"
- },
- {
-  "en": "We go back a long time.",
-  "ko": "우리 오래된 사이예요.",
-  "desc": "오랜 친구나 동료를 소개할 때. 처음 만난 때까지 시간을 한참 거슬러 올라간다는 그림이에요.",
-  "url": "https://www.cafeinenglish.com/p/hyun-song-shin-ft-martin-wolf-interview-english/",
-  "share": "https://www.cafeinenglish.com/d/we-go-back-a-long-time/",
-  "au": "/audio/b3250717832e.mp3"
- },
- {
-  "en": "Don't be put off by the price.",
-  "ko": "가격 보고 미리 겁먹지 마세요.",
-  "desc": "상대가 겉모습만 보고 물러서려 할 때. put off는 마음을 밀어내 물러서게 한다는 뜻이에요.",
-  "url": "https://www.cafeinenglish.com/p/hyun-song-shin-sintra-presentation-english/",
-  "share": "https://www.cafeinenglish.com/d/dont-be-put-off-by-the-price/",
-  "au": "/audio/c00721311376.mp3"
- },
- {
-  "en": "With that out of the way, let's get started.",
-  "ko": "그건 됐으니, 이제 시작해 볼까요?",
-  "desc": "회의나 발표에서 인사와 안내를 마치고 본론으로 넘어갈 때. 방해되던 것을 길 밖으로 치웠다는 그림이에요.",
-  "url": "https://www.cafeinenglish.com/p/hyun-song-shin-sintra-presentation-english/",
-  "share": "https://www.cafeinenglish.com/d/with-that-out-of-the-way-lets-get-started/",
-  "au": "/audio/3716a27d0007.mp3"
- },
- {
-  "en": "Let's start with the low hanging fruit.",
-  "ko": "쉬운 것부터 시작하죠.",
-  "desc": "회의에서 일의 순서를 정할 때. 손만 뻗으면 딸 수 있는 낮은 열매부터 따자는 그림이에요.",
-  "url": "https://www.cafeinenglish.com/p/hyun-song-shin-ecb-forum-english/",
-  "share": "https://www.cafeinenglish.com/d/lets-start-with-the-low-hanging-fruit/",
-  "au": "/audio/7c9a365db267.mp3"
- },
- {
-  "en": "We can't keep kicking the can down the road.",
-  "ko": "언제까지 미루기만 할 수는 없어요.",
-  "desc": "미뤄 온 문제를 이제 풀자고 할 때. 깡통을 차서 앞으로 보내는 그림이에요.",
-  "url": "https://www.cafeinenglish.com/p/rhee-chang-yong-korea-society-interview-english/",
-  "share": "https://www.cafeinenglish.com/d/we-cant-keep-kicking-the-can-down-the-road/",
-  "au": "/audio/733d901ed3e7.mp3"
- },
- {
-  "en": "I'm afraid I can't comment on that.",
-  "ko": "죄송하지만 그건 말씀드리기 어려워요.",
-  "desc": "곤란한 질문을 정중하게 피할 때. comment 뒤에는 on을 붙여요.",
-  "url": "https://www.cafeinenglish.com/p/rhee-chang-yong-korea-society-interview-english/",
-  "share": "https://www.cafeinenglish.com/d/im-afraid-i-cant-comment-on-that/",
-  "au": "/audio/a3cf21dc9388.mp3"
- },
- {
-  "en": "I chose this job for three reasons.",
-  "ko": "제가 이 일을 고른 이유는 세 가지예요.",
-  "desc": "이유의 개수부터 말하면 듣는 사람이 길을 알아요. 이창용 전 한은 총재가 ECB 패널에서 쓴 틀이에요.",
-  "url": "https://www.cafeinenglish.com/p/bok-governors-english/",
-  "share": "https://www.cafeinenglish.com/d/i-chose-this-job-for-three-reasons/",
-  "au": "/audio/b551a830cf24.mp3"
- },
- {
-  "en": "Don't worry. We're only human.",
-  "ko": "괜찮아요. 우리도 사람인걸요.",
-  "desc": "실수한 사람을 다독일 때. only human은 '사람일 뿐이니 실수할 수 있다'는 뜻이에요.",
-  "url": "https://www.cafeinenglish.com/p/word-of-the-year-2026-human/",
-  "share": "https://www.cafeinenglish.com/d/dont-worry-were-only-human/",
-  "au": "/audio/b6495baec389.mp3"
- },
- {
-  "en": "Truth be told, I'm a little nervous.",
-  "ko": "솔직히 말하면, 저 좀 떨려요.",
-  "desc": "털어놓기 어려운 말을 꺼낼 때 문장 맨 앞에 붙여요. 잡스가 졸업식 축사를 이렇게 시작했어요.",
-  "url": "https://www.cafeinenglish.com/p/great-speeches-first-sentence/",
-  "share": "https://www.cafeinenglish.com/d/truth-be-told-im-a-little-nervous/",
-  "au": "/audio/c22da3f8e690.mp3"
- },
- {
-  "en": "I've been really busy lately.",
-  "ko": "요즘 정말 바빴어.",
-  "desc": "오랜만에 연락할 때 근황을 전하는 한마디. lately는 '요즘'이라 I've been 같은 현재완료와 함께 써요.",
-  "url": "https://www.cafeinenglish.com/p/hard-vs-hardly/",
-  "share": "https://www.cafeinenglish.com/d/ive-been-really-busy-lately/",
-  "au": "/audio/3b37ee177d14.mp3"
- },
- {
-  "en": "I'm inclined to agree with you.",
-  "ko": "네 말에 동의하는 쪽이야.",
-  "desc": "단정하지 않고 내 생각을 부드럽게 밝힐 때. I agree보다 한 발 부드러워서 회의에서도 자연스러워요.",
-  "url": "https://www.cafeinenglish.com/p/kagan-would-you-want-to-live-forever/",
-  "share": "https://www.cafeinenglish.com/d/im-inclined-to-agree-with-you/",
-  "au": "/audio/f02b82692293.mp3"
- },
- {
-  "en": "We need to discuss the budget.",
-  "ko": "예산을 논의해야 해요",
-  "desc": "discuss 뒤에는 about 없이 바로 내용이 와요. about을 쓰려면 talk about.",
-  "url": "https://www.cafeinenglish.com/p/discuss-about/",
-  "share": "https://www.cafeinenglish.com/d/we-need-to-discuss-the-budget/",
-  "au": "/audio/d09df5bc1418.mp3"
- },
- {
-  "en": "Go ahead, I'm all ears.",
-  "ko": "말해 봐, 듣고 있어",
-  "desc": "온몸이 귀가 된 것처럼 집중해서 듣겠다는 말. ears의 s를 빼먹지 마세요.",
-  "url": "https://www.cafeinenglish.com/p/all-ears/",
-  "share": "https://www.cafeinenglish.com/d/go-ahead-im-all-ears/",
-  "au": "/audio/6c4d62cc0b67.mp3"
- },
- {
-  "en": "Sorry, I'm running a little late.",
-  "ko": "미안, 조금 늦을 것 같아",
-  "desc": "가는 중에 미리 알리는 말. 도착해서 사과할 땐 Sorry I'm late.",
-  "url": "https://www.cafeinenglish.com/p/running-late/",
-  "share": "https://www.cafeinenglish.com/d/sorry-im-running-a-little-late/",
-  "au": "/audio/496cab398295.mp3"
- },
- {
-  "en": "It's not just a job. It's my passion.",
-  "ko": "그냥 일이 아니라, 제 열정이에요",
-  "desc": "not just = 단지 ~만이 아닌. 젠슨 황의 AI is not just software technology에서 건졌어요.",
-  "url": "https://www.cafeinenglish.com/p/jensen-huang-ai-five-layer-cake/",
-  "share": "https://www.cafeinenglish.com/d/its-not-just-a-job-its-my-passion/",
-  "au": "/audio/7aee72345a0e.mp3"
- },
- {
-  "en": "This is a big deal.",
-  "ko": "이건 정말 중요한 문제예요",
-  "desc": "젠슨 황이 'AI란 무엇인가'라는 질문 바로 뒤에 붙인 말. 반대로 It's not a big deal은 '별일 아니야'.",
-  "url": "https://www.cafeinenglish.com/p/jensen-huang-ai-five-layer-cake/",
-  "share": "https://www.cafeinenglish.com/d/this-is-a-big-deal/",
-  "au": "/audio/583d656db2f4.mp3"
- },
- {
-  "en": "Can you lend me your pen?",
-  "ko": "펜 좀 빌려줄래?",
-  "desc": "borrow me는 틀려요. 상대가 빌려주는 거라면 lend me, 내가 빌리면 Can I borrow ~?",
-  "url": "https://www.cafeinenglish.com/p/borrow-vs-lend/",
-  "share": "https://www.cafeinenglish.com/d/can-you-lend-me-your-pen/",
-  "au": "/audio/5bce80177e67.mp3"
- },
- {
-  "en": "It is an honor to be here.",
-  "ko": "이 자리에 서게 되어 영광입니다",
-  "desc": "김동관 부회장이 P4G 정상회의 기조연설을 연 첫 문장. 발표·축사 첫인사로 가장 많이 써요.",
-  "url": "https://www.cafeinenglish.com/p/kim-dongkwan-persuasive-english/",
-  "share": "https://www.cafeinenglish.com/d/it-is-an-honor-to-be-here/",
-  "au": "/audio/6ba5f5deea55.mp3"
- },
- {
-  "en": "It's up to you.",
-  "ko": "네가 정해",
-  "desc": "Whatever만 툭 던지면 짜증처럼 들려요. 결정을 넘길 땐 이 말로.",
-  "url": "https://www.cafeinenglish.com/p/its-up-to-you/",
-  "share": "https://www.cafeinenglish.com/d/its-up-to-you/",
-  "au": "/audio/18507abc2a36.mp3"
- },
- {
-  "en": "I already have plans.",
-  "ko": "이미 약속이 있어",
-  "desc": "친구와의 약속은 promise가 아니라 plans예요.",
-  "url": "https://www.cafeinenglish.com/p/plans-appointment-promise/",
-  "share": "https://www.cafeinenglish.com/d/i-already-have-plans/",
-  "au": "/audio/a4c64571a6ac.mp3"
+  "en": "There's no point (in) ~ing",
+  "ko": "~해 봤자 소용없어요",
+  "desc": "지난 일이나 의미 없는 걱정을 정리할 때 써요. in은 빼고 말해도 자연스러워요.",
+  "url": "https://www.cafeinenglish.com/p/english-patterns-why/",
+  "share": "https://www.cafeinenglish.com/d/theres-no-point-in-ing/",
+  "au": "/audio/cc0b96f5a650.mp3"
  }
 ]

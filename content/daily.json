@@ -892,5 +892,65 @@
   "en": "I've been on edge all day.",
   "ko": "하루 종일 신경이 곤두서 있었어.",
   "desc": "edge는 가장자리. 낭떠러지 끝에 선 것처럼 긴장이 이어지는 상태예요. 에릭남은 한국어를 거의 못 하던 시절을 떠올리며 I remember always being on edge라고 했어요."
+ },
+ {
+  "post": "english-patterns-why",
+  "en": "I was wondering if ~",
+  "ko": "혹시 ~할 수 있을까 해서요",
+  "desc": "과거형이지만 지금 하는 부탁이에요. 한 발 물러서서 말하니 Can you ~?보다 훨씬 공손하게 들려요."
+ },
+ {
+  "post": "english-patterns-why",
+  "en": "Do you mind if I ~?",
+  "ko": "~해도 괜찮을까요?",
+  "desc": "mind는 '꺼리다'라서 속뜻은 '제가 ~하면 싫으세요?'예요. 괜찮다고 답할 땐 No, go ahead.로 해요."
+ },
+ {
+  "post": "english-patterns-why",
+  "en": "I'm thinking of ~ing",
+  "ko": "~할까 생각 중이에요",
+  "desc": "아직 정하지 않은 계획을 말할 때 써요. 단정하지 않아서 상대 의견을 묻는 말로 이어 가기 좋아요."
+ },
+ {
+  "post": "english-patterns-why",
+  "en": "The thing is, ~",
+  "ko": "그게 말이죠, 사실은 ~",
+  "desc": "본론이나 곤란한 사정을 꺼내기 직전에 붙여요. 거절 앞에 두면 말이 덜 딱딱해져요."
+ },
+ {
+  "post": "english-patterns-why",
+  "en": "It's not that ~, it's just that ~",
+  "ko": "~라서가 아니라, 그냥 ~해서요",
+  "desc": "오해를 풀면서 진짜 이유를 말하는 틀이에요. 앞에는 오해할 만한 이유, 뒤에는 진짜 이유를 넣어요."
+ },
+ {
+  "post": "english-patterns-why",
+  "en": "I ended up ~ing",
+  "ko": "결국 ~하게 됐어요",
+  "desc": "계획과 다르게 흘러간 결과를 말할 때 써요. '어쩌다 보니'의 느낌이라 일상 이야기에 자주 나와요."
+ },
+ {
+  "post": "english-patterns-why",
+  "en": "I can't help ~ing",
+  "ko": "~하지 않을 수가 없어요",
+  "desc": "참으려 해도 저절로 그렇게 된다는 말이에요. help 뒤에 to가 아니라 -ing가 와요."
+ },
+ {
+  "post": "english-patterns-why",
+  "en": "There's no point (in) ~ing",
+  "ko": "~해 봤자 소용없어요",
+  "desc": "지난 일이나 의미 없는 걱정을 정리할 때 써요. in은 빼고 말해도 자연스러워요."
+ },
+ {
+  "post": "english-patterns-why",
+  "en": "I'm used to ~ing",
+  "ko": "~하는 데 익숙해요",
+  "desc": "여기서 to는 전치사라 뒤에 -ing나 명사가 와요. used to + 동사원형(예전엔 ~했다)과 달라요."
+ },
+ {
+  "post": "english-patterns-why",
+  "en": "What if ~?",
+  "ko": "~하면 어떡하죠? / ~하면 어때요?",
+  "desc": "걱정을 말할 때도, 새 아이디어를 던질 때도 써요. 어느 뜻인지는 말투와 상황이 정해요."
  }
 ]

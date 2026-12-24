@@ -954,6 +954,61 @@ def hope_wish():
     c.save("hope-vs-wish.png")
 
 
+def chunk_research():
+    """english-patterns-why: 원어민 말 속 '미리 만들어진 덩어리' 비율 (연구마다 기준이 다름)"""
+    c = Canvas("원어민 말 속 '덩어리'는 얼마나 될까", "연구마다 덩어리를 세는 기준이 달라요")
+    rows = [("Erman & Warren 2000", "말하기", 58.6, True), ("", "글", 52.3, True),
+            ("Foster 2001", "말하기", 32.0, False),
+            ("Biber 외 1999", "말하기", 28.0, False), ("", "글", 20.0, False)]
+
+    def body(x, r):
+        lab_w = 150
+        bx0, bx1 = x + lab_w, r - 150
+        for i, (who, kind, v, on) in enumerate(rows):
+            if who:
+                if i:
+                    c.y += 10; c.d.line((x, c.y, r, c.y), fill=LINE, width=3); c.y += 26
+                c.text(x, who, F(40, 800), INK, 1.35)
+            y = c.y
+            c.d.text((x, y + 30), kind, font=F(38, 700), fill=MUTED, anchor="lm")
+            c.d.rounded_rectangle((bx0, y + 6, bx1, y + 54), 24, fill="#F2F4F6")
+            w = (bx1 - bx0) * v / 100
+            c.d.rounded_rectangle((bx0, y + 6, bx0 + w, y + 54), 24, fill=BLUE if on else "#B0B8C1")
+            c.d.text((r, y + 30), f"{v:g}%", font=F(42, 800), fill=BLUE if on else INK, anchor="rm")
+            c.y += 78
+    c.card(body)
+    c.note("기준은 달라도 결론은 같아요: 말의 큰 몫이 덩어리", 40)
+    c.save("formulaic-language-share.png")
+
+
+def pattern_anatomy():
+    """english-patterns-why: 패턴 = 고정된 틀 + 빈칸"""
+    c = Canvas("패턴은 틀 + 빈칸", "틀은 통째로 외우고, 빈칸만 바꿔 끼워요")
+
+    def body(x, r):
+        f = F(54, 800)
+        frame = "I was wondering if"
+        w, h = c.pill(x, c.y, frame, f, bg=INK, fg=CARD)
+        y0 = c.y
+        c.d.text((x + w + 34, y0 + h / 2), "+", font=F(60, 800), fill=MUTED, anchor="mm")
+        sx = x + w + 68
+        c.d.rounded_rectangle((sx, y0, r, y0 + h), h // 2, outline=BLUE, width=5, fill=CARD)
+        c.d.text(((sx + r) / 2, y0 + h / 2), "~", font=F(60, 800), fill=BLUE, anchor="mm")
+        c.y = y0 + h + 40
+        c.text(x, "고정된 틀: 말을 꺼내는 부분", F(40, 700), MUTED, 1.4)
+        c.text(x, "빈칸: 오늘 내가 할 말", F(40, 700), MUTED, 1.4)
+        c.y += 14; c.d.line((x, c.y, r, c.y), fill=LINE, width=3); c.y += 34
+        for fill, ko in (("you could help me.", "좀 도와주실 수 있을까 해서요"),
+                         ("I could leave early.", "일찍 가도 될까 해서요"),
+                         ("we could move the meeting.", "회의를 옮길 수 있을까 해서요")):
+            c.d.text((x, c.y), "…if", font=F(44, 700), fill=MUTED)
+            c.hl(x + 92, c.y, fill, F(44, 800)); c.y += 60
+            c.text(x + 92, ko, F(38, 700), MUTED, 1.55)
+    c.card(body)
+    c.note("빈칸만 바꾸면 문장 세 개가 한 번에 생겨요", 40)
+    c.save("pattern-frame-and-slot.png")
+
+
 if __name__ == "__main__":
     for fn in (negative_question, in_after_within, excuse_sorry, would_you_mind, doctor, im_good, keep_posted, konglish, linking, ed_sounds, appointment_promise, fair_enough, up_to_you, slipped_mind, rain_check, bored_boring, borrow_lend, running_late, no_prep_verbs, can_cant, me_too_neither, im_beat, agree_preps, long_story_short, almost_most, fingers_crossed, go_home, no_worries, fun_funny, cup_of_tea, ago_before, bear_with_me, meet_see, wear_put_on, big_deal, weight_words, under_weather, hope_wish):
         fn()

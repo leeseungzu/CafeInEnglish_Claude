@@ -225,5 +225,24 @@
     ],
     "thinks": [],
     "lead": "매일 쓰는 단어의 숨은 역사"
+  },
+  {
+    "id": "patterns",
+    "title": "입에 붙는 영어 패턴",
+    "icons": [
+      "puzzle",
+      "speech-balloon",
+      "light-bulb"
+    ],
+    "bg": "tip",
+    "desc": "틀은 통째로 외우고 빈칸만 바꿔 끼우는 회화 패턴. 왜 효과가 있는지부터, 먼저 익힐 패턴을 하나씩 깊게",
+    "lead": "빈칸만 바꿔 쓰는 영어 패턴",
+    "posts": [
+      "english-patterns-why",
+      "walk-me-through",
+      "keep-me-posted",
+      "craving",
+      "id-like-to"
+    ]
   }
 ]

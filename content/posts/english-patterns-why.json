@@ -1,0 +1,67 @@
+{
+  "id": "english-patterns-why",
+  "cat": "info",
+  "sub": "공부법",
+  "level": "실전",
+  "date": "2026-12-24",
+  "title": "영어 패턴 공부, 원어민 말의 절반은 미리 만든 덩어리예요",
+  "seo_title": "영어 패턴 공부법 - 원어민 말의 절반이 패턴인 이유와 먼저 익힐 패턴 10개",
+  "lead": "233개를 다 외우기 전에, 어떤 패턴부터 왜 익혀야 할까",
+  "description": "영어회화 패턴, 정말 효과가 있을까요? 원어민 말의 52~59%가 미리 만든 덩어리라는 연구부터, 먼저 익힐 패턴을 고르는 기준 3가지와 바로 쓰는 중급 패턴 10개까지 정리했어요.",
+  "og": {
+    "en": "I was wondering if ~",
+    "ko": "원어민 말의 절반은 덩어리"
+  },
+  "icon": "puzzle",
+  "chat": {
+    "q": "Is there anything I can do for you?",
+    "a": "I was wondering if you could help me.",
+    "key": "I was wondering if",
+    "ko": "좀 도와주실 수 있을까 해서요"
+  },
+  "thumb": {
+    "ko": "단어만 갈아 끼우면 될까?",
+    "text": "I was wondering if ~",
+    "key": "wondering if"
+  },
+  "related": [
+    {
+      "label": "영어 독학 시간표, 단어와 문법은 4분의 1까지만",
+      "href": "/p/english-self-study-time-split/"
+    },
+    {
+      "label": "\"Could you walk me through it?\", '차근차근 설명해 주세요'",
+      "href": "/p/walk-me-through/"
+    }
+  ],
+  "body_html": "<p>영어로 부탁 하나 하려는데 첫마디에서 막힐 때가 있어요. 하고 싶은 말은 분명한데, 머릿속에서 주어를 고르고 시제를 맞추고 단어를 하나씩 끼워 넣는 동안 대화는 이미 다음으로 넘어가 있어요. 영어 패턴 공부는 바로 이 순간을 겨냥해요. 2002년에 나와 20년 넘게 팔린 『영어회화 핵심패턴 233』(백선엽, 길벗이지톡)도 233개 패턴을 익힌 다음 단어만 갈아 끼우면 회화가 된다는 생각으로 만들어진 책이에요.</p>\n<p>그런데 정말 그럴까요? 패턴 몇백 개로 회화가 된다는 말이 광고 문구인지, 근거가 있는 말인지 궁금해서 언어학 연구를 찾아봤어요. 결론부터 말하면 방향은 맞아요. 다만 어떤 패턴을 어떻게 익히느냐에 따라 효과가 크게 달라져요.</p>\n<h2>원어민도 말을 단어 하나씩 조립하지 않아요</h2>\n<p>영국의 코퍼스 언어학자 존 싱클레어(John Sinclair)는 1991년에 사람이 말을 만드는 방식을 두 가지로 나눴어요. 문법 규칙에 따라 단어를 하나씩 골라 끼우는 방식(open choice principle)과, 이미 머릿속에 통째로 들어 있는 덩어리를 꺼내 쓰는 방식(idiom principle)이에요. 싱클레어는 우리가 생각보다 훨씬 자주 두 번째 방식으로 말한다고 봤어요.</p>\n<p>이걸 숫자로 확인해 본 연구가 있어요. 스웨덴의 브리트 에르만(Britt Erman)과 베아트리체 워렌(Beatrice Warren)은 2000년 학술지 <i>Text</i>에 실린 논문에서 원어민의 말과 글을 직접 한 줄씩 나눠 봤어요. 그랬더니 말하기에서는 58.6%, 글에서는 52.3%가 미리 만들어진 덩어리(prefab)였어요. 둘을 합치면 55.4%, 원어민이 쓰는 말의 절반이 넘는 셈이에요.</p>\n<figure class=\"fig\"><img src=\"/images/formulaic-language-share.png\" alt=\"원어민 말 속 덩어리 비율 비교 그래프: Erman과 Warren 2000년 연구 말하기 58.6%, 글 52.3%, Foster 2001년 연구 말하기 32%, Biber 외 1999년 연구 말하기 28%, 글 20%\" width=\"1080\" height=\"1164\" loading=\"lazy\"><figcaption>무엇을 덩어리로 보느냐에 따라 숫자는 달라지지만, 어느 연구에서도 작은 몫은 아니에요.</figcaption></figure>\n<p>숫자가 연구마다 다른 이유는 덩어리를 세는 기준이 달라서예요. 더글러스 바이버(Douglas Biber)의 『롱맨 문법』(1999)은 컴퓨터로 세 단어 이상이 반복해서 나오는 묶음만 셌고, 그 기준으로는 말하기의 28%, 글의 20%였어요. 사람이 문맥을 보고 판단한 에르만과 워렌은 관용적인 결합까지 넓게 셌기 때문에 숫자가 더 커요. <mark class=\"hl2\">기준이 엄격하든 느슨하든, 말하기 쪽 비율이 글보다 높다는 점은 같아요.</mark> 회화를 잘하고 싶은 사람에게 덩어리로 익히는 공부가 특히 잘 맞는 이유예요.</p>\n<h2>통문장과 패턴은 같은 덩어리가 아니에요</h2>\n<p>여기서 하나 짚고 갈 게 있어요. 덩어리라고 다 같은 모양은 아니에요. 바이버는 2009년 논문에서 대화와 학술 글에 자주 나오는 덩어리를 비교했는데, 대화에서는 I don't know what처럼 단어가 통째로 굳은 묶음이 많고, 학술 글에서는 앞뒤가 고정되고 가운데가 비어 있는 틀이 많다고 했어요.</p>\n<p>회화 공부에 쓰는 '패턴'은 이 둘의 중간쯤이에요. 앞부분은 굳어 있고, 뒤에 빈칸이 있어서 내 말을 채워 넣는 모양이에요. 그래서 패턴 하나를 제대로 익히면 문장 하나가 아니라 문장을 만드는 틀이 생겨요.</p>\n<figure class=\"fig\"><img src=\"/images/pattern-frame-and-slot.png\" alt=\"패턴 구조 도식: I was wondering if라는 고정된 틀 뒤 빈칸에 you could help me, I could leave early, we could move the meeting을 바꿔 끼우는 예\" width=\"1080\" height=\"1177\" loading=\"lazy\"><figcaption>틀(I was wondering if)은 외우고, 빈칸은 그때그때 채워요.</figcaption></figure>\n<div class=\"tbl\"><table class=\"cmp\"><thead><tr><th>익히는 단위</th><th>장점</th><th>한계</th></tr></thead><tbody>\n<tr><td>단어</td><td>뜻을 빨리 많이 늘림</td><td>말할 때 조립이 느림</td></tr>\n<tr><td>통문장</td><td>바로 입에서 나옴</td><td>그 상황에서만 씀</td></tr>\n<tr><td>패턴</td><td>틀 하나로 여러 문장</td><td>빈칸에 넣을 단어는 따로 필요</td></tr>\n</tbody></table></div>\n<p>마지막 칸이 중요해요. 패턴은 단어를 대신하지 않아요. 빈칸에 넣을 단어가 없으면 틀만 남아요. 그래서 단어 공부와 패턴 공부는 둘 중 하나를 고르는 문제가 아니라, 패턴이 단어를 문장으로 바꿔 주는 연결 고리라고 보는 편이 맞아요.</p>\n<h2>233개를 다 외워야 할까, 고르는 기준 3가지</h2>\n<p>패턴책 한 권을 처음부터 끝까지 외우는 건 좋은 목표지만, 하루 한 개씩 해도 233일이 걸려요. 그 사이에 실제로 쓰는 건 그중 일부예요. 카영은 이 세 가지를 기준으로 먼저 익힐 패턴을 골라요. 연구에서 정한 기준이 아니라, 위 내용을 공부에 옮겨 본 카영의 방법이에요.</p>\n<div class=\"tbl\"><table class=\"cmp\"><thead><tr><th>기준</th><th>왜</th><th>확인하는 질문</th></tr></thead><tbody>\n<tr><td>말의 첫머리</td><td>말이 막히는 곳은 대개 첫마디</td><td>이 틀로 말을 시작할 수 있나?</td></tr>\n<tr><td>내가 할 말</td><td>안 쓰는 패턴은 금방 잊힘</td><td>이번 주에 써먹을 일이 있나?</td></tr>\n<tr><td>넓은 빈칸</td><td>빈칸이 넓을수록 문장이 많아짐</td><td>빈칸에 동사, 문장이 다 들어가나?</td></tr>\n</tbody></table></div>\n<p>예를 들어 Nice to meet you는 첫머리지만 빈칸이 없어요. 통문장으로 외우면 충분해요. 반면 I was wondering if ~는 부탁, 제안, 질문을 모두 부드럽게 시작하는 첫머리이고, 빈칸에 문장이 통째로 들어가요. 세 기준을 다 통과하니 먼저 익힐 가치가 커요.</p>\n<h2>카영이 먼저 고른 패턴 10개</h2>\n<p>세 기준으로 골라 본 중급 패턴이에요. 이미 아는 How about ~?이나 I want to ~ 같은 패턴은 뺐어요. 문장을 누르면 원어민 발음이 나와요.</p>\n<div class=\"box\"><b>I was wondering if ~</b> = 혹시 ~할 수 있을까 해서요<p>과거형이지만 지금 하는 부탁이에요. 과거형으로 한 발 물러서서 말하니 Can you ~?보다 훨씬 공손하게 들려요. 상사나 처음 보는 사람에게 부탁할 때 좋아요.</p><ul class=\"ex\"><li><span class=\"en\">I was wondering if you could take a look at this.</span><span class=\"ko\">혹시 이것 좀 봐 주실 수 있을까 해서요.</span></li></ul></div>\n<div class=\"box\"><b>Do you mind if I ~?</b> = ~해도 괜찮을까요?<p>mind는 '꺼리다'라서, 질문의 속뜻은 '제가 ~하면 싫으세요?'예요. 그래서 괜찮다고 답할 때 No가 나와요. 아래 실수 부분에서 한 번 더 볼게요.</p><ul class=\"ex\"><li><span class=\"en\">Do you mind if I open the window?</span><span class=\"ko\">창문 좀 열어도 괜찮을까요?</span></li></ul></div>\n<div class=\"box\"><b>I'm thinking of ~ing</b> = ~할까 생각 중이에요<p>아직 정하지 않은 계획을 말할 때 써요. I will ~처럼 단정하지 않아서, 상대 의견을 물어보는 말로 이어 가기 좋아요.</p><ul class=\"ex\"><li><span class=\"en\">I'm thinking of taking a few days off.</span><span class=\"ko\">며칠 쉴까 생각 중이에요.</span></li></ul></div>\n<div class=\"box\"><b>The thing is, ~</b> = 그게 말이죠, 사실은 ~<p>본론이나 곤란한 사정을 꺼내기 직전에 붙여요. 거절이나 반대 의견 앞에 두면 말이 덜 딱딱해져요.</p><ul class=\"ex\"><li><span class=\"en\">The thing is, I already have plans tonight.</span><span class=\"ko\">그게, 사실 오늘 밤에 약속이 있어요.</span></li></ul></div>\n<div class=\"box\"><b>It's not that ~, it's just that ~</b> = ~라서가 아니라, 그냥 ~해서요<p>오해를 풀면서 진짜 이유를 말하는 틀이에요. 앞 빈칸에 상대가 오해할 만한 이유를, 뒤 빈칸에 진짜 이유를 넣어요.</p><ul class=\"ex\"><li><span class=\"en\">It's not that I don't like it, it's just that it's too expensive.</span><span class=\"ko\">싫어서가 아니라, 그냥 너무 비싸서요.</span></li></ul></div>\n<div class=\"box\"><b>I ended up ~ing</b> = 결국 ~하게 됐어요<p>계획과 다르게 흘러간 결과를 말할 때 써요. 한국어 '어쩌다 보니'의 느낌이 담겨서 일상 이야기에 자주 나와요.</p><ul class=\"ex\"><li><span class=\"en\">I ended up staying at the office until ten.</span><span class=\"ko\">결국 회사에 10시까지 있게 됐어요.</span></li></ul></div>\n<div class=\"box\"><b>I can't help ~ing</b> = ~하지 않을 수가 없어요<p>참으려 해도 저절로 그렇게 된다는 말이에요. help 뒤에 to가 아니라 -ing가 와요.</p><ul class=\"ex\"><li><span class=\"en\">I can't help laughing when I see that video.</span><span class=\"ko\">그 영상만 보면 웃음이 나와요.</span></li></ul></div>\n<div class=\"box\"><b>There's no point (in) ~ing</b> = ~해 봤자 소용없어요<p>이미 지난 일이나 의미 없는 걱정을 정리할 때 써요. in은 빼고 말해도 자연스러워요.</p><ul class=\"ex\"><li><span class=\"en\">There's no point worrying about it now.</span><span class=\"ko\">이제 와서 걱정해 봤자 소용없어요.</span></li></ul></div>\n<div class=\"box\"><b>I'm used to ~ing</b> = ~하는 데 익숙해요<p>used to 뒤에 동사원형이 오는 '예전엔 ~했다'와 헷갈리기 쉬운 패턴이에요. 익숙하다는 뜻일 때는 be동사가 있고 뒤에 -ing나 명사가 와요.</p><ul class=\"ex\"><li><span class=\"en\">I'm used to getting up early.</span><span class=\"ko\">일찍 일어나는 데 익숙해요.</span></li></ul></div>\n<div class=\"box\"><b>What if ~?</b> = ~하면 어떡하죠? / ~하면 어때요?<p>걱정을 말할 때도, 새 아이디어를 던질 때도 써요. 어느 뜻인지는 말투와 상황이 정해요.</p><ul class=\"ex\"><li><span class=\"en\">What if we move the meeting to Friday?</span><span class=\"ko\">회의를 금요일로 옮기면 어때요?</span></li><li><span class=\"en\">What if it rains tomorrow?</span><span class=\"ko\">내일 비 오면 어떡하죠?</span></li></ul></div>\n<h2>패턴을 입에 붙이는 3단계</h2>\n<p>패턴 목록을 눈으로 읽기만 하면 아는 패턴이 되지, 쓰는 패턴이 되지 않아요. 카영은 패턴 하나를 이렇게 세 번 돌려요.</p>\n<div class=\"tbl\"><table class=\"cmp\"><thead><tr><th>단계</th><th>하는 일</th><th>예: I'm thinking of ~ing</th></tr></thead><tbody>\n<tr><td>1. 바꿔 끼우기</td><td>빈칸만 바꿔 소리 내어 다섯 번</td><td>moving, quitting, learning Spanish</td></tr>\n<tr><td>2. 이어 붙이기</td><td>앞뒤에 한 문장씩 붙여 짧은 말로</td><td>I'm thinking of moving. What do you think?</td></tr>\n<tr><td>3. 내 문장 만들기</td><td>이번 주 내 이야기로 하나 쓰고 말하기</td><td>내 실제 계획으로 한 문장</td></tr>\n</tbody></table></div>\n<p>1단계는 틀을 입에 붙이는 연습이고, 3단계가 진짜 공부예요. <mark class=\"hl2\">내 이야기로 만든 문장은 책 예문보다 훨씬 오래 남아요.</mark> 시간이 없다면 1단계를 줄이고 3단계를 남기세요. 하루 한 패턴, 내 문장 하나면 충분해요.</p>\n<h2>패턴을 외워도 자주 틀리는 세 곳</h2>\n<div class=\"box\"><ul class=\"ex fix\">\n<li><span class=\"no\">I'm used to work late.</span><span class=\"en\">I'm used to working late.</span><span class=\"ko\">익숙하다는 뜻이면 to 뒤에 -ing가 와요.</span><span class=\"why\"><b>왜?</b>여기서 to는 동사원형을 이끄는 to가 아니라 전치사예요. 전치사 뒤에는 명사나 -ing가 와요. I'm used to the cold.처럼 명사를 넣어 보면 구분이 쉬워요.</span></li>\n<li><span class=\"no\">I can't help to laugh.</span><span class=\"en\">I can't help laughing.</span><span class=\"ko\">can't help 뒤에는 -ing가 와요.</span><span class=\"why\"><b>왜?</b>여기서 help는 '피하다, 참다'에 가까운 뜻이에요. 피하지 못하는 행동을 -ing로 붙여요.</span></li>\n<li><span class=\"no\">A: Do you mind if I sit here? B: Yes, sure!</span><span class=\"en\">A: Do you mind if I sit here? B: No, go ahead.</span><span class=\"ko\">괜찮다는 대답은 No로 시작해요.</span><span class=\"why\"><b>왜?</b>질문이 '꺼리세요?'라서 Yes라고 하면 '네, 꺼려요'로 들릴 수 있어요. 실제로는 Sure라고만 해도 웃으며 알아듣는 경우가 많지만, No, go ahead.가 가장 헷갈림이 없어요.</span></li>\n</ul></div>\n<h2>발음과 억양</h2>\n<p>패턴의 틀 부분은 자주 쓰는 만큼 원어민도 빠르게 이어 말해요. 틀을 한 단어처럼 붙여 말하는 연습이 빈칸보다 먼저예요.</p>\n<div class=\"tbl\"><table class=\"cmp\"><thead><tr><th>패턴</th><th>들리는 소리</th><th>포인트</th></tr></thead><tbody>\n<tr><td>I was wondering if</td><td>아이워즈 원더링이프</td><td>wondering과 if를 붙여요</td></tr>\n<tr><td>Do you mind if I</td><td>두유 마인디파이</td><td>mind if I가 한 덩어리</td></tr>\n<tr><td>The thing is,</td><td>더띵이즈</td><td>is 뒤에서 살짝 쉬어요</td></tr>\n<tr><td>I ended up</td><td>아이엔디덥</td><td>ended up이 이어져요</td></tr>\n</tbody></table></div>\n<p>강세는 틀이 아니라 빈칸에 와요. I was wondering if you could <b>help</b> me.처럼 틀은 가볍게 흘리고, 내가 전하고 싶은 단어에 힘을 주면 자연스러워요.</p>\n<h2>이 시리즈에서 이어 갈 것</h2>\n<p>앞으로 이 시리즈에서는 위 기준을 통과한 패턴을 하나씩 깊게 다뤄요. 비슷한 패턴끼리 온도 차이를 비교하고, 실제 연설이나 인터뷰 장면에서 그 패턴이 어떻게 들리는지도 함께 볼게요. 233개를 다 채우는 것보다, 하나를 내 말로 만드는 쪽을 목표로 해요.</p>\n<p class=\"src\" style=\"font-size:13px;color:#8B95A1\">참고: Sinclair, J. (1991) <i>Corpus, Concordance, Collocation</i>, Oxford University Press · Erman, B. &amp; Warren, B. (2000) The idiom principle and the open choice principle, <i>Text</i> 20(1) · Biber, D. 외 (1999) <i>Longman Grammar of Spoken and Written English</i> · Biber, D. (2009) A corpus-driven approach to formulaic language in English, <i>International Journal of Corpus Linguistics</i> 14(3) · Siyanova-Chanturia, A. &amp; Martinez, R. (2014) The idiom principle revisited, <i>Applied Linguistics</i> · 길벗이지톡 『영어회화 핵심패턴 233』 도서 소개 · Cambridge Dictionary·Oxford Learner's Dictionaries 'used to', 'can't help', 'mind', 'wonder'.</p>",
+  "quiz": [
+    {
+      "tag": "빈칸",
+      "q": "빈칸에 알맞은 말은?",
+      "sub": "I'm used to ___ up early.",
+      "options": ["get", "getting", "got", "gets"],
+      "answer": 1,
+      "explain": "be used to의 to는 전치사라서 뒤에 -ing가 와요. I'm used to getting up early. = 일찍 일어나는 데 익숙해요.",
+      "mnemonic": "익숙한(used) 건 지금 하고 있는 일(-ing)!"
+    },
+    {
+      "tag": "대답",
+      "q": "\"Do you mind if I sit here?\"에 '앉으셔도 돼요'라고 답하려면?",
+      "sub": "",
+      "options": ["Yes, I do.", "No, go ahead.", "Yes, I mind.", "No, you can't."],
+      "answer": 1,
+      "explain": "mind는 '꺼리다'예요. '꺼리지 않아요, 앉으세요'라는 뜻이라 No, go ahead.가 맞아요.",
+      "mnemonic": "mind = 꺼림. 안 꺼리면 No!"
+    },
+    {
+      "tag": "뜻",
+      "q": "\"I was wondering if you could help me.\"의 느낌으로 가장 알맞은 것은?",
+      "sub": "",
+      "options": ["예전에 도와줬는지 궁금했어요", "혹시 좀 도와주실 수 있을까 해서요", "도와주셔야 해요", "도와줄 수 있는지 몰랐어요"],
+      "answer": 1,
+      "explain": "과거형이지만 지금 하는 공손한 부탁이에요. 한 발 물러선 말투라 Can you help me?보다 부드러워요.",
+      "mnemonic": "과거형으로 한 발 뒤로, 공손함은 한 칸 위로!"
+    }
+  ]
+}
