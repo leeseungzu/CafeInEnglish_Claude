@@ -4,10 +4,11 @@
   "sub": "단어의 유래",
   "level": "기초",
   "date": "2026-10-30",
+  "updated": "2026-12-26",
   "title": "Halloween은 원래 '모든 성인의 날 전야'였다",
   "seo_title": "Halloween 어원 - '모든 성인의 날 전야'가 핼러윈이 되기까지",
   "lead": "사탕도 호박도 아닌, 성인과 전날 밤이 숨어 있는 이름",
-  "description": "Halloween은 All Hallows' Even, '모든 성인의 날 전날 저녁'을 줄인 말이에요. hallow의 뜻과 호박등, trick or treat 이름의 유래를 예문과 퀴즈로 정리했어요.",
+  "description": "Halloween은 All Hallows' Even, 모든 성인의 날 전날 저녁이에요. 번스의 시에 나온 케일 뽑기 점, RM 연설의 ghosts와 sanctuary, like와 as의 차이까지 담았어요.",
   "og": {
     "en": "All Hallows' Even",
     "ko": "Halloween은 원래 '성인의 날 전야'였어요"
@@ -36,7 +37,7 @@
         "유령"
       ],
       "answer": 1,
-      "explain": "명사 hallow(성인)는 고대 영어 halga에서 온 말이에요. 이 명사는 지금은 Halloween 속에만 남아 있어요.",
+      "explain": "hallow는 '거룩한 사람, 성인'을 뜻하던 옛말이고 holy와 뿌리가 같아요. 지금은 라틴어에서 온 saint가 그 자리를 대신해요.",
       "mnemonic": "hallow는 holy의 친척, 거룩한 사람"
     },
     {
@@ -51,23 +52,32 @@
       ],
       "answer": 1,
       "explain": "All Hallows' Even은 '모든 성인의 날 전날 저녁'이에요. 11월 1일 All Saints' Day의 전날이라 10월 31일이에요.",
-      "mnemonic": "e'en = evening, 전날 밤"
+      "mnemonic": "e'en = even = eve, 전날 저녁"
     },
     {
       "tag": "표현",
-      "q": "'핼러윈에 뭐로 분장할 거야?'를 영어로 가장 자연스럽게 하면?",
+      "q": "'나 유령으로 분장하고 갈 거야'에 맞는 말은?",
       "sub": "",
       "options": [
-        "What will you wear Halloween?",
-        "What are you going to be for Halloween?",
-        "Who are you on Halloween?",
-        "What do you dress Halloween?"
+        "I'm going like a ghost.",
+        "I'm going as a ghost.",
+        "I'm going to a ghost.",
+        "I'm going with a ghost."
       ],
       "answer": 1,
-      "explain": "핼러윈에는 What are you going to be?가 '뭐로 분장할 거야?'라는 뜻으로 통해요. 대답은 I'm going as a ghost.처럼 해요.",
-      "mnemonic": "핼러윈엔 뭐가 될(be) 거야 = 뭐로 분장해?"
+      "explain": "파티에서 맡은 역할을 말하니까 as를 써요. like는 We became like ghosts.처럼 닮았다고 빗댈 때 써요.",
+      "mnemonic": "역할은 as, 비유는 like"
     }
   ],
-  "body_html": "<p>10월 31일 밤이면 호박등에 불을 켜고, 분장한 아이들이 \"Trick or treat!\"를 외치며 집집마다 돌아다녀요. 해마다 부르는 이름 <b>Halloween</b>을 천천히 뜯어 보면 사탕도 호박도 나오지 않아요. 대신 '모든', '성인(聖人)', '전날 저녁'이라는 오래된 영어 세 조각이 들어 있어요.</p>\n<h2>Halloween을 세 조각으로 나누면</h2>\n<div class=\"tbl\"><table class=\"cmp\"><thead><tr><th>조각</th><th>원래 모양</th><th>뜻</th></tr></thead><tbody><tr><td>All</td><td>all</td><td>모든</td></tr><tr><td>Hallow</td><td>고대 영어 halga</td><td>성인, 거룩한 사람</td></tr><tr><td>e'en</td><td>even (evening)</td><td>전날 저녁, 전야</td></tr></tbody></table></div>\n<p><mark class=\"hl2\">세 조각을 합치면 <b>All Hallows' Even</b>, '모든 성인의 날 전날 저녁'이에요.</mark> 11월 1일은 서방 기독교에서 모든 성인을 함께 기리는 <b>All Saints' Day</b>(모든 성인의 날)이고, 그 전날 밤이 바로 10월 31일이에요. 브리태니커 백과사전도 핼러윈을 All Hallows' Eve를 줄인 말로 소개해요.</p>\n<div class=\"memo\"><b class=\"lbl\">연상법</b> All + Hallow + e'en = 모든 성인의 날, 그 전날 밤.</div>\n<h2>hallow, 지금은 핼러윈에만 남은 옛말</h2>\n<p>가운데 조각 hallow는 고대 영어 halga에서 온 명사로 '거룩한 사람, 성인'이라는 뜻이었어요. 어원 사전 Etymonline은 이 명사를 <b>'Halloween 말고는 이제 쓰지 않는 말'</b>로 설명해요. 이름 하나에 천 년 넘은 단어가 화석처럼 남아 있는 셈이에요.</p>\n<p>같은 뿌리의 동사 hallow(거룩하게 하다)는 holy와 친척이에요. 영어 주기도문의 <b>Hallowed be thy name</b>(이름이 거룩히 여김을 받으시오며)에서 이 동사를 볼 수 있어요. 일상 회화에서는 거의 쓰지 않으니 '핼러윈 속 hallow = 성인'만 기억해 두면 충분해요.</p>\n<h2>스코틀랜드에서 줄어든 이름</h2>\n<p>Etymonline에 따르면 All Hallows even이라는 긴 이름은 15세기 중반 기록에 보이고(비슷한 표현은 1300년 무렵부터), 이를 짧게 줄인 Hallowe'en은 스코틀랜드에서 쓰이기 시작했어요. 첫 기록 연대는 사전마다 조금 달라요. Etymonline은 1560년대 스코틀랜드 기록을, 메리엄웹스터는 1700년 무렵을 첫 사용으로 적고 있어요.</p>\n<p>이 말을 널리 알린 계기로 Etymonline은 스코틀랜드 시인 <b>로버트 번스</b>(Robert Burns)의 시 「Halloween」(1785년 작, 이듬해 출간)을 꼽아요. 이날 밤에 얽힌 신비한 풍습을 시에 담았거든요. 옛 표기 Hallowe'en의 아포스트로피(')는 even에서 v가 빠진 자리 표시예요. 지금은 대부분 아포스트로피 없이 Halloween이라고 써요.</p>\n<figure class=\"fig\"><img src=\"/images/story-halloween-snap-apple-night.webp\" alt=\"어두운 헛간 같은 방 가운데서 사람들이 춤을 추고, 앞쪽에는 물통에 얼굴을 숙인 아이들, 왼쪽에는 불가에 모여 앉은 사람들이 보이는 19세기 핼러윈 밤 풍경 그림\" width=\"800\" height=\"539\" loading=\"lazy\"><figcaption>대니얼 매클리스, 「스냅 애플의 밤(Snap-Apple Night)」, 1833년. 1832년 아일랜드 블라니의 핼러윈 밤을 그려 1833년에 전시한 그림이에요 (위키미디어 공용, 퍼블릭 도메인).</figcaption></figure>\n<h2>호박등과 trick or treat, 이름은 언제 생겼을까</h2>\n<p>핼러윈의 상징 <b>jack-o'-lantern</b>(호박등)도 처음부터 호박이 아니었어요. Etymonline에 따르면 1650년대에 Jack with the lanthorn은 밤에 늪지에서 떠도는 도깨비불을 부르던 이름이었어요. 조각한 호박 등을 이렇게 부른 기록은 1828년 미국 영어에서 보여요. 브리태니커는 호박등이 원래 순무를 깎아 만든 것이었다고 설명해요.</p>\n<p><b>trick or treat</b>은 생각보다 젊은 말이에요. 메리엄웹스터 기사에 따르면 가장 이른 예는 1920년대 캐나다 서부, 서스캐처원과 앨버타 지역 신문에서 나왔고, 미국 신문 기록은 1928년부터 보여요. 핼러윈 풍습의 뿌리는 고대 켈트족의 축제 사윈(Samhain)과 이어진다고 브리태니커와 메리엄웹스터 모두 설명해요. 다만 분장하고 집집마다 도는 풍습이 정확히 어디서 시작됐는지는 알려지지 않았다고 메리엄웹스터는 덧붙여요.</p>\n<h2>지금은 이렇게 써요</h2>\n<div class=\"box\"><ul class=\"ex\">\n<li><span class=\"en\">Happy Halloween!</span><span class=\"ko\">해피 핼러윈!</span></li>\n<li><span class=\"en\">What are you going to be for Halloween?</span><span class=\"ko\">핼러윈에 뭐로 분장할 거야?</span></li>\n<li><span class=\"en\">I'm going as a vampire.</span><span class=\"ko\">나 뱀파이어로 분장하고 갈 거야.</span></li>\n<li><span class=\"en\">The kids went trick-or-treating last night.</span><span class=\"ko\">아이들이 어젯밤 사탕 받으러 집집마다 돌았어.</span></li>\n<li><span class=\"en\">We carved a jack-o'-lantern together.</span><span class=\"ko\">우리 같이 호박등을 만들었어.</span></li>\n</ul></div>\n<p>두 번째 문장은 직역하면 '핼러윈에 뭐가 될 거야?'지만, 핼러윈에는 '뭐로 분장할 거야?'라는 뜻으로 통해요. 대답은 <b>I'm going as ~</b>(~로 분장하고 갈 거야)로 하면 자연스러워요. trick-or-treating처럼 -ing를 붙이면 '사탕 받으러 다니기'라는 활동이 돼요.</p>\n<h2>실제 대화 · 핼러윈 파티 전날</h2>\n<ul class=\"ex talk\">\n<li class=\"them\"><span class=\"en\">Are you coming to the Halloween party tomorrow?</span><span class=\"ko\">내일 핼러윈 파티 올 거야?</span></li>\n<li class=\"me\"><span class=\"en\">Of course. I'm going as a ghost.</span><span class=\"ko\">당연하지. 나 유령으로 분장하고 갈 거야.</span></li>\n<li class=\"them\"><span class=\"en\">Nice! I still haven't picked a costume.</span><span class=\"ko\">좋다! 난 아직 의상을 못 골랐어.</span></li>\n<li class=\"me\"><span class=\"en\">You can borrow my witch hat.</span><span class=\"ko\">내 마녀 모자 빌려 가도 돼.</span></li>\n</ul>\n<p>마지막 줄은 '내가 빌려줄게'를 상대 입장에서 You can borrow라고 말한 거예요. borrow와 lend가 헷갈린다면 <a href=\"/p/borrow-vs-lend/\">빌리다와 빌려주다 영어로</a>를 같이 보세요.</p>\n<h2>자주 하는 실수</h2>\n<div class=\"box\"><ul class=\"ex fix\">\n<li><span class=\"ctx\">핼러윈 카드에 인사를 쓸 때</span><span class=\"no\">Happy Haloween!</span><span class=\"en\">Happy Halloween!</span><span class=\"ko\">해피 핼러윈!</span><span class=\"why\"><b>왜?</b>성인을 뜻하는 hallow에서 왔으니 l이 두 개예요. Hal-low-een으로 나눠 쓰면 틀리지 않아요.</span></li>\n<li><span class=\"ctx\">핼러윈 날짜를 말할 때</span><span class=\"no\">Halloween is on November 1.</span><span class=\"en\">Halloween is on October 31.</span><span class=\"ko\">핼러윈은 10월 31일이에요.</span><span class=\"why\"><b>왜?</b>11월 1일은 모든 성인의 날이고, 핼러윈은 그 '전날 밤'이에요. 이름 끝의 e'en(전야)이 날짜를 알려 줘요.</span></li>\n</ul></div>\n<p>nice처럼 뜻이 완전히 바뀐 단어가 궁금하다면 <a href=\"/p/words-changed-meaning/\">뜻이 정반대로 바뀐 영어 단어 5개</a>도 읽어 보세요. 옛 영어가 오늘의 단어 속에 어떻게 숨어 있는지 하나 더 보고 싶다면 <a href=\"/p/clue-origin/\">clue의 유래</a>도 추천해요.</p>\n<p class=\"src\" style=\"font-size:13px;color:#8B95A1\">참고: Etymonline 'Halloween'·'hallow'·'jack-o'-lantern', Merriam-Webster 'Halloween' 및 \"'Trick or Treat': A History\", Encyclopaedia Britannica 'Halloween', 위키미디어 공용(그림).</p>",
-  "related": []
+  "body_html": "<p>눈을 꼭 감고, 친구 손을 잡고, 캄캄한 텃밭으로 들어가요. 그리고 손에 처음 닿는 케일을 뿌리째 뽑아요. 줄기가 크고 곧으면 미래의 배우자도 키가 크고 곧고, 뿌리에 흙이 많이 묻어 나오면 살림이 넉넉할 거래요. 18세기 스코틀랜드 시인 <b>로버트 번스</b>가 시 「Halloween」에 주석까지 달아 가며 적어 둔 10월 31일 밤의 놀이예요. 이 시는 1785년에 쓰여 이듬해 책으로 나왔어요. 사탕은 안 나오지만 이름은 그때도 Halloween이었어요.</p>\n<div class=\"box\"><b>Halloween</b> = All Hallows' Even, 모든 성인(聖人)의 날 전날 저녁</div>\n<h2>견과 두 알과 거울, 번스가 적은 연애 점</h2>\n<p>케일 말고도 있어요. 난롯불에 견과 두 알을 나란히 올리고 하나씩 남녀의 이름을 붙여요. 둘이 조용히 같이 타면 연애가 순조롭고, 한 알이 톡 튀어 달아나면 인연이 아니라고 봤어요. 촛불을 들고 혼자 거울 앞에서 사과를 먹으면, 어깨 너머로 미래의 배우자 얼굴이 비친다는 이야기도 적혀 있어요.</p>\n<p>Etymonline은 이 시가 Halloween이라는 말과 풍습을 널리 알렸다고 설명해요. 아래는 그보다 50년쯤 뒤, 아일랜드의 핼러윈 밤을 그린 그림이에요. 여기에도 사과가 나와요. 앞쪽 아이들이 물통에 얼굴을 담갔죠.</p>\n<figure class=\"fig\"><img src=\"/images/story-halloween-snap-apple-night.webp\" alt=\"어두운 헛간 같은 방 가운데서 사람들이 춤을 추고, 앞쪽에는 물통에 얼굴을 숙인 아이들, 왼쪽에는 불가에 모여 앉은 사람들이 보이는 19세기 핼러윈 밤 풍경 그림\" width=\"800\" height=\"539\" loading=\"lazy\"><figcaption>대니얼 매클리스, 「스냅 애플의 밤(Snap-Apple Night)」, 1833년. 1832년 아일랜드 블라니의 핼러윈 밤을 그려 1833년에 전시한 그림이에요 (위키미디어 공용, 퍼블릭 도메인).</figcaption></figure>\n<h2>이름을 줄이면서 빠진 글자들</h2>\n<p>11월 1일은 서방 기독교에서 모든 성인을 함께 기리는 날이에요. 그 전날 저녁을 부르던 긴 이름이 조금씩 닳아서 지금 모양이 됐어요.</p>\n<div class=\"tbl\"><table class=\"cmp\"><thead><tr><th>모양</th><th>달라진 곳</th></tr></thead><tbody><tr><td><span style=\"white-space:nowrap\">All Hallows' Even</span></td><td>모든 성인의 날 + 저녁</td></tr><tr><td>Hallowe'en</td><td>All이 떨어지고, v가 빠진 자리에 '</td></tr><tr><td>Halloween</td><td>아포스트로피까지 사라진 지금 철자</td></tr></tbody></table></div>\n<p>끝에 붙은 even은 '저녁'이라는 옛말이고, Christmas Eve의 <b>eve</b>와 같은 말이에요. <mark class=\"hl2\">그러니까 핼러윈은 크리스마스이브처럼 '큰 날의 전날 저녁'에 붙은 이름이에요.</mark> 이브에는 왜 on을 붙이는지 궁금하면 <a href=\"/p/at-christmas-on-christmas-day/\">연말 일정에 붙는 at·on·in</a>에서 이어서 볼 수 있어요.</p>\n<p>철자가 헷갈릴 때도 이 이름이 도와줘요. hallow에 l이 두 개니까 Halloween도 두 개예요. Haloween이라고 쓰면 성인이 한 글자 모자라요.</p>\n<h2>RM의 연설에 나란히 나온 유령과 성인</h2>\n<p>hallow는 '거룩한 사람, 성인'을 뜻하던 영어 토박이말이고, holy와 뿌리가 같아요. 나중에 라틴어 sanctus(거룩한)에서 온 <b>saint</b>가 그 자리를 차지해서 지금은 그날을 All Saints' Day라고 불러요. 이 sanctus에서 나온 단어가 하나 더 있어요. <b>sanctuary</b>, 원래는 '거룩한 장소'예요. 중세에는 도망친 사람이 교회로 들어가면 함부로 잡아갈 수 없었고, 거기서 '숨을 수 있는 곳, 안식처'라는 뜻이 자랐어요.</p>\n<p>2018년 유엔에서 BTS의 RM은 이 단어를 유령 바로 다음에 꺼내요.</p>\n<div class=\"box\"><ul class=\"ex\">\n<li><span class=\"en\">We became like ghosts.</span><span class=\"ko\">우리는 유령처럼 되어 버렸어요.</span></li>\n<li><span class=\"en\">But I had one sanctuary, and that was music.</span><span class=\"ko\">하지만 제게는 안식처가 하나 있었어요. 바로 음악이요.</span></li>\n</ul></div>\n<p>남의 시선에 맞추다 이름을 잃은 우리를 유령에 빗댄 다음, 그때도 기댈 수 있었던 곳을 sanctuary라고 불렀어요. shelter나 safe place라고 해도 뜻은 통하지만, 거룩한 곳이라는 뿌리 덕분에 제게는 음악이 더 소중하게 들려요. 앞뒤 문장은 <a href=\"/p/ban-ki-moon-rm-un-speech-english/\">반기문과 RM의 유엔 연설</a>에서 영상으로 들어 보세요.</p>\n<h2>like a ghost는 비유, as a ghost는 분장</h2>\n<p>RM의 문장에서 like를 눈여겨보세요. 진짜 유령은 아니고 유령 '같다'는 말이라 like예요. 핼러윈 파티에 유령 역할로 갈 때는 as를 써요. 영국문화원도 역할이나 기능을 말할 땐 as, 비슷하다고 할 땐 like로 나눠서 설명해요.</p>\n<div class=\"box\"><ul class=\"ex fix\">\n<li><span class=\"ctx\">핼러윈에 유령 분장을 하고 간다고 말할 때</span><span class=\"no\">I'm going like a ghost.</span><span class=\"en\">I'm going as a ghost.</span><span class=\"ko\">나 유령으로 분장하고 갈 거야.</span><span class=\"why\"><b>왜?</b>한국어 '유령처럼 하고 가' 때문에 like가 먼저 떠올라요. 그날 밤 맡은 역할은 as로 말해요.</span></li>\n</ul></div>\n<p>물어볼 때는 <b>What are you going to be for Halloween?</b>이라고 해요. 직역하면 '뭐가 될 거야?'인데 핼러윈 앞에서는 '뭐로 분장할 거야?'로 통해요.</p>\n<ul class=\"ex talk\">\n<li class=\"them\"><span class=\"en\">What are you going to be for Halloween?</span><span class=\"ko\">핼러윈에 뭐로 분장할 거야?</span></li>\n<li class=\"me\"><span class=\"en\">I'm going as a ghost. How about you?</span><span class=\"ko\">난 유령으로 갈 거야. 너는?</span></li>\n<li class=\"them\"><span class=\"en\">I still haven't picked a costume.</span><span class=\"ko\">난 아직 의상을 못 골랐어.</span></li>\n<li class=\"me\"><span class=\"en\">You can borrow my witch hat.</span><span class=\"ko\">내 마녀 모자 빌려 가도 돼.</span></li>\n</ul>\n<p>이런 파티를 북미에서는 주로 <b>costume party</b>, 영국에서는 <b>fancy dress party</b>라고 해요. 옥스퍼드 학습자 사전에 지역 표시가 따로 붙어 있어요. 영국 친구가 fancy dress라고 했는데 화려한 드레스를 꺼내 입으면 혼자 튈 수 있어요.</p>\n<h2>늪지의 불빛, 캐나다 신문의 한 줄</h2>\n<p>핼러윈 하면 떠오르는 두 단어는 이름보다 훨씬 나중에 이 밤에 합류했어요. <b>jack-o'-lantern</b>은 1650년대에 Jack with the lanthorn이라는 모양으로 나타나 늪의 도깨비불을 가리켰고, 속을 판 호박등을 이렇게 부른 건 1828년 미국 기록부터예요. <b>trick or treat</b>은 1920년대 캐나다 서부 신문에서 보이기 시작해요. 메리엄웹스터가 소개한 1927년 캘거리 신문 기사에는 분장한 아이들이 문 앞에서 이 말을 외치는 장면이 나와요.</p>\n<div class=\"box\"><ul class=\"ex\">\n<li><span class=\"en\">We carved a jack-o'-lantern together.</span><span class=\"ko\">우리 같이 호박등을 만들었어.</span></li>\n<li><span class=\"en\">The kids went trick-or-treating last night.</span><span class=\"ko\">아이들이 어젯밤 사탕 받으러 집집마다 돌았어.</span></li>\n</ul></div>\n<p>성인의 이름을 단 밤에 유령이 돌아다니는 셈이에요. 다음 핼러윈에 Happy Halloween!을 쓸 일이 있으면 l 두 개부터 챙겨 주세요.</p>\n<p class=\"src\" style=\"font-size:13px;color:#8B95A1\">참고: Etymonline 'Halloween'·'hallow'·'saint'·'sanctuary'·'jack-o'-lantern', Merriam-Webster 'Halloween'·'hallow'·'eve'·'sanctuary' 및 \"The Origin of 'Halloween'\", \"'Trick or Treat': A History\", Robert Burns 'Halloween' 시와 주석(Electric Scotland, Robert Burns World Federation), Oxford Learner's Dictionaries 'costume party'·'fancy dress', British Council 'Using as and like', 그림은 위키미디어 공용 · RM 연설은 2018년 9월 24일 유엔 본부, 해설과 학습 목적으로 일부 인용 · 2026년 12월 26일 확인</p>",
+  "related": [
+    {
+      "label": "반기문과 RM, 같은 유엔에서 영어로 어떻게 마음을 움직였을까?",
+      "href": "/p/ban-ki-moon-rm-un-speech-english/"
+    },
+    {
+      "label": "크리스마스 아침은 in일까 on일까, 연말 일정에 붙는 at·on·in",
+      "href": "/p/at-christmas-on-christmas-day/"
+    }
+  ]
 }
