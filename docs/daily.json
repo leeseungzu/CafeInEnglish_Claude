@@ -1,5 +1,237 @@
 [
  {
+  "en": "She sends her warmest regards.",
+  "ko": "그분이 안부 전해 달래요.",
+  "desc": "자리에 없는 사람의 안부를 대신 전할 때. regards는 늘 복수예요.",
+  "url": "https://www.cafeinenglish.com/p/kang-kyung-wha-seri-pak-speech-english/",
+  "share": "https://www.cafeinenglish.com/d/she-sends-her-warmest-regards/",
+  "au": "/audio/9425de5b9060.mp3"
+ },
+ {
+  "en": "You don't look a day older.",
+  "ko": "하나도 안 변했네요.",
+  "desc": "오랜만에 만난 사람에게 건네는 칭찬. 강경화 대사가 박세리에게 한 말이에요.",
+  "url": "https://www.cafeinenglish.com/p/kang-kyung-wha-seri-pak-speech-english/",
+  "share": "https://www.cafeinenglish.com/d/you-dont-look-a-day-older/",
+  "au": "/audio/e044d21abc8f.mp3"
+ },
+ {
+  "en": "Any plans over Christmas?",
+  "ko": "크리스마스 연휴에 계획 있어?",
+  "desc": "연휴 계획을 물을 때. over는 연휴의 처음부터 끝까지를 덮어요.",
+  "url": "https://www.cafeinenglish.com/p/at-christmas-on-christmas-day/",
+  "share": "https://www.cafeinenglish.com/d/any-plans-over-christmas/",
+  "au": "/audio/022cb84ad550.mp3"
+ },
+ {
+  "en": "Can you tell the difference?",
+  "ko": "차이 알겠어?",
+  "desc": "둘이 다른지 알아보겠냐고 물을 때. 이 tell은 '말하다'가 아니라 '알아보다'예요.",
+  "url": "https://www.cafeinenglish.com/p/say-tell-speak-talk/",
+  "share": "https://www.cafeinenglish.com/d/can-you-tell-the-difference/",
+  "au": "/audio/9bf3f37d91b1.mp3"
+ },
+ {
+  "en": "I agree with you up to a point.",
+  "ko": "어느 정도까지는 동의해요.",
+  "desc": "전부가 아니라 일부만 다르다고 말할 때. 이 뒤에 어디부터 다른지 이유를 붙여요.",
+  "url": "https://www.cafeinenglish.com/p/disagree-politely-in-meetings/",
+  "share": "https://www.cafeinenglish.com/d/i-agree-with-you-up-to-a-point/",
+  "au": "/audio/014d4a1a2600.mp3"
+ },
+ {
+  "en": "It was over in the blink of an eye.",
+  "ko": "눈 깜짝할 새에 끝났어.",
+  "desc": "시간이 정말 빨리 지나갔을 때. 눈 한 번 깜빡할 만큼의 시간이에요.",
+  "url": "https://www.cafeinenglish.com/p/hyun-song-shin-ecb-forum-english/",
+  "share": "https://www.cafeinenglish.com/d/it-was-over-in-the-blink-of-an-eye/",
+  "au": "/audio/68dd633b5458.mp3"
+ },
+ {
+  "en": "I'll be out of the office for two weeks.",
+  "ko": "2주 동안 자리를 비워요.",
+  "desc": "휴가나 출장으로 자리를 비울 때. two weeks처럼 길이 앞에는 during이 아니라 for를 써요.",
+  "url": "https://www.cafeinenglish.com/p/during-vs-for/",
+  "share": "https://www.cafeinenglish.com/d/ill-be-out-of-the-office-for-two-weeks/",
+  "au": "/audio/cae3a76c2a5d.mp3"
+ },
+ {
+  "en": "Thanks for all your help this past year.",
+  "ko": "지난 한 해 도와줘서 고마워요.",
+  "desc": "연말이나 새해 초에 동료에게 고마움을 전할 때. this past year는 방금 지나온 한 해라 12월에도 1월에도 써요.",
+  "url": "https://www.cafeinenglish.com/p/last-year-vs-the-past-year/",
+  "share": "https://www.cafeinenglish.com/d/thanks-for-all-your-help-this-past-year/",
+  "au": "/audio/5dfb7b13d8da.mp3"
+ },
+ {
+  "en": "problem solving, not point scoring",
+  "ko": "점수 따기 말고 문제 해결",
+  "desc": "누가 이기나 따지는 말싸움(point scoring) 대신 문제를 풀자는 말. 영국 총리가 공격을 받아넘길 때 썼어요.",
+  "url": "https://www.cafeinenglish.com/p/uk-us-parliament-english/",
+  "share": "https://www.cafeinenglish.com/d/problem-solving-not-point-scoring/",
+  "au": "/audio/2c417acd15c0.mp3"
+ },
+ {
+  "en": "I live in unit 1104 of building 705.",
+  "ko": "705동 1104호에 살아요",
+  "desc": "한국 주소의 '동'과 '호'를 영어로 풀어 말할 때 쓰는 말. unit은 건물 안의 집 한 채, building 705는 705동이에요.",
+  "url": "https://www.cafeinenglish.com/p/english-address-format/",
+  "share": "https://www.cafeinenglish.com/d/i-live-in-unit-1104-of-building-705/",
+  "au": "/audio/0a689aae040d.mp3"
+ },
+ {
+  "en": "My first name is Gildong. It's one word.",
+  "ko": "이름은 길동이고, 붙여서 한 단어예요",
+  "desc": "이름 철자를 확인해 줄 때 쓰는 말. 붙여 쓴 이름은 one word라고 말해 주면 중간에 띄어 쓰는 실수를 막을 수 있어요.",
+  "url": "https://www.cafeinenglish.com/p/passport-english-name/",
+  "share": "https://www.cafeinenglish.com/d/my-first-name-is-gildong-its-one-word/",
+  "au": "/audio/4bca4d7a8b10.mp3"
+ },
+ {
+  "en": "I got 450 in listening and 410 in reading.",
+  "ko": "듣기 450점, 읽기 410점을 받았어요",
+  "desc": "토익 점수를 말할 때 총점보다 영역 점수를 나눠 말하면 더 구체적이에요. ETS도 듣기와 읽기를 따로 설명해요.",
+  "url": "https://www.cafeinenglish.com/p/toeic-score-meaning/",
+  "share": "https://www.cafeinenglish.com/d/i-got-450-in-listening-and-410-in-reading/",
+  "au": "/audio/848607a5d929.mp3"
+ },
+ {
+  "en": "It's time to pass the baton.",
+  "ko": "이제 바통을 넘길 때예요",
+  "desc": "자리나 역할을 다음 사람에게 넘길 때 쓰는 말. 반기문 사무총장이 고별 답사에서 후임 구테흐스 총장에게 바통을 넘긴다고 했어요.",
+  "url": "https://www.cafeinenglish.com/p/ban-ki-moon-rm-un-speech-english/",
+  "share": "https://www.cafeinenglish.com/d/its-time-to-pass-the-baton/",
+  "au": "/audio/f6260defbc96.mp3"
+ },
+ {
+  "en": "It was only possible because of my team.",
+  "ko": "팀이 있었기에 가능했어요",
+  "desc": "공을 함께한 사람들에게 돌리는 말. RM이 유엔 연설에서 멤버들 덕분이라고 할 때 쓴 It was only possible because 구조예요.",
+  "url": "https://www.cafeinenglish.com/p/ban-ki-moon-rm-un-speech-english/",
+  "share": "https://www.cafeinenglish.com/d/it-was-only-possible-because-of-my-team/",
+  "au": "/audio/64af3366153f.mp3"
+ },
+ {
+  "en": "Is there an official English spelling for this place?",
+  "ko": "이곳의 공식 영문 표기가 있나요?",
+  "desc": "지명을 영어로 적기 전에 묻는 말. 한국 지명은 글자가 아니라 소리대로 적어서, 신라는 Silla, 왕십리는 Wangsimni예요.",
+  "url": "https://www.cafeinenglish.com/p/korean-romanization-rules/",
+  "share": "https://www.cafeinenglish.com/d/is-there-an-official-english-spelling-for-this-place/",
+  "au": "/audio/c4f6bde1ce77.mp3"
+ },
+ {
+  "en": "Can you type it in the chat?",
+  "ko": "채팅창에 써 주실 수 있어요?",
+  "desc": "화상 수업에서 들은 단어를 놓쳤을 때 쓰는 말. 소리로만 들은 단어도 채팅창에 받아 두면 수업이 끝난 뒤에도 남아요.",
+  "url": "https://www.cafeinenglish.com/p/kids-video-english-refund-check/",
+  "share": "https://www.cafeinenglish.com/d/can-you-type-it-in-the-chat/",
+  "au": "/audio/35469a8871ee.mp3"
+ },
+ {
+  "en": "Thanks for putting up with me today.",
+  "ko": "오늘 저 때문에 고생 많으셨어요, 고마워요",
+  "desc": "오래 함께해 준 사람에게 겸손하게 고마움을 전하는 말. 메릴 스트립이 보그 코리아 인터뷰를 마치며 put up with로 인사했어요.",
+  "url": "https://www.cafeinenglish.com/p/wonyoung-meryl-streep-vogue-interview-english/",
+  "share": "https://www.cafeinenglish.com/d/thanks-for-putting-up-with-me-today/",
+  "au": "/audio/d66e54636eea.mp3"
+ },
+ {
+  "en": "Could you let me know by Thursday if the quote works for you?",
+  "ko": "견적이 괜찮은지 목요일까지 알려 주실 수 있을까요?",
+  "desc": "답장 없는 메일을 다시 보낼 때 쓰는 한 줄. Any updates?보다 무엇을, 언제까지를 다시 적어야 상대가 바로 답할 수 있어요.",
+  "url": "https://www.cafeinenglish.com/p/follow-up-email-english/",
+  "share": "https://www.cafeinenglish.com/d/could-you-let-me-know-by-thursday-if-the-quote-works-for-you/",
+  "au": "/audio/f8dccd9da68c.mp3"
+ },
+ {
+  "en": "Suffice it to say, we learned a lot.",
+  "ko": "이 정도만 말하면, 많이 배웠어요",
+  "desc": "더 할 말이 있지만 한 줄로 줄일 때 쓰는 말. '말할 것도 없이'(it goes without saying)와 달리 당연하다는 뜻은 없어요.",
+  "url": "https://www.cafeinenglish.com/p/it-goes-without-saying-vs-suffice-to-say/",
+  "share": "https://www.cafeinenglish.com/d/suffice-it-to-say-we-learned-a-lot/",
+  "au": "/audio/1e7ffe2ce63e.mp3"
+ },
+ {
+  "en": "What stood out to me was how simply she explained it.",
+  "ko": "가장 인상 깊었던 건 그분이 얼마나 쉽게 설명했는지였어요",
+  "desc": "여럿 중 하나를 꼽아 '인상 깊었다'고 할 때. 감탄했다면 I was impressed by ~, 오래 기억에 남았다면 It really stuck with me.",
+  "url": "https://www.cafeinenglish.com/p/what-stood-out-to-me/",
+  "share": "https://www.cafeinenglish.com/d/what-stood-out-to-me-was-how-simply-she-explained-it/",
+  "au": "/audio/edef4fdac8a1.mp3"
+ },
+ {
+  "en": "You bet.",
+  "ko": "당연하죠, 물론이죠",
+  "desc": "내기(bet)를 걸어도 될 만큼 확실하다는 말. 워시 연준 의장은 Inflation is a choice. You bet it is.라고 스스로 맞장구를 쳤어요.",
+  "url": "https://www.cafeinenglish.com/p/powell-warsh-fomc-press-conference-english/",
+  "share": "https://www.cafeinenglish.com/d/you-bet/",
+  "au": "/audio/e1247198de7f.mp3"
+ },
+ {
+  "en": "I'll get back to you by Wednesday.",
+  "ko": "수요일까지 답드릴게요.",
+  "desc": "휴가 뒤 바로 답하기 어려운 메일엔 ASAP보다 날짜를 먼저 알려요. by를 쓰면 '그날까지 답한다'는 약속이 돼요.",
+  "url": "https://www.cafeinenglish.com/p/back-from-vacation-email-english/",
+  "share": "https://www.cafeinenglish.com/d/ill-get-back-to-you-by-wednesday/",
+  "au": "/audio/008bbf9d8eba.mp3"
+ },
+ {
+  "en": "It's an honor to be here.",
+  "ko": "이 자리에 서게 되어 영광입니다",
+  "desc": "발표·축사 첫 줄. honor의 h는 소리가 나지 않아 a가 아니라 an이 붙어요. 함께한 시간을 돌아볼 때는 It's been a privilege처럼 시제를 바꿔 말하기도 해요.",
+  "url": "https://www.cafeinenglish.com/p/its-an-honor-to-be-here/",
+  "share": "https://www.cafeinenglish.com/d/its-an-honor-to-be-here/",
+  "au": "/audio/6ae89ec51eb5.mp3"
+ },
+ {
+  "en": "Thanks for that, but you didn't answer my question.",
+  "ko": "말씀 고마운데, 제 질문에는 답을 안 하셨어요.",
+  "desc": "질문을 비켜 간 답에는 감사부터 하고 but 뒤에서 다시 짚어요. 영국 하원의 버가트 의원도 I thank her for her answer, but she didn't answer my question.이라고 했어요.",
+  "url": "https://www.cafeinenglish.com/p/pmqs-bbc-licence-fee-english/",
+  "share": "https://www.cafeinenglish.com/d/thanks-for-that-but-you-didnt-answer-my-question/",
+  "au": "/audio/886f4ade339a.mp3"
+ },
+ {
+  "en": "I lost my nerve.",
+  "ko": "겁이 나서 용기가 사라졌어.",
+  "desc": "nerve에는 신경 말고 배짱이라는 뜻도 있어요. 밴스 부통령은 야유하던 사람이 무대에 올라오지 않자 All of a sudden, he lost his nerve.라고 했어요.",
+  "url": "https://www.cafeinenglish.com/p/jd-vance-americafest-speech-english/",
+  "share": "https://www.cafeinenglish.com/d/i-lost-my-nerve/",
+  "au": "/audio/5bb6fc0a3b05.mp3"
+ },
+ {
+  "en": "I've been on edge all day.",
+  "ko": "하루 종일 신경이 곤두서 있었어.",
+  "desc": "edge는 가장자리. 낭떠러지 끝에 선 것처럼 긴장이 이어지는 상태예요. 에릭남은 한국어를 거의 못 하던 시절을 떠올리며 I remember always being on edge라고 했어요.",
+  "url": "https://www.cafeinenglish.com/p/eric-nam-korea-society-interview-english/",
+  "share": "https://www.cafeinenglish.com/d/ive-been-on-edge-all-day/",
+  "au": "/audio/cba2c15f2211.mp3"
+ },
+ {
+  "en": "What if ~?",
+  "ko": "~하면 어떡하죠? / ~하면 어때요?",
+  "desc": "걱정을 말할 때도, 새 아이디어를 던질 때도 써요. 어느 뜻인지는 말투와 상황이 정해요.",
+  "url": "https://www.cafeinenglish.com/p/english-patterns-why/",
+  "share": "https://www.cafeinenglish.com/d/what-if/",
+  "au": "/audio/094072476a11.mp3"
+ },
+ {
+  "en": "I'm used to ~ing",
+  "ko": "~하는 데 익숙해요",
+  "desc": "여기서 to는 전치사라 뒤에 -ing나 명사가 와요. used to + 동사원형(예전엔 ~했다)과 달라요.",
+  "url": "https://www.cafeinenglish.com/p/english-patterns-why/",
+  "share": "https://www.cafeinenglish.com/d/im-used-to-ing/",
+  "au": "/audio/53caf0ad10ac.mp3"
+ },
+ {
+  "en": "There's no point (in) ~ing",
+  "ko": "~해 봤자 소용없어요",
+  "desc": "지난 일이나 의미 없는 걱정을 정리할 때 써요. in은 빼고 말해도 자연스러워요.",
+  "url": "https://www.cafeinenglish.com/p/english-patterns-why/",
+  "share": "https://www.cafeinenglish.com/d/theres-no-point-in-ing/",
+  "au": "/audio/cc0b96f5a650.mp3"
+ },
+ {
   "en": "I can't help ~ing",
   "ko": "~하지 않을 수가 없어요",
   "desc": "참으려 해도 저절로 그렇게 된다는 말이에요. help 뒤에 to가 아니라 -ing가 와요.",
@@ -54,6 +286,14 @@
   "url": "https://www.cafeinenglish.com/p/english-patterns-why/",
   "share": "https://www.cafeinenglish.com/d/i-was-wondering-if/",
   "au": "/audio/f0004b6e2fea.mp3"
+ },
+ {
+  "en": "What's been keeping you up at night?",
+  "ko": "요즘 무슨 걱정에 잠을 못 자?",
+  "desc": "keep someone up at night는 걱정돼서 밤잠을 설치게 한다는 말이에요. 이 질문을 받은 신학철은 차고의 두 사람, 작은 창업자들을 꼽으며 Those are the ones that keeps me up at night라고 했어요.",
+  "url": "https://www.cafeinenglish.com/p/park-yong-maan-shin-hak-cheol-korea-society-english/",
+  "share": "https://www.cafeinenglish.com/d/whats-been-keeping-you-up-at-night/",
+  "au": "/audio/c7f4fc8983b7.mp3"
  },
  {
   "en": "I'll reply to your email when I return.",
@@ -1038,237 +1278,5 @@
   "url": "https://www.cafeinenglish.com/p/in-the-end-vs-at-the-end/",
   "share": "https://www.cafeinenglish.com/d/in-the-end-it-all-worked-out/",
   "au": "/audio/0b95ce8a16d4.mp3"
- },
- {
-  "en": "She sends her warmest regards.",
-  "ko": "그분이 안부 전해 달래요.",
-  "desc": "자리에 없는 사람의 안부를 대신 전할 때. regards는 늘 복수예요.",
-  "url": "https://www.cafeinenglish.com/p/kang-kyung-wha-seri-pak-speech-english/",
-  "share": "https://www.cafeinenglish.com/d/she-sends-her-warmest-regards/",
-  "au": "/audio/9425de5b9060.mp3"
- },
- {
-  "en": "You don't look a day older.",
-  "ko": "하나도 안 변했네요.",
-  "desc": "오랜만에 만난 사람에게 건네는 칭찬. 강경화 대사가 박세리에게 한 말이에요.",
-  "url": "https://www.cafeinenglish.com/p/kang-kyung-wha-seri-pak-speech-english/",
-  "share": "https://www.cafeinenglish.com/d/you-dont-look-a-day-older/",
-  "au": "/audio/e044d21abc8f.mp3"
- },
- {
-  "en": "Any plans over Christmas?",
-  "ko": "크리스마스 연휴에 계획 있어?",
-  "desc": "연휴 계획을 물을 때. over는 연휴의 처음부터 끝까지를 덮어요.",
-  "url": "https://www.cafeinenglish.com/p/at-christmas-on-christmas-day/",
-  "share": "https://www.cafeinenglish.com/d/any-plans-over-christmas/",
-  "au": "/audio/022cb84ad550.mp3"
- },
- {
-  "en": "Can you tell the difference?",
-  "ko": "차이 알겠어?",
-  "desc": "둘이 다른지 알아보겠냐고 물을 때. 이 tell은 '말하다'가 아니라 '알아보다'예요.",
-  "url": "https://www.cafeinenglish.com/p/say-tell-speak-talk/",
-  "share": "https://www.cafeinenglish.com/d/can-you-tell-the-difference/",
-  "au": "/audio/9bf3f37d91b1.mp3"
- },
- {
-  "en": "I agree with you up to a point.",
-  "ko": "어느 정도까지는 동의해요.",
-  "desc": "전부가 아니라 일부만 다르다고 말할 때. 이 뒤에 어디부터 다른지 이유를 붙여요.",
-  "url": "https://www.cafeinenglish.com/p/disagree-politely-in-meetings/",
-  "share": "https://www.cafeinenglish.com/d/i-agree-with-you-up-to-a-point/",
-  "au": "/audio/014d4a1a2600.mp3"
- },
- {
-  "en": "It was over in the blink of an eye.",
-  "ko": "눈 깜짝할 새에 끝났어.",
-  "desc": "시간이 정말 빨리 지나갔을 때. 눈 한 번 깜빡할 만큼의 시간이에요.",
-  "url": "https://www.cafeinenglish.com/p/hyun-song-shin-ecb-forum-english/",
-  "share": "https://www.cafeinenglish.com/d/it-was-over-in-the-blink-of-an-eye/",
-  "au": "/audio/68dd633b5458.mp3"
- },
- {
-  "en": "I'll be out of the office for two weeks.",
-  "ko": "2주 동안 자리를 비워요.",
-  "desc": "휴가나 출장으로 자리를 비울 때. two weeks처럼 길이 앞에는 during이 아니라 for를 써요.",
-  "url": "https://www.cafeinenglish.com/p/during-vs-for/",
-  "share": "https://www.cafeinenglish.com/d/ill-be-out-of-the-office-for-two-weeks/",
-  "au": "/audio/cae3a76c2a5d.mp3"
- },
- {
-  "en": "Thanks for all your help this past year.",
-  "ko": "지난 한 해 도와줘서 고마워요.",
-  "desc": "연말이나 새해 초에 동료에게 고마움을 전할 때. this past year는 방금 지나온 한 해라 12월에도 1월에도 써요.",
-  "url": "https://www.cafeinenglish.com/p/last-year-vs-the-past-year/",
-  "share": "https://www.cafeinenglish.com/d/thanks-for-all-your-help-this-past-year/",
-  "au": "/audio/5dfb7b13d8da.mp3"
- },
- {
-  "en": "problem solving, not point scoring",
-  "ko": "점수 따기 말고 문제 해결",
-  "desc": "누가 이기나 따지는 말싸움(point scoring) 대신 문제를 풀자는 말. 영국 총리가 공격을 받아넘길 때 썼어요.",
-  "url": "https://www.cafeinenglish.com/p/uk-us-parliament-english/",
-  "share": "https://www.cafeinenglish.com/d/problem-solving-not-point-scoring/",
-  "au": "/audio/2c417acd15c0.mp3"
- },
- {
-  "en": "I live in unit 1104 of building 705.",
-  "ko": "705동 1104호에 살아요",
-  "desc": "한국 주소의 '동'과 '호'를 영어로 풀어 말할 때 쓰는 말. unit은 건물 안의 집 한 채, building 705는 705동이에요.",
-  "url": "https://www.cafeinenglish.com/p/english-address-format/",
-  "share": "https://www.cafeinenglish.com/d/i-live-in-unit-1104-of-building-705/",
-  "au": "/audio/0a689aae040d.mp3"
- },
- {
-  "en": "My first name is Gildong. It's one word.",
-  "ko": "이름은 길동이고, 붙여서 한 단어예요",
-  "desc": "이름 철자를 확인해 줄 때 쓰는 말. 붙여 쓴 이름은 one word라고 말해 주면 중간에 띄어 쓰는 실수를 막을 수 있어요.",
-  "url": "https://www.cafeinenglish.com/p/passport-english-name/",
-  "share": "https://www.cafeinenglish.com/d/my-first-name-is-gildong-its-one-word/",
-  "au": "/audio/4bca4d7a8b10.mp3"
- },
- {
-  "en": "I got 450 in listening and 410 in reading.",
-  "ko": "듣기 450점, 읽기 410점을 받았어요",
-  "desc": "토익 점수를 말할 때 총점보다 영역 점수를 나눠 말하면 더 구체적이에요. ETS도 듣기와 읽기를 따로 설명해요.",
-  "url": "https://www.cafeinenglish.com/p/toeic-score-meaning/",
-  "share": "https://www.cafeinenglish.com/d/i-got-450-in-listening-and-410-in-reading/",
-  "au": "/audio/848607a5d929.mp3"
- },
- {
-  "en": "It's time to pass the baton.",
-  "ko": "이제 바통을 넘길 때예요",
-  "desc": "자리나 역할을 다음 사람에게 넘길 때 쓰는 말. 반기문 사무총장이 고별 답사에서 후임 구테흐스 총장에게 바통을 넘긴다고 했어요.",
-  "url": "https://www.cafeinenglish.com/p/ban-ki-moon-rm-un-speech-english/",
-  "share": "https://www.cafeinenglish.com/d/its-time-to-pass-the-baton/",
-  "au": "/audio/f6260defbc96.mp3"
- },
- {
-  "en": "It was only possible because of my team.",
-  "ko": "팀이 있었기에 가능했어요",
-  "desc": "공을 함께한 사람들에게 돌리는 말. RM이 유엔 연설에서 멤버들 덕분이라고 할 때 쓴 It was only possible because 구조예요.",
-  "url": "https://www.cafeinenglish.com/p/ban-ki-moon-rm-un-speech-english/",
-  "share": "https://www.cafeinenglish.com/d/it-was-only-possible-because-of-my-team/",
-  "au": "/audio/64af3366153f.mp3"
- },
- {
-  "en": "Is there an official English spelling for this place?",
-  "ko": "이곳의 공식 영문 표기가 있나요?",
-  "desc": "지명을 영어로 적기 전에 묻는 말. 한국 지명은 글자가 아니라 소리대로 적어서, 신라는 Silla, 왕십리는 Wangsimni예요.",
-  "url": "https://www.cafeinenglish.com/p/korean-romanization-rules/",
-  "share": "https://www.cafeinenglish.com/d/is-there-an-official-english-spelling-for-this-place/",
-  "au": "/audio/c4f6bde1ce77.mp3"
- },
- {
-  "en": "Can you type it in the chat?",
-  "ko": "채팅창에 써 주실 수 있어요?",
-  "desc": "화상 수업에서 들은 단어를 놓쳤을 때 쓰는 말. 소리로만 들은 단어도 채팅창에 받아 두면 수업이 끝난 뒤에도 남아요.",
-  "url": "https://www.cafeinenglish.com/p/kids-video-english-refund-check/",
-  "share": "https://www.cafeinenglish.com/d/can-you-type-it-in-the-chat/",
-  "au": "/audio/35469a8871ee.mp3"
- },
- {
-  "en": "Thanks for putting up with me today.",
-  "ko": "오늘 저 때문에 고생 많으셨어요, 고마워요",
-  "desc": "오래 함께해 준 사람에게 겸손하게 고마움을 전하는 말. 메릴 스트립이 보그 코리아 인터뷰를 마치며 put up with로 인사했어요.",
-  "url": "https://www.cafeinenglish.com/p/wonyoung-meryl-streep-vogue-interview-english/",
-  "share": "https://www.cafeinenglish.com/d/thanks-for-putting-up-with-me-today/",
-  "au": "/audio/d66e54636eea.mp3"
- },
- {
-  "en": "Could you let me know by Thursday if the quote works for you?",
-  "ko": "견적이 괜찮은지 목요일까지 알려 주실 수 있을까요?",
-  "desc": "답장 없는 메일을 다시 보낼 때 쓰는 한 줄. Any updates?보다 무엇을, 언제까지를 다시 적어야 상대가 바로 답할 수 있어요.",
-  "url": "https://www.cafeinenglish.com/p/follow-up-email-english/",
-  "share": "https://www.cafeinenglish.com/d/could-you-let-me-know-by-thursday-if-the-quote-works-for-you/",
-  "au": "/audio/f8dccd9da68c.mp3"
- },
- {
-  "en": "Suffice it to say, we learned a lot.",
-  "ko": "이 정도만 말하면, 많이 배웠어요",
-  "desc": "더 할 말이 있지만 한 줄로 줄일 때 쓰는 말. '말할 것도 없이'(it goes without saying)와 달리 당연하다는 뜻은 없어요.",
-  "url": "https://www.cafeinenglish.com/p/it-goes-without-saying-vs-suffice-to-say/",
-  "share": "https://www.cafeinenglish.com/d/suffice-it-to-say-we-learned-a-lot/",
-  "au": "/audio/1e7ffe2ce63e.mp3"
- },
- {
-  "en": "What stood out to me was how simply she explained it.",
-  "ko": "가장 인상 깊었던 건 그분이 얼마나 쉽게 설명했는지였어요",
-  "desc": "여럿 중 하나를 꼽아 '인상 깊었다'고 할 때. 감탄했다면 I was impressed by ~, 오래 기억에 남았다면 It really stuck with me.",
-  "url": "https://www.cafeinenglish.com/p/what-stood-out-to-me/",
-  "share": "https://www.cafeinenglish.com/d/what-stood-out-to-me-was-how-simply-she-explained-it/",
-  "au": "/audio/edef4fdac8a1.mp3"
- },
- {
-  "en": "You bet.",
-  "ko": "당연하죠, 물론이죠",
-  "desc": "내기(bet)를 걸어도 될 만큼 확실하다는 말. 워시 연준 의장은 Inflation is a choice. You bet it is.라고 스스로 맞장구를 쳤어요.",
-  "url": "https://www.cafeinenglish.com/p/powell-warsh-fomc-press-conference-english/",
-  "share": "https://www.cafeinenglish.com/d/you-bet/",
-  "au": "/audio/e1247198de7f.mp3"
- },
- {
-  "en": "I'll get back to you by Wednesday.",
-  "ko": "수요일까지 답드릴게요.",
-  "desc": "휴가 뒤 바로 답하기 어려운 메일엔 ASAP보다 날짜를 먼저 알려요. by를 쓰면 '그날까지 답한다'는 약속이 돼요.",
-  "url": "https://www.cafeinenglish.com/p/back-from-vacation-email-english/",
-  "share": "https://www.cafeinenglish.com/d/ill-get-back-to-you-by-wednesday/",
-  "au": "/audio/008bbf9d8eba.mp3"
- },
- {
-  "en": "It's an honor to be here.",
-  "ko": "이 자리에 서게 되어 영광입니다",
-  "desc": "발표·축사 첫 줄. honor의 h는 소리가 나지 않아 a가 아니라 an이 붙어요. 함께한 시간을 돌아볼 때는 It's been a privilege처럼 시제를 바꿔 말하기도 해요.",
-  "url": "https://www.cafeinenglish.com/p/its-an-honor-to-be-here/",
-  "share": "https://www.cafeinenglish.com/d/its-an-honor-to-be-here/",
-  "au": "/audio/6ae89ec51eb5.mp3"
- },
- {
-  "en": "Thanks for that, but you didn't answer my question.",
-  "ko": "말씀 고마운데, 제 질문에는 답을 안 하셨어요.",
-  "desc": "질문을 비켜 간 답에는 감사부터 하고 but 뒤에서 다시 짚어요. 영국 하원의 버가트 의원도 I thank her for her answer, but she didn't answer my question.이라고 했어요.",
-  "url": "https://www.cafeinenglish.com/p/pmqs-bbc-licence-fee-english/",
-  "share": "https://www.cafeinenglish.com/d/thanks-for-that-but-you-didnt-answer-my-question/",
-  "au": "/audio/886f4ade339a.mp3"
- },
- {
-  "en": "I lost my nerve.",
-  "ko": "겁이 나서 용기가 사라졌어.",
-  "desc": "nerve에는 신경 말고 배짱이라는 뜻도 있어요. 밴스 부통령은 야유하던 사람이 무대에 올라오지 않자 All of a sudden, he lost his nerve.라고 했어요.",
-  "url": "https://www.cafeinenglish.com/p/jd-vance-americafest-speech-english/",
-  "share": "https://www.cafeinenglish.com/d/i-lost-my-nerve/",
-  "au": "/audio/5bb6fc0a3b05.mp3"
- },
- {
-  "en": "I've been on edge all day.",
-  "ko": "하루 종일 신경이 곤두서 있었어.",
-  "desc": "edge는 가장자리. 낭떠러지 끝에 선 것처럼 긴장이 이어지는 상태예요. 에릭남은 한국어를 거의 못 하던 시절을 떠올리며 I remember always being on edge라고 했어요.",
-  "url": "https://www.cafeinenglish.com/p/eric-nam-korea-society-interview-english/",
-  "share": "https://www.cafeinenglish.com/d/ive-been-on-edge-all-day/",
-  "au": "/audio/cba2c15f2211.mp3"
- },
- {
-  "en": "What if ~?",
-  "ko": "~하면 어떡하죠? / ~하면 어때요?",
-  "desc": "걱정을 말할 때도, 새 아이디어를 던질 때도 써요. 어느 뜻인지는 말투와 상황이 정해요.",
-  "url": "https://www.cafeinenglish.com/p/english-patterns-why/",
-  "share": "https://www.cafeinenglish.com/d/what-if/",
-  "au": "/audio/094072476a11.mp3"
- },
- {
-  "en": "I'm used to ~ing",
-  "ko": "~하는 데 익숙해요",
-  "desc": "여기서 to는 전치사라 뒤에 -ing나 명사가 와요. used to + 동사원형(예전엔 ~했다)과 달라요.",
-  "url": "https://www.cafeinenglish.com/p/english-patterns-why/",
-  "share": "https://www.cafeinenglish.com/d/im-used-to-ing/",
-  "au": "/audio/53caf0ad10ac.mp3"
- },
- {
-  "en": "There's no point (in) ~ing",
-  "ko": "~해 봤자 소용없어요",
-  "desc": "지난 일이나 의미 없는 걱정을 정리할 때 써요. in은 빼고 말해도 자연스러워요.",
-  "url": "https://www.cafeinenglish.com/p/english-patterns-why/",
-  "share": "https://www.cafeinenglish.com/d/theres-no-point-in-ing/",
-  "au": "/audio/cc0b96f5a650.mp3"
  }
 ]
