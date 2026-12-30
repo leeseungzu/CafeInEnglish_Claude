@@ -119,3 +119,9 @@ html.dark .pv2 .toc-m ol.toc>li>a::before{color:#6B7684}
 html.dark .pv2 .toc-m ol.toc>li.q>a,html.dark .pv2 .toc-m ol.toc>li.q>a::before{color:#64A8FF}
 
 html.dark .fig img{filter:brightness(.9)}
+/* 2026-12-31 5분 루틴 퀴즈 보기 글자: 펼친 단계(.rt-step.open)에 자동으로 붙는 어두운 글자색을 물려받아 안 보이던 것 → 흰색 */
+html.dark #today-app .rt-step.open{color:#ECECEF}
+html.dark #today-app .rt-step.open .rt-qz button{color:#fff}
+html.dark #today-app .rt-step.open .rt-qz button.wrong{color:#FF9A8C}
+/* 2026-12-31 여행 영어 상황 카드: 같은 원인으로 열린 카드 글자가 안 보이던 것 → 흰색 */
+html.dark .tv-tile.on{color:#fff}
