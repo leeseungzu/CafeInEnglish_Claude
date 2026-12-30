@@ -1,13 +1,5 @@
 {
  "days": {
-  "2026-12-26": {
-   "en": "It was only possible because of my team.",
-   "ko": "팀이 있었기에 가능했어요",
-   "desc": "공을 함께한 사람들에게 돌리는 말. RM이 유엔 연설에서 멤버들 덕분이라고 할 때 쓴 It was only possible because 구조예요.",
-   "url": "https://www.cafeinenglish.com/p/ban-ki-moon-rm-un-speech-english/",
-   "share": "https://www.cafeinenglish.com/d/it-was-only-possible-because-of-my-team/",
-   "au": "/audio/64af3366153f.mp3"
-  },
   "2026-12-27": {
    "en": "Is there an official English spelling for this place?",
    "ko": "이곳의 공식 영문 표기가 있나요?",
@@ -143,6 +135,14 @@
    "url": "https://www.cafeinenglish.com/p/english-patterns-why/",
    "share": "https://www.cafeinenglish.com/d/i-ended-up-ing/",
    "au": "/audio/811d2c8157b6.mp3"
+  },
+  "2027-01-13": {
+   "en": "It's not that ~, it's just that ~",
+   "ko": "~라서가 아니라, 그냥 ~해서요",
+   "desc": "오해를 풀면서 진짜 이유를 말하는 틀이에요. 앞에는 오해할 만한 이유, 뒤에는 진짜 이유를 넣어요.",
+   "url": "https://www.cafeinenglish.com/p/english-patterns-why/",
+   "share": "https://www.cafeinenglish.com/d/its-not-that-its-just-that/",
+   "au": "/audio/7baad183c370.mp3"
   }
  }
 }
