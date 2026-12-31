@@ -1,13 +1,5 @@
 {
  "days": {
-  "2026-12-28": {
-   "en": "Can you type it in the chat?",
-   "ko": "채팅창에 써 주실 수 있어요?",
-   "desc": "화상 수업에서 들은 단어를 놓쳤을 때 쓰는 말. 소리로만 들은 단어도 채팅창에 받아 두면 수업이 끝난 뒤에도 남아요.",
-   "url": "https://www.cafeinenglish.com/p/kids-video-english-refund-check/",
-   "share": "https://www.cafeinenglish.com/d/can-you-type-it-in-the-chat/",
-   "au": "/audio/35469a8871ee.mp3"
-  },
   "2026-12-29": {
    "en": "Thanks for putting up with me today.",
    "ko": "오늘 저 때문에 고생 많으셨어요, 고마워요",
@@ -143,6 +135,14 @@
    "url": "https://www.cafeinenglish.com/p/english-patterns-why/",
    "share": "https://www.cafeinenglish.com/d/the-thing-is/",
    "au": "/audio/bece3a20701c.mp3"
+  },
+  "2027-01-15": {
+   "en": "I'm thinking of ~ing",
+   "ko": "~할까 생각 중이에요",
+   "desc": "아직 정하지 않은 계획을 말할 때 써요. 단정하지 않아서 상대 의견을 묻는 말로 이어 가기 좋아요.",
+   "url": "https://www.cafeinenglish.com/p/english-patterns-why/",
+   "share": "https://www.cafeinenglish.com/d/im-thinking-of-ing/",
+   "au": "/audio/a5afe99fb7c3.mp3"
   }
  }
 }
