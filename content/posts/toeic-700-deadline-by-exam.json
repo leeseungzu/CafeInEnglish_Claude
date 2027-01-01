@@ -1,0 +1,86 @@
+{
+  "id": "toeic-700-deadline-by-exam",
+  "cat": "info",
+  "sub": "시험",
+  "level": "기초",
+  "date": "2027-01-01",
+  "title": "토익 700, 시험별로 언제까지 봐야 할까",
+  "seo_title": "토익 700 언제까지? 2027 회계사, 세무사, 노무사, 공무원 마지막 토익",
+  "lead": "700점을 넘겨도 하루 늦으면 못 써요",
+  "description": "토익 700점이 필요한 회계사, 세무사, 노무사, 감정평가사, 5급과 7급 공채의 2027년 마지막 토익 날짜를 성적 발표일로 계산했어요. 올해 바뀐 공무원 시험 기준도 담았어요.",
+  "og": {
+    "en": "When do the results come out?",
+    "ko": "토익 700, 시험별 마지막 토익 날짜"
+  },
+  "icon": "hourglass",
+  "chat": {
+    "q": "When do the results come out?",
+    "a": "On March 2.",
+    "key": "March 2",
+    "ko": "3월 2일에 나와요"
+  },
+  "thumb": {
+    "text": "One day late",
+    "key": "late",
+    "ko": "700점인데 왜 못 쓸까?"
+  },
+  "related": [
+    {
+      "label": "토익 유효기간 2년, 미리 등록하면 5년까지",
+      "href": "/p/toeic-score-validity/"
+    },
+    {
+      "label": "토익 점수 구간별 의미, 내 듣기와 읽기 실력",
+      "href": "/p/toeic-score-meaning/"
+    },
+    {
+      "label": "영어 시험 일정",
+      "href": "/tools/english-test-schedule/"
+    }
+  ],
+  "body_html": "<figure class=\"ph2\"><img src=\"/images/photo/toeic-700-deadline-by-exam-hero.webp\" alt=\"14일에 펜으로 동그라미를 친 달력\" width=\"1280\" height=\"853\" loading=\"eager\"><figcaption>2027년 회계사 1차를 본다면 2월 14일에 동그라미를 쳐 두세요 (사진 <a href=\"https://unsplash.com/photos/a-close-up-of-a-calendar-with-a-red-marker-P1kP-BfIelI\" target=\"_blank\" rel=\"noopener\">Glen Carrie</a>, Unsplash)</figcaption></figure>\n<p>토익 700점이 필요한 시험이라면 시험 날짜보다 <b>성적 발표일</b>을 먼저 보세요. 2027년 공인회계사 1차는 <b>2월 14일</b> 토익이 마지막이고, 5급 공채는 <b>2월 21일</b>, 7급 공채는 <b>6월 27일</b>이 마지막이에요. 그다음 회차는 700점을 넘겨도 성적이 늦게 나와서 그해 시험에 못 써요.</p>\n<p>저도 세무사, 회계사 시험을 준비할 때 토익이 필요했어요. 이번에 시험별 기준을 나란히 놓고 보니 '언제까지'가 저마다 다르더라고요. 그래서 안내에 적힌 마감일과 2027년 토익 성적 발표일을 하나씩 맞춰 봤어요.</p>\n<h2>하루가 모자라는 2월 28일 토익</h2>\n<p>5급 공채부터 볼게요. 작년까지는 1차 시험 전날까지 나온 영어 성적을 받아 줬는데, 2027년부터는 <mark class=\"hl2\">원서접수 마감일까지 발표된 성적</mark>만 받아요. 5급은 그 날이 3월 8일이에요.</p>\n<p>2월 28일에 토익을 보면 성적은 3월 9일에 나와요. 네, 딱 하루 늦어요. 일주일 앞인 2월 21일 시험은 3월 2일에 나오니까 넉넉하고요.</p>\n<figure class=\"ph2\"><img src=\"/images/photo/toeic-700-deadline-by-exam-timeline.png\" alt=\"5급 공채 마감 3월 8일 기준. 2월 21일 토익은 3월 2일 발표라 쓸 수 있고, 2월 28일 토익은 3월 9일 발표라 하루 늦음\" width=\"900\" height=\"620\" loading=\"lazy\"><figcaption>토익은 보통 시험 9일쯤 뒤에 성적이 나와요</figcaption></figure>\n<p>7급도 비슷한 함정이 있어요. 1차를 대신하는 PSAT(공직적격성평가)가 7월 10일이고 바로 다음 날인 11일에 토익이 있거든요. PSAT를 끝내고 토익을 보면 되겠다 싶지만, 그 성적은 7월 20일에 나와요. 7급 원서 마감은 7월 16일이에요.</p>\n<h2>시험별 마지막 토익 날짜</h2>\n<p>아래 시험은 일반 응시자 기준으로 모두 토익 700점이에요. 2027년 공고가 아직 안 나온 시험은 가장 최근 공고의 점수로 봤어요. 괄호 안은 그 토익의 성적 발표일이에요.</p>\n<div class=\"tbl\"><table class=\"cmp\"><thead><tr><th>2027년 시험</th><th>성적이 나와야 하는 날</th><th>마지막 토익</th></tr></thead><tbody><tr><td>공인회계사 1차</td><td>2월 27일</td><td>2월 14일<br>(2월 25일)</td></tr><tr><td>5급 공채</td><td>3월 8일</td><td>2월 21일<br>(3월 2일)</td></tr><tr><td>공인노무사 1차</td><td>4월 1일 *</td><td>3월 14일<br>(3월 23일)</td></tr><tr><td>감정평가사 1차</td><td>4월 2일</td><td>3월 14일<br>(3월 23일)</td></tr><tr><td>세무사 1차</td><td>4월 23일 *</td><td>4월 11일<br>(4월 20일)</td></tr><tr><td>7급 공채</td><td>7월 16일</td><td>6월 27일<br>(7월 6일)</td></tr></tbody></table></div>\n<p>별표 두 개는 아직 확정이 아니에요. 노무사와 세무사는 2027년 시험 날짜만 나왔고, 영어 성적 기준이 적힌 2027년 시행계획 공고는 제가 찾지 못했어요. 그래서 2026년 방식을 2027년 날짜에 그대로 얹어 계산했어요. 공고가 뜨면 이 줄부터 다시 보세요.</p>\n<p>2026년 공고를 보면 7급 외무영사직은 790점, 외교관후보자는 870점으로 기준이 더 높았어요.</p>\n<h2>회계사와 세무사, 성적이 나온 뒤에 할 일</h2>\n<figure class=\"ph2\"><img src=\"/images/photo/toeic-700-deadline-by-exam-calc.webp\" alt=\"계산기와 커피가 놓인 자리에서 세금 서식을 들고 살펴보는 사람의 손\" width=\"1280\" height=\"853\" loading=\"lazy\"><figcaption>회계 공부만으로도 바쁜데 토익 날짜까지 챙겨야 해요 (사진 <a href=\"https://unsplash.com/photos/person-reviewing-documents-with-calculator-and-laptop-0oZpRxG5Hkk\" target=\"_blank\" rel=\"noopener\">Kelly Sikkema</a>, Unsplash)</figcaption></figure>\n<p>회계사 1차는 2월 28일이에요. 성적만 나와 있으면 끝이 아니고, 1차 시험 전날까지 금융감독원 공인회계사시험 홈페이지에서 <b>영어성적 인정신청</b>까지 해야 해요. 2월 14일 토익 성적이 25일에 나오니까 남는 날은 이틀 남짓이에요. 토익은 미리 신청할 수 있어서, 점수가 이미 있다면 오늘 해 두는 게 제일 편해요.</p>\n<p>세무사는 원서접수가 3월 22일부터 26일까지, 1차가 4월 24일이에요. 2025년 공고를 보면 접수 때 성적이 아직 안 나왔어도 '취득 예정'으로 원서를 넣고, 1차 시험 전까지 큐넷에서 성적을 내면 됐어요. 2026년에도 시험 전날까지 나온 성적을 받았고요. 올해도 같다면 4월 11일 토익까지 기회가 있는 거죠.</p>\n<h2>노무사는 원서부터 막혀요</h2>\n<figure class=\"ph2\"><img src=\"/images/photo/toeic-700-deadline-by-exam-room.webp\" alt=\"칠판과 책상이 놓인 빈 교실\" width=\"1280\" height=\"853\" loading=\"lazy\"><figcaption>영어 성적이 없으면 원서부터 못 넣어요 (사진 <a href=\"https://unsplash.com/photos/empty-classroom-with-desks-and-chalkboard-PDRFeeDniCk\" target=\"_blank\" rel=\"noopener\">Ivan Aleksic</a>, Unsplash)</figcaption></figure>\n<p>세무사랑 같은 한국산업인력공단 시험인데 기준이 달라요. 2026년 노무사 공고에는 원서접수 마감일까지 발표된 성적만 된다고 적혀 있어요. 영어 성적을 먼저 내야 1차 원서를 쓸 수 있고요.</p>\n<p>그것도 마지막 날에는 성적 제출이 오후 5시, 원서접수가 오후 6시에 끝났어요. 1차가 5월 15일이라 느긋해 보이지만, 작년 방식 그대로라면 3월 28일 토익도 4월 6일에 나와서 늦어요.</p>\n<h2>그래서 지금부터 몇 번 볼 수 있을까</h2>\n<figure class=\"ph2\"><img src=\"/images/photo/toeic-700-deadline-by-exam-clock.webp\" alt=\"분홍색 책상 위의 알람시계와 3월 달력\" width=\"1280\" height=\"853\" loading=\"lazy\"><figcaption>마감까지 남은 날보다 남은 토익 횟수를 세는 게 빨라요 (사진 <a href=\"https://unsplash.com/photos/white-and-pink-analog-alarm-clock-jOeh3Lv88xA\" target=\"_blank\" rel=\"noopener\">Towfiqu barbhuiya</a>, Unsplash)</figcaption></figure>\n<p>저는 빨리 푸는 스킬이 부족해서 700점이 쉽지 않았어요. 저 같은 분이라면 마지막 회차 하나만 믿지 말고, 그 앞에 몇 번이 남았는지부터 세어 보세요. 1월 16일 토익부터 세면 이만큼이에요.</p>\n<div class=\"tbl\"><table class=\"cmp\"><thead><tr><th>준비하는 시험</th><th>남은 토익</th></tr></thead><tbody><tr><td>공인회계사</td><td>3번</td></tr><tr><td>5급 공채</td><td>4번</td></tr><tr><td>노무사, 감정평가사</td><td>6번</td></tr><tr><td>세무사</td><td>8번</td></tr><tr><td>7급 공채</td><td>13번</td></tr></tbody></table></div>\n<p>회계사는 세 번뿐이라 이번 달이 중요해요. 1월 16일 시험은 정기접수가 <b>1월 4일 오전 10시</b>에 끝나고, 놓치면 6일부터 13일 오후 1시까지 특별추가접수로 넣을 수 있어요. 2월 14일 시험은 정기접수가 2월 1일 오전 10시까지예요.</p>\n<figure class=\"ph2\"><img src=\"/images/photo/toeic-700-deadline-by-exam-seats.webp\" alt=\"주황색 의자가 줄지어 놓인 빈 강의실\" width=\"1280\" height=\"853\" loading=\"lazy\"><figcaption>접수부터 해 두면 공부할 날짜도 저절로 정해져요 (사진 <a href=\"https://unsplash.com/photos/photo-of-orange-chairs-4mPo9OVEg7g\" target=\"_blank\" rel=\"noopener\">Bima Rahmanda</a>, Unsplash)</figcaption></figure>\n<h2>토익보다 원서가 먼저 닫히기도 해요</h2>\n<p>토익 날짜만 보다가 정작 원서를 놓치면 너무 아깝잖아요. 회계사 1차는 <b>1월 7일부터 19일까지</b>, 감정평가사 1차는 2월 1일부터 5일까지 접수해요. 둘 다 마지막 토익보다 먼저 끝나요.</p>\n<p>공무원은 2027년부터 접수가 두 번이에요. 5급은 PSAT를 1월 18일부터 22일까지 먼저 접수하고, 채용시험 원서는 3월 4일부터 8일까지 따로 내요. 7급은 PSAT가 5월 17일부터 21일까지, 채용시험이 7월 12일부터 16일까지예요.</p>\n<p>회차별 접수일과 발표일은 <a href=\"/tools/english-test-schedule/\">영어 시험 일정</a>에 모아 뒀어요. 예전에 받아 둔 점수가 있다면 새로 보기 전에 <a href=\"/p/toeic-score-validity/\">토익 유효기간과 사전등록</a>부터 확인해 보세요. 2년이 안 지났다면 살릴 수 있을지도 몰라요.</p>\n<h2>시험 본 날과 발표일, 영어로는</h2>\n<p>시험 본 날은 test date, 성적 발표일은 score release date라고 해요. 말로 할 때는 '나오다'라는 뜻의 <b>come out</b>을 쓰면 편해요. 영화나 책이 나왔다고 할 때 쓰는 그 come out이에요.</p>\n<ul class=\"ex\"><li><span class=\"en\">I need at least 700 on the TOEIC.</span><span class=\"ko\">토익 700점 이상이 필요해요.</span></li><li><span class=\"en\">When do the results come out?</span><span class=\"ko\">결과는 언제 나와요?</span></li><li><span class=\"en\">My score came out a day too late.</span><span class=\"ko\">제 점수는 하루 늦게 나왔어요.</span></li></ul>\n<p>지금 달력을 열고 내 시험의 마감일, 그리고 그 전에 성적이 나오는 마지막 토익 날짜를 적어 두세요.</p>\n<div class=\"linklist\"><h3>원문에서 확인하기</h3><a href=\"https://www.korea.kr/news/policyNewsView.do?newsId=148975150\" target=\"_blank\" rel=\"noopener\"><span class=\"tx\"><span class=\"t\">정책브리핑, 2027년 공무원 시험 변경</span><span class=\"d\">5급 3월 8일, 7급 7월 16일 기준</span></span><span class=\"go\" aria-hidden=\"true\">↗</span></a><a href=\"https://cpa.fss.or.kr/cpa/main/contents.do?menuNo=1200021\" target=\"_blank\" rel=\"noopener\"><span class=\"tx\"><span class=\"t\">금융감독원, 회계사 영어시험대체제도</span><span class=\"d\">기준 점수와 인정신청 방법</span></span><span class=\"go\" aria-hidden=\"true\">↗</span></a><p class=\"note2\">2027년 1월 1일에 확인했어요. 토익 일정과 시험 공고는 바뀔 수 있으니 접수 전에 한 번 더 보세요.</p></div>\n<p class=\"src\" style=\"font-size:13px;color:#8B95A1\">참고: 정책브리핑(2027년 5·7급 성적 인정 기준일) · 인사혁신처 공고 제2026-1호(토익 기준 점수) · 금융감독원 공인회계사시험(영어시험대체제도) · 법률저널(2027년 전문자격시험 일정) · 고시위크(2027년 감정평가사 영어 성적 인정 범위, PSAT 접수) · 한국산업인력공단 2026년 공인노무사, 2025년 세무사와 감정평가사 시행계획 공고 · 시선뉴스(2026년 세무사 성적 인정일) · 토익 2027년 정기시험 일정 · 2027년 1월 1일 확인</p>",
+  "quiz": [
+    {
+      "tag": "고르기",
+      "q": "2027년 5급 공채를 준비해요. 2월 28일에 본 토익 성적을 쓸 수 있을까요?",
+      "sub": "원서접수 마감은 3월 8일",
+      "options": [
+        "쓸 수 있다. 시험을 마감 전에 봤으니까",
+        "쓸 수 없다. 성적이 마감 다음 날 나오니까",
+        "700점만 넘으면 쓸 수 있다",
+        "원서에 시험 날짜만 적으면 된다"
+      ],
+      "answer": 1,
+      "explain": "2027년부터 5급은 원서접수 마감일까지 발표된 성적만 받아요. 시험 본 날이 아니라 성적이 나온 날이 기준이에요.",
+      "mnemonic": "본 날 말고 나온 날"
+    },
+    {
+      "tag": "고르기",
+      "q": "2026년 공인노무사 공고에서 영어 성적은 언제까지 발표되어야 했을까요?",
+      "sub": "세무사와 다른 점",
+      "options": [
+        "1차 시험 전날",
+        "1차 시험 당일",
+        "원서접수 마감일",
+        "2차 시험 전날"
+      ],
+      "answer": 2,
+      "explain": "노무사는 영어 성적을 내야 1차 원서를 쓸 수 있어서, 원서접수 마감일까지 발표된 성적만 됐어요.",
+      "mnemonic": "노무사는 원서가 먼저"
+    },
+    {
+      "tag": "빈칸",
+      "q": "When do the results ___ out?",
+      "sub": "결과는 언제 나와요?",
+      "options": [
+        "come",
+        "make",
+        "take",
+        "put"
+      ],
+      "answer": 0,
+      "explain": "성적이나 결과, 영화, 책이 세상에 나올 때 come out을 써요.",
+      "mnemonic": "결과가 밖으로 나오니까 come out"
+    }
+  ]
+}
